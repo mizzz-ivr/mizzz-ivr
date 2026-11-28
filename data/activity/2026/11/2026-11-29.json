@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "timezone": "Asia/Tokyo",
+  "scope": "public",
+  "github_login": "mizzz-ivr",
+  "metrics": {
+    "commits": 2,
+    "prs_opened": 2,
+    "issues_created": 0,
+    "issues_completed": 1
+  },
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-mcmod",
+      "title": "chore(contracts): Minecraft Activity bundle pin を v1.1.0 へ更新 (#38)",
+      "url": "https://github.com/ivRooom/ivrm-mcmod/commit/71e29e01b5456c56b8b95657888e77c35c57fc30",
+      "at": "2026-11-29T00:26:40.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(valorant): ポータル向け内部 API 基盤と読み取り・統計を追加する (S6-H1) (#1050) (#1083)  * feat(valorant): ポータル向け内部",
+      "url": "https://github.com/ivRooom/Herta/commit/56f24821c8c69fbcd9d3255ca26ce42518d71a3d",
+      "at": "2026-11-29T00:11:04.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1087 feat(community): チャンネル内ランキングと週間首位の供給を追加する (契約 v7、S10)",
+      "url": "https://github.com/ivRooom/Herta/pull/1087",
+      "at": "2026-11-28T17:31:31Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1086 feat(valorant): ポータル操作系と操作主体の記録を追加する (S6-H2, #1050)",
+      "url": "https://github.com/ivRooom/Herta/pull/1086",
+      "at": "2026-11-28T16:57:54Z"
+    },
+    {
+      "type": "done",
+      "repo": "ivRooom/ivrm-mcmod",
+      "title": "Issue #36 [ivrm-web#1906 S3] sender 収集拡張の要否確定: broken/picked_up/dropped/killed_by の再確認と未収集時の col",
+      "url": "https://github.com/ivRooom/ivrm-mcmod/issues/36",
+      "at": "2026-11-28T15:26:42Z"
+    }
+  ],
+  "generated_at": "2026-11-29T02:38:11+09:00"
+}
