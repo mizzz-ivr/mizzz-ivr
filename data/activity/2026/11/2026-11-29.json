@@ -5,12 +5,26 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 2,
-    "prs_opened": 2,
-    "issues_created": 0,
+    "commits": 4,
+    "prs_opened": 4,
+    "issues_created": 1,
     "issues_completed": 1
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(worker,db): erasure 承認ポーリングと削除実行 (#750 T3) (#1088)  * feat(worker,db): erasure 承認ポーリングと削除実行",
+      "url": "https://github.com/ivRooom/Herta/commit/0d627cc04b546494eaab5616b94fb5cbd5abe48c",
+      "at": "2026-11-29T03:29:25.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(valorant): ポータル操作系と操作主体の記録を追加する (S6-H2, #1050) (#1086)  * feat(valorant): ポータル向け操作系 API と操作",
+      "url": "https://github.com/ivRooom/Herta/commit/87541b221adccf5077beffdcf49fb3c73c3a3f66",
+      "at": "2026-11-29T02:50:29.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/ivrm-mcmod",
@@ -28,24 +42,10 @@
     {
       "type": "pr",
       "repo": "ivRooom/Herta",
-      "title": "PR #1087 feat(community): チャンネル内ランキングと週間首位の供給を追加する (契約 v7、S10)",
-      "url": "https://github.com/ivRooom/Herta/pull/1087",
-      "at": "2026-11-28T17:31:31Z"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1086 feat(valorant): ポータル操作系と操作主体の記録を追加する (S6-H2, #1050)",
-      "url": "https://github.com/ivRooom/Herta/pull/1086",
-      "at": "2026-11-28T16:57:54Z"
-    },
-    {
-      "type": "done",
-      "repo": "ivRooom/ivrm-mcmod",
-      "title": "Issue #36 [ivrm-web#1906 S3] sender 収集拡張の要否確定: broken/picked_up/dropped/killed_by の再確認と未収集時の col",
-      "url": "https://github.com/ivRooom/ivrm-mcmod/issues/36",
-      "at": "2026-11-28T15:26:42Z"
+      "title": "PR #1090 feat(bot): /game progress にゼンレスゾーンゼロの画像カードを追加する (#1089)",
+      "url": "https://github.com/ivRooom/Herta/pull/1090",
+      "at": "2026-11-28T18:28:41Z"
     }
   ],
-  "generated_at": "2026-11-29T02:38:11+09:00"
+  "generated_at": "2026-11-29T06:41:20+09:00"
 }
