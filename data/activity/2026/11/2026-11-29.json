@@ -6,8 +6,8 @@
   "github_login": "mizzz-ivr",
   "metrics": {
     "commits": 6,
-    "prs_opened": 4,
-    "issues_created": 1,
+    "prs_opened": 6,
+    "issues_created": 6,
     "issues_completed": 3
   },
   "activity": [
@@ -26,26 +26,26 @@
       "at": "2026-11-29T09:56:27.000+09:00"
     },
     {
-      "type": "commit",
+      "type": "pr",
       "repo": "ivRooom/Herta",
-      "title": "feat(worker,db): erasure 承認ポーリングと削除実行 (#750 T3) (#1088)  * feat(worker,db): erasure 承認ポーリングと削除実行",
-      "url": "https://github.com/ivRooom/Herta/commit/0d627cc04b546494eaab5616b94fb5cbd5abe48c",
-      "at": "2026-11-29T03:29:25.000+09:00"
+      "title": "PR #1096 feat(community): guild 脱退者をボードのランキングから除外する（#1091）",
+      "url": "https://github.com/ivRooom/Herta/pull/1096",
+      "at": "2026-11-29T06:43:43Z"
     },
     {
-      "type": "commit",
+      "type": "issue",
       "repo": "ivRooom/Herta",
-      "title": "feat(valorant): ポータル操作系と操作主体の記録を追加する (S6-H2, #1050) (#1086)  * feat(valorant): ポータル向け操作系 API と操作",
-      "url": "https://github.com/ivRooom/Herta/commit/87541b221adccf5077beffdcf49fb3c73c3a3f66",
-      "at": "2026-11-29T02:50:29.000+09:00"
+      "title": "Issue #1095 コミュニティ統計 read API: ゲーム同一性へ iconUrl を追加する",
+      "url": "https://github.com/ivRooom/Herta/issues/1095",
+      "at": "2026-11-29T06:43:33Z"
     },
     {
-      "type": "done",
+      "type": "issue",
       "repo": "ivRooom/Herta",
-      "title": "Issue #1089 feat(bot): /game progress にゼンレスゾーンゼロの画像カードを追加する",
-      "url": "https://github.com/ivRooom/Herta/issues/1089",
-      "at": "2026-11-29T02:05:48Z"
+      "title": "Issue #1094 ゲーム同一性の自己修復化: 名前マッピング優先＋同名グループ合体（コミュニティ統計 read API）",
+      "url": "https://github.com/ivRooom/Herta/issues/1094",
+      "at": "2026-11-29T06:43:02Z"
     }
   ],
-  "generated_at": "2026-11-29T11:39:59+09:00"
+  "generated_at": "2026-11-29T16:40:12+09:00"
 }
