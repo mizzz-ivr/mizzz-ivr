@@ -5,12 +5,26 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 4,
+    "commits": 6,
     "prs_opened": 4,
     "issues_created": 1,
-    "issues_completed": 1
+    "issues_completed": 3
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(bot): /game progress にゼンレスゾーンゼロの画像カードを追加する (#1089) (#1090)  * feat(bot): /game progress にゼン",
+      "url": "https://github.com/ivRooom/Herta/commit/fe25f10482327ea0b473075b223dba3a839fa805",
+      "at": "2026-11-29T11:05:45.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(community): チャンネル内ランキングと週間首位の供給を追加する (契約 v7、S10) (#1087)  * feat(community): チャンネル内ランキングと週間",
+      "url": "https://github.com/ivRooom/Herta/commit/e5682673161256460f50a1b2f7229c198b7f4a0e",
+      "at": "2026-11-29T09:56:27.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
@@ -26,26 +40,12 @@
       "at": "2026-11-29T02:50:29.000+09:00"
     },
     {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-mcmod",
-      "title": "chore(contracts): Minecraft Activity bundle pin を v1.1.0 へ更新 (#38)",
-      "url": "https://github.com/ivRooom/ivrm-mcmod/commit/71e29e01b5456c56b8b95657888e77c35c57fc30",
-      "at": "2026-11-29T00:26:40.000+09:00"
-    },
-    {
-      "type": "commit",
+      "type": "done",
       "repo": "ivRooom/Herta",
-      "title": "feat(valorant): ポータル向け内部 API 基盤と読み取り・統計を追加する (S6-H1) (#1050) (#1083)  * feat(valorant): ポータル向け内部",
-      "url": "https://github.com/ivRooom/Herta/commit/56f24821c8c69fbcd9d3255ca26ce42518d71a3d",
-      "at": "2026-11-29T00:11:04.000+09:00"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1090 feat(bot): /game progress にゼンレスゾーンゼロの画像カードを追加する (#1089)",
-      "url": "https://github.com/ivRooom/Herta/pull/1090",
-      "at": "2026-11-28T18:28:41Z"
+      "title": "Issue #1089 feat(bot): /game progress にゼンレスゾーンゼロの画像カードを追加する",
+      "url": "https://github.com/ivRooom/Herta/issues/1089",
+      "at": "2026-11-29T02:05:48Z"
     }
   ],
-  "generated_at": "2026-11-29T06:41:20+09:00"
+  "generated_at": "2026-11-29T11:39:59+09:00"
 }

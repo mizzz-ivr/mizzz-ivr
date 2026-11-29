@@ -11,11 +11,11 @@
     "active_days": 27
   },
   "metrics": {
-    "commits": 372,
+    "commits": 374,
     "prs_opened": 370,
     "issues_created": 267,
-    "issues_completed": 163,
-    "activity_total": 1172
+    "issues_completed": 165,
+    "activity_total": 1176
   },
-  "generated_at": "2026-11-29T06:41:20+09:00"
+  "generated_at": "2026-11-29T11:39:59+09:00"
 }
