@@ -5,8 +5,8 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "status": {
-    "label": "BUILDING",
-    "symbol": "●",
+    "label": "RECENTLY ACTIVE",
+    "symbol": "◐",
     "last_activity_at": "2026-11-29T17:12:34Z"
   },
   "code_weather": {
@@ -106,7 +106,7 @@
     }
   ],
   "activity_stream": [],
-  "generated_at": "2026-11-30T02:57:54+09:00",
+  "generated_at": "2026-11-30T04:09:31+09:00",
   "ci_signal": {
     "label": "PASSING",
     "symbol": "●",
