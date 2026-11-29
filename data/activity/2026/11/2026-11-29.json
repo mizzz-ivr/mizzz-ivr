@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 6,
-    "prs_opened": 6,
+    "commits": 10,
+    "prs_opened": 9,
     "issues_created": 6,
-    "issues_completed": 3
+    "issues_completed": 7
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(studio): コミュニティ統計 read API に契約 v8（ゲーム iconUrl）を追加する (#1095) (#1098)",
+      "url": "https://github.com/ivRooom/Herta/commit/58602d92a98802abe4953c6c233bb6922f331933",
+      "at": "2026-11-29T19:18:08.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(studio): コミュニティ統計のゲーム同一性を自己修復化する (#1094) (#1097)",
+      "url": "https://github.com/ivRooom/Herta/commit/0195e2a3cacc2c03ecf6411114fc9ddd6eeec675",
+      "at": "2026-11-29T18:58:57.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "feat: 許可リストに cookie_token_v2 等を追加し v0.4.4 に上げる (#31) (#32)",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/c30f5472afbb0af186289f4c776bfaae13986c20",
+      "at": "2026-11-29T18:53:36.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(community): exclude guild leavers from board rankings (#1091) (#1096)",
+      "url": "https://github.com/ivRooom/Herta/commit/2648be1e008493f093ac5115055e9385b670ae30",
+      "at": "2026-11-29T16:45:17.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
       "title": "feat(bot): /game progress にゼンレスゾーンゼロの画像カードを追加する (#1089) (#1090)  * feat(bot): /game progress にゼン",
       "url": "https://github.com/ivRooom/Herta/commit/fe25f10482327ea0b473075b223dba3a839fa805",
       "at": "2026-11-29T11:05:45.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(community): チャンネル内ランキングと週間首位の供給を追加する (契約 v7、S10) (#1087)  * feat(community): チャンネル内ランキングと週間",
-      "url": "https://github.com/ivRooom/Herta/commit/e5682673161256460f50a1b2f7229c198b7f4a0e",
-      "at": "2026-11-29T09:56:27.000+09:00"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1096 feat(community): guild 脱退者をボードのランキングから除外する（#1091）",
-      "url": "https://github.com/ivRooom/Herta/pull/1096",
-      "at": "2026-11-29T06:43:43Z"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1095 コミュニティ統計 read API: ゲーム同一性へ iconUrl を追加する",
-      "url": "https://github.com/ivRooom/Herta/issues/1095",
-      "at": "2026-11-29T06:43:33Z"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1094 ゲーム同一性の自己修復化: 名前マッピング優先＋同名グループ合体（コミュニティ統計 read API）",
-      "url": "https://github.com/ivRooom/Herta/issues/1094",
-      "at": "2026-11-29T06:43:02Z"
     }
   ],
-  "generated_at": "2026-11-29T16:40:12+09:00"
+  "generated_at": "2026-11-29T20:00:56+09:00"
 }
