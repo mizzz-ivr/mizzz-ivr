@@ -5,12 +5,33 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 10,
-    "prs_opened": 9,
-    "issues_created": 6,
-    "issues_completed": 7
+    "commits": 13,
+    "prs_opened": 11,
+    "issues_created": 7,
+    "issues_completed": 9
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(valorant): ポータル API の本番配線を追加する (S6-G0, #1050) (#1101)  * feat(valorant): ポータル API の本番配線を追加す",
+      "url": "https://github.com/ivRooom/Herta/commit/be604728acd25eeb3b4af01b0c571cce3b026462",
+      "at": "2026-11-29T22:53:16.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "fix(community): coalesce overview insights totals so empty ranges return zeroed insights (#1099)",
+      "url": "https://github.com/ivRooom/Herta/commit/3360eb4e134aa89e72238243e5f93901fab90751",
+      "at": "2026-11-29T21:27:35.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(bot): /game progress の原神エンドゲームに幻想シアター／幽境の激戦の kind を先行対応する (#1092) (#1093)",
+      "url": "https://github.com/ivRooom/Herta/commit/fa52fb84e4bd0a98dbab6567fdc220c5b71932c9",
+      "at": "2026-11-29T20:49:48.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
@@ -24,28 +45,7 @@
       "title": "feat(studio): コミュニティ統計のゲーム同一性を自己修復化する (#1094) (#1097)",
       "url": "https://github.com/ivRooom/Herta/commit/0195e2a3cacc2c03ecf6411114fc9ddd6eeec675",
       "at": "2026-11-29T18:58:57.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "feat: 許可リストに cookie_token_v2 等を追加し v0.4.4 に上げる (#31) (#32)",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/c30f5472afbb0af186289f4c776bfaae13986c20",
-      "at": "2026-11-29T18:53:36.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(community): exclude guild leavers from board rankings (#1091) (#1096)",
-      "url": "https://github.com/ivRooom/Herta/commit/2648be1e008493f093ac5115055e9385b670ae30",
-      "at": "2026-11-29T16:45:17.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(bot): /game progress にゼンレスゾーンゼロの画像カードを追加する (#1089) (#1090)  * feat(bot): /game progress にゼン",
-      "url": "https://github.com/ivRooom/Herta/commit/fe25f10482327ea0b473075b223dba3a839fa805",
-      "at": "2026-11-29T11:05:45.000+09:00"
     }
   ],
-  "generated_at": "2026-11-29T20:00:56+09:00"
+  "generated_at": "2026-11-30T02:57:54+09:00"
 }
