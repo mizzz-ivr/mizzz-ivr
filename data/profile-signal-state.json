@@ -1,26 +1,26 @@
 {
   "schema_version": 4,
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "timezone": "Asia/Tokyo",
   "scope": "public",
   "github_login": "mizzz-ivr",
   "status": {
-    "label": "BUILDING",
-    "symbol": "●",
-    "last_activity_at": "2026-11-30T13:30:59Z"
+    "label": "RECENTLY ACTIVE",
+    "symbol": "◐",
+    "last_activity_at": "2026-11-30T18:12:15Z"
   },
   "code_weather": {
-    "label": "HEAVY CODING",
-    "icon": "⚡"
+    "label": "ACTIVE",
+    "icon": "🌤️"
   },
-  "streak": 21,
-  "activity_total": 22,
+  "streak": 22,
+  "activity_total": 7,
   "current_focus": {
     "repo": "ivRooom/Herta",
-    "score": 42,
-    "events": 23,
-    "last_activity_at": "2026-11-30T13:30:59Z",
-    "share": 52,
+    "score": 28,
+    "events": 15,
+    "last_activity_at": "2026-11-30T18:12:15Z",
+    "share": 100,
     "stack": [
       "TypeScript",
       "JavaScript",
@@ -29,13 +29,6 @@
     ]
   },
   "dev_pulse": [
-    {
-      "date": "2026-11-24",
-      "total": 37,
-      "commits": 14,
-      "prs": 11,
-      "issues": 12
-    },
     {
       "date": "2026-11-25",
       "total": 62,
@@ -77,24 +70,31 @@
       "commits": 7,
       "prs": 5,
       "issues": 10
+    },
+    {
+      "date": "2026-12-01",
+      "total": 7,
+      "commits": 1,
+      "prs": 3,
+      "issues": 3
     }
   ],
   "now_building": [
     {
       "repo": "ivRooom/Herta",
-      "score": 42,
-      "events": 23,
-      "last_activity_at": "2026-11-30T13:30:59Z",
-      "share": 52,
+      "score": 28,
+      "events": 15,
+      "last_activity_at": "2026-11-30T18:12:15Z",
+      "share": 100,
       "ci": {
         "label": "PASSING",
         "symbol": "●",
         "window_days": 7,
         "total_runs": 10,
-        "evaluated": 8,
-        "passed": 8,
+        "evaluated": 9,
+        "passed": 9,
         "failed": 0,
-        "ignored": 2,
+        "ignored": 1,
         "pass_rate": 100,
         "latest_conclusion": "success"
       },
@@ -103,78 +103,54 @@
         "symbol": "●",
         "reason": "active with passing recent CI"
       }
-    },
-    {
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "score": 38,
-      "events": 10,
-      "last_activity_at": "2026-11-30T09:08:48Z",
-      "share": 48,
-      "ci": {
-        "label": "NO SIGNAL",
-        "symbol": "○",
-        "window_days": 7,
-        "total_runs": 0,
-        "evaluated": 0,
-        "passed": 0,
-        "failed": 0,
-        "ignored": 0,
-        "pass_rate": null,
-        "latest_conclusion": null
-      },
-      "health": {
-        "label": "ACTIVE",
-        "symbol": "●",
-        "reason": "active; no evaluated CI signal"
-      }
     }
   ],
   "activity_stream": [
     {
       "label": "ISSUE",
       "repo": "ivRooom/Herta",
-      "title": "Opened issue #1110",
-      "url": "https://github.com/ivRooom/Herta/issues/1110",
-      "at": "2026-11-30T13:30:59Z"
-    },
-    {
-      "label": "RELEASE",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "Published v0.4.6",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/releases/tag/v0.4.6",
-      "at": "2026-11-30T09:08:48Z"
-    },
-    {
-      "label": "ISSUE",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "Closed issue #35",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/35",
-      "at": "2026-11-30T09:01:44Z"
+      "title": "Closed issue #1111",
+      "url": "https://github.com/ivRooom/Herta/issues/1111",
+      "at": "2026-11-30T17:58:15Z"
     },
     {
       "label": "PR",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "PR merged #36",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
-      "at": "2026-11-30T09:01:40Z"
+      "repo": "ivRooom/Herta",
+      "title": "PR merged #1113",
+      "url": "https://github.com/ivRooom/Herta",
+      "at": "2026-11-30T17:58:11Z"
+    },
+    {
+      "label": "PR",
+      "repo": "ivRooom/Herta",
+      "title": "Opened PR #1115",
+      "url": "https://github.com/ivRooom/Herta",
+      "at": "2026-11-30T17:22:17Z"
+    },
+    {
+      "label": "ISSUE",
+      "repo": "ivRooom/Herta",
+      "title": "Opened issue #1114",
+      "url": "https://github.com/ivRooom/Herta/issues/1114",
+      "at": "2026-11-30T17:09:26Z"
     }
   ],
-  "generated_at": "2026-11-30T22:57:31+09:00",
+  "generated_at": "2026-12-01T08:23:08+09:00",
   "ci_signal": {
     "label": "PASSING",
     "symbol": "●",
     "window_days": 7,
-    "evaluated": 8,
-    "passed": 8,
+    "evaluated": 9,
+    "passed": 9,
     "failed": 0,
-    "ignored": 2,
+    "ignored": 1,
     "pass_rate": 100,
     "repos_with_signal": 1
   },
   "dev_recap": {
     "tracked_from": "2026-08-25",
-    "tracked_days": 98,
-    "active_days": 87,
+    "tracked_days": 99,
+    "active_days": 88,
     "longest_streak": 27,
     "weekly": {
       "schema_version": 1,
@@ -184,39 +160,39 @@
       "github_login": "mizzz-ivr",
       "coverage": {
         "start_date": "2026-11-30",
-        "end_date": "2026-11-30",
-        "tracked_days": 1,
-        "active_days": 1
+        "end_date": "2026-12-01",
+        "tracked_days": 2,
+        "active_days": 2
       },
       "metrics": {
-        "commits": 7,
-        "prs_opened": 5,
-        "issues_created": 6,
-        "issues_completed": 4,
-        "activity_total": 22
+        "commits": 8,
+        "prs_opened": 8,
+        "issues_created": 8,
+        "issues_completed": 5,
+        "activity_total": 29
       },
-      "generated_at": "2026-11-30T22:57:31+09:00"
+      "generated_at": "2026-12-01T08:23:08+09:00"
     },
     "monthly": {
       "schema_version": 1,
-      "period": "2026-11",
+      "period": "2026-12",
       "timezone": "Asia/Tokyo",
       "scope": "public",
       "github_login": "mizzz-ivr",
       "coverage": {
-        "start_date": "2026-11-01",
-        "end_date": "2026-11-30",
-        "tracked_days": 30,
-        "active_days": 28
+        "start_date": "2026-12-01",
+        "end_date": "2026-12-01",
+        "tracked_days": 1,
+        "active_days": 1
       },
       "metrics": {
-        "commits": 388,
-        "prs_opened": 382,
-        "issues_created": 279,
-        "issues_completed": 175,
-        "activity_total": 1224
+        "commits": 1,
+        "prs_opened": 3,
+        "issues_created": 2,
+        "issues_completed": 1,
+        "activity_total": 7
       },
-      "generated_at": "2026-11-30T22:57:31+09:00"
+      "generated_at": "2026-12-01T08:23:08+09:00"
     },
     "achievements": [
       {
@@ -263,29 +239,29 @@
   "tracked_summary": {
     "year": 2026,
     "yearly": {
-      "tracked_days": 98,
-      "active_days": 87,
+      "tracked_days": 99,
+      "active_days": 88,
       "first_date": "2026-08-25",
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "metrics": {
-        "commits": 2392,
-        "prs_opened": 937,
-        "issues_created": 596,
-        "issues_completed": 311,
-        "activity_total": 4236
+        "commits": 2393,
+        "prs_opened": 940,
+        "issues_created": 598,
+        "issues_completed": 312,
+        "activity_total": 4243
       }
     },
     "lifetime": {
-      "tracked_days": 98,
-      "active_days": 87,
+      "tracked_days": 99,
+      "active_days": 88,
       "first_date": "2026-08-25",
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "metrics": {
-        "commits": 2392,
-        "prs_opened": 937,
-        "issues_created": 596,
-        "issues_completed": 311,
-        "activity_total": 4236
+        "commits": 2393,
+        "prs_opened": 940,
+        "issues_created": 598,
+        "issues_completed": 312,
+        "activity_total": 4243
       }
     }
   }

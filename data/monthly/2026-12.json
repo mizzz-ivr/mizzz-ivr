@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "period": "2026-12",
+  "timezone": "Asia/Tokyo",
+  "scope": "public",
+  "github_login": "mizzz-ivr",
+  "coverage": {
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-01",
+    "tracked_days": 1,
+    "active_days": 1
+  },
+  "metrics": {
+    "commits": 1,
+    "prs_opened": 3,
+    "issues_created": 2,
+    "issues_completed": 1,
+    "activity_total": 7
+  },
+  "generated_at": "2026-12-01T08:23:08+09:00"
+}
