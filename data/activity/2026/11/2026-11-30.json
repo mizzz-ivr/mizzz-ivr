@@ -7,7 +7,7 @@
   "metrics": {
     "commits": 7,
     "prs_opened": 5,
-    "issues_created": 5,
+    "issues_created": 6,
     "issues_completed": 4
   },
   "activity": [
@@ -40,12 +40,12 @@
       "at": "2026-11-30T13:42:13.000+09:00"
     },
     {
-      "type": "commit",
+      "type": "issue",
       "repo": "ivRooom/Herta",
-      "title": "feat(bot): /game progress 原神カードにエンドコンテンツ帯を追加する (#1104) (#1105)",
-      "url": "https://github.com/ivRooom/Herta/commit/9895412585533a9c16c1df991a29dcf974493954",
-      "at": "2026-11-30T12:21:19.000+09:00"
+      "title": "Issue #1110 アチーブメント通知を全部Web通知にする (discord_min_rank=none 対応)",
+      "url": "https://github.com/ivRooom/Herta/issues/1110",
+      "at": "2026-11-30T13:30:51Z"
     }
   ],
-  "generated_at": "2026-11-30T19:08:13+09:00"
+  "generated_at": "2026-11-30T22:57:31+09:00"
 }

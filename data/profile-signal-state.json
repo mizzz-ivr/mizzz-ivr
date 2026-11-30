@@ -7,20 +7,20 @@
   "status": {
     "label": "BUILDING",
     "symbol": "●",
-    "last_activity_at": "2026-11-30T09:08:48Z"
+    "last_activity_at": "2026-11-30T13:30:59Z"
   },
   "code_weather": {
     "label": "HEAVY CODING",
     "icon": "⚡"
   },
   "streak": 21,
-  "activity_total": 21,
+  "activity_total": 22,
   "current_focus": {
     "repo": "ivRooom/Herta",
-    "score": 40,
-    "events": 22,
-    "last_activity_at": "2026-11-30T05:43:43Z",
-    "share": 51,
+    "score": 42,
+    "events": 23,
+    "last_activity_at": "2026-11-30T13:30:59Z",
+    "share": 52,
     "stack": [
       "TypeScript",
       "JavaScript",
@@ -73,19 +73,19 @@
     },
     {
       "date": "2026-11-30",
-      "total": 21,
+      "total": 22,
       "commits": 7,
       "prs": 5,
-      "issues": 9
+      "issues": 10
     }
   ],
   "now_building": [
     {
       "repo": "ivRooom/Herta",
-      "score": 40,
-      "events": 22,
-      "last_activity_at": "2026-11-30T05:43:43Z",
-      "share": 51,
+      "score": 42,
+      "events": 23,
+      "last_activity_at": "2026-11-30T13:30:59Z",
+      "share": 52,
       "ci": {
         "label": "PASSING",
         "symbol": "●",
@@ -109,7 +109,7 @@
       "score": 38,
       "events": 10,
       "last_activity_at": "2026-11-30T09:08:48Z",
-      "share": 49,
+      "share": 48,
       "ci": {
         "label": "NO SIGNAL",
         "symbol": "○",
@@ -131,6 +131,13 @@
   ],
   "activity_stream": [
     {
+      "label": "ISSUE",
+      "repo": "ivRooom/Herta",
+      "title": "Opened issue #1110",
+      "url": "https://github.com/ivRooom/Herta/issues/1110",
+      "at": "2026-11-30T13:30:59Z"
+    },
+    {
       "label": "RELEASE",
       "repo": "ivRooom/ivrm-hoyolab-extension",
       "title": "Published v0.4.6",
@@ -150,16 +157,9 @@
       "title": "PR merged #36",
       "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
       "at": "2026-11-30T09:01:40Z"
-    },
-    {
-      "label": "PR",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "Opened PR #36",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
-      "at": "2026-11-30T08:53:52Z"
     }
   ],
-  "generated_at": "2026-11-30T19:08:13+09:00",
+  "generated_at": "2026-11-30T22:57:31+09:00",
   "ci_signal": {
     "label": "PASSING",
     "symbol": "●",
@@ -191,11 +191,11 @@
       "metrics": {
         "commits": 7,
         "prs_opened": 5,
-        "issues_created": 5,
+        "issues_created": 6,
         "issues_completed": 4,
-        "activity_total": 21
+        "activity_total": 22
       },
-      "generated_at": "2026-11-30T19:08:13+09:00"
+      "generated_at": "2026-11-30T22:57:31+09:00"
     },
     "monthly": {
       "schema_version": 1,
@@ -212,11 +212,11 @@
       "metrics": {
         "commits": 388,
         "prs_opened": 382,
-        "issues_created": 278,
+        "issues_created": 279,
         "issues_completed": 175,
-        "activity_total": 1223
+        "activity_total": 1224
       },
-      "generated_at": "2026-11-30T19:08:13+09:00"
+      "generated_at": "2026-11-30T22:57:31+09:00"
     },
     "achievements": [
       {
@@ -270,9 +270,9 @@
       "metrics": {
         "commits": 2392,
         "prs_opened": 937,
-        "issues_created": 595,
+        "issues_created": 596,
         "issues_completed": 311,
-        "activity_total": 4235
+        "activity_total": 4236
       }
     },
     "lifetime": {
@@ -283,9 +283,9 @@
       "metrics": {
         "commits": 2392,
         "prs_opened": 937,
-        "issues_created": 595,
+        "issues_created": 596,
         "issues_completed": 311,
-        "activity_total": 4235
+        "activity_total": 4236
       }
     }
   }
