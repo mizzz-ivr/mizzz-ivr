@@ -5,8 +5,8 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "status": {
-    "label": "RECENTLY ACTIVE",
-    "symbol": "◐",
+    "label": "OFFLINE",
+    "symbol": "○",
     "last_activity_at": "2026-11-29T17:12:34Z"
   },
   "code_weather": {
@@ -87,35 +87,35 @@
       "last_activity_at": "2026-11-29T17:12:34Z",
       "share": 100,
       "ci": {
-        "label": "PASSING",
-        "symbol": "●",
+        "label": "ATTENTION",
+        "symbol": "!",
         "window_days": 7,
         "total_runs": 10,
-        "evaluated": 9,
-        "passed": 9,
-        "failed": 0,
-        "ignored": 1,
-        "pass_rate": 100,
+        "evaluated": 10,
+        "passed": 6,
+        "failed": 4,
+        "ignored": 0,
+        "pass_rate": 60,
         "latest_conclusion": "success"
       },
       "health": {
-        "label": "HEALTHY",
-        "symbol": "●",
-        "reason": "active with passing recent CI"
+        "label": "ATTENTION",
+        "symbol": "!",
+        "reason": "recent CI needs attention"
       }
     }
   ],
   "activity_stream": [],
-  "generated_at": "2026-11-30T04:09:31+09:00",
+  "generated_at": "2026-11-30T09:26:04+09:00",
   "ci_signal": {
-    "label": "PASSING",
-    "symbol": "●",
+    "label": "ATTENTION",
+    "symbol": "!",
     "window_days": 7,
-    "evaluated": 9,
-    "passed": 9,
-    "failed": 0,
-    "ignored": 1,
-    "pass_rate": 100,
+    "evaluated": 10,
+    "passed": 6,
+    "failed": 4,
+    "ignored": 0,
+    "pass_rate": 60,
     "repos_with_signal": 1
   },
   "dev_recap": {
