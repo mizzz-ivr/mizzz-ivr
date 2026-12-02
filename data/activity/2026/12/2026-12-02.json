@@ -6,11 +6,25 @@
   "github_login": "mizzz-ivr",
   "metrics": {
     "commits": 2,
-    "prs_opened": 1,
-    "issues_created": 0,
+    "prs_opened": 2,
+    "issues_created": 1,
     "issues_completed": 2
   },
   "activity": [
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1118 feat(bot): ホワイトリスト審査通知を即時通知+3時間リマインド+ボタン操作に改善する (#985)",
+      "url": "https://github.com/ivRooom/Herta/pull/1118",
+      "at": "2026-12-02T10:05:15Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1117 [P2][Discord審査] submission-review プラグインにプロフィール種別を追加する",
+      "url": "https://github.com/ivRooom/Herta/issues/1117",
+      "at": "2026-12-02T06:17:03Z"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
@@ -31,21 +45,7 @@
       "title": "Issue #1078 S6-W連携: 人狼モードの Web 向け API 拡張（ポータル向け）",
       "url": "https://github.com/ivRooom/Herta/issues/1078",
       "at": "2026-12-01T18:53:06Z"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1116 feat(valorant): 人狼のポータル API を追加する (S6-W-H, #1078)",
-      "url": "https://github.com/ivRooom/Herta/pull/1116",
-      "at": "2026-12-01T18:32:49Z"
-    },
-    {
-      "type": "done",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1110 アチーブメント通知を全部Web通知にする (discord_min_rank=none 対応)",
-      "url": "https://github.com/ivRooom/Herta/issues/1110",
-      "at": "2026-12-01T18:12:41Z"
     }
   ],
-  "generated_at": "2026-12-02T11:59:29+09:00"
+  "generated_at": "2026-12-02T19:42:46+09:00"
 }
