@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "timezone": "Asia/Tokyo",
+  "scope": "public",
+  "github_login": "mizzz-ivr",
+  "metrics": {
+    "commits": 2,
+    "prs_opened": 1,
+    "issues_created": 0,
+    "issues_completed": 2
+  },
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(valorant): 人狼のポータル API を追加する (S6-W-H, #1078) (#1116)",
+      "url": "https://github.com/ivRooom/Herta/commit/0632ec90a92e9a6d0e7aeaec7a2ccf09cc88c8ba",
+      "at": "2026-12-02T03:48:22.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(worker): アチーブメント通知の下限 none で全ランクを Web 行きにする (#1110) (#1112)",
+      "url": "https://github.com/ivRooom/Herta/commit/22042c3e6873bacdcc8be51fbba23b4393a0250f",
+      "at": "2026-12-02T03:12:37.000+09:00"
+    },
+    {
+      "type": "done",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1078 S6-W連携: 人狼モードの Web 向け API 拡張（ポータル向け）",
+      "url": "https://github.com/ivRooom/Herta/issues/1078",
+      "at": "2026-12-01T18:53:06Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1116 feat(valorant): 人狼のポータル API を追加する (S6-W-H, #1078)",
+      "url": "https://github.com/ivRooom/Herta/pull/1116",
+      "at": "2026-12-01T18:32:49Z"
+    },
+    {
+      "type": "done",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1110 アチーブメント通知を全部Web通知にする (discord_min_rank=none 対応)",
+      "url": "https://github.com/ivRooom/Herta/issues/1110",
+      "at": "2026-12-01T18:12:41Z"
+    }
+  ],
+  "generated_at": "2026-12-02T11:59:29+09:00"
+}
