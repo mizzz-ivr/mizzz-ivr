@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 2,
-    "prs_opened": 2,
+    "commits": 5,
+    "prs_opened": 4,
     "issues_created": 1,
-    "issues_completed": 2
+    "issues_completed": 3
   },
   "activity": [
     {
-      "type": "pr",
+      "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "PR #1118 feat(bot): ホワイトリスト審査通知を即時通知+3時間リマインド+ボタン操作に改善する (#985)",
-      "url": "https://github.com/ivRooom/Herta/pull/1118",
-      "at": "2026-12-02T10:05:15Z"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1117 [P2][Discord審査] submission-review プラグインにプロフィール種別を追加する",
-      "url": "https://github.com/ivRooom/Herta/issues/1117",
-      "at": "2026-12-02T06:17:03Z"
+      "title": "feat(bot): submission-review プラグインにプロフィール種別を追加する (#1117) (#1119)",
+      "url": "https://github.com/ivRooom/Herta/commit/e4bf6628b3b80e8156fd050d9a621a2a548fbc75",
+      "at": "2026-12-02T23:24:18.000+09:00"
     },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "feat(valorant): 人狼のポータル API を追加する (S6-W-H, #1078) (#1116)",
-      "url": "https://github.com/ivRooom/Herta/commit/0632ec90a92e9a6d0e7aeaec7a2ccf09cc88c8ba",
-      "at": "2026-12-02T03:48:22.000+09:00"
+      "title": "feat(bot): ホワイトリスト審査通知を即時通知+3時間リマインド+ボタン操作に改善する (#985) (#1118)",
+      "url": "https://github.com/ivRooom/Herta/commit/c6a6adf6b68b51959c18db36d1f7448e7ec9e0cf",
+      "at": "2026-12-02T23:09:22.000+09:00"
     },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "feat(worker): アチーブメント通知の下限 none で全ランクを Web 行きにする (#1110) (#1112)",
-      "url": "https://github.com/ivRooom/Herta/commit/22042c3e6873bacdcc8be51fbba23b4393a0250f",
-      "at": "2026-12-02T03:12:37.000+09:00"
+      "title": "fix(security): Grypeゲート対象の脆弱性を解消する（依存更新とbusybox 1.37.0-r15ピン留め） (#1120)",
+      "url": "https://github.com/ivRooom/Herta/commit/c725a8725bc8b38573387b5d93cc00d2580d3d96",
+      "at": "2026-12-02T22:52:15.000+09:00"
     },
     {
       "type": "done",
       "repo": "ivRooom/Herta",
-      "title": "Issue #1078 S6-W連携: 人狼モードの Web 向け API 拡張（ポータル向け）",
-      "url": "https://github.com/ivRooom/Herta/issues/1078",
-      "at": "2026-12-01T18:53:06Z"
+      "title": "Issue #985 Minecraft ホワイトリスト審査通知の改善: 即時通知・3時間リマインド・ボタン操作・通知先チャンネル変更",
+      "url": "https://github.com/ivRooom/Herta/issues/985",
+      "at": "2026-12-02T14:09:26Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1120 fix(security): Grypeゲート対象の脆弱性を解消する（依存更新 + busybox 1.37.0-r15）",
+      "url": "https://github.com/ivRooom/Herta/pull/1120",
+      "at": "2026-12-02T13:40:46Z"
     }
   ],
-  "generated_at": "2026-12-02T19:42:46+09:00"
+  "generated_at": "2026-12-03T11:37:12+09:00"
 }
