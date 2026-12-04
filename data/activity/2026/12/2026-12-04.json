@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "timezone": "Asia/Tokyo",
+  "scope": "public",
+  "github_login": "mizzz-ivr",
+  "metrics": {
+    "commits": 0,
+    "prs_opened": 1,
+    "issues_created": 0,
+    "issues_completed": 0
+  },
+  "activity": [
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1121 feat(bot): デイリー告知を暦日モデル（00:00 JST）へ統一する (ivrm-web #2523)",
+      "url": "https://github.com/ivRooom/Herta/pull/1121",
+      "at": "2026-12-04T02:17:04Z"
+    }
+  ],
+  "generated_at": "2026-12-04T13:31:27+09:00"
+}
