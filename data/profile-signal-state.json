@@ -7,19 +7,19 @@
   "status": {
     "label": "RECENTLY ACTIVE",
     "symbol": "◐",
-    "last_activity_at": "2026-12-04T15:43:12Z"
+    "last_activity_at": "2026-12-04T17:54:13Z"
   },
   "code_weather": {
-    "label": "REST DAY",
-    "icon": "🌙"
+    "label": "LIGHT CODING",
+    "icon": "☁️"
   },
   "streak": 2,
-  "activity_total": 0,
+  "activity_total": 3,
   "current_focus": {
     "repo": "ivRooom/ivrm-hoyolab-extension",
-    "score": 2,
-    "events": 1,
-    "last_activity_at": "2026-12-04T15:43:12Z",
+    "score": 8,
+    "events": 3,
+    "last_activity_at": "2026-12-04T17:54:13Z",
     "share": 100,
     "stack": [
       "JavaScript",
@@ -72,14 +72,53 @@
     },
     {
       "date": "2026-12-05",
-      "total": 0,
+      "total": 3,
       "commits": 0,
-      "prs": 0,
-      "issues": 0
+      "prs": 1,
+      "issues": 2
     }
   ],
-  "now_building": [],
+  "now_building": [
+    {
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "score": 8,
+      "events": 3,
+      "last_activity_at": "2026-12-04T17:54:13Z",
+      "share": 100,
+      "ci": {
+        "label": "NO SIGNAL",
+        "symbol": "○",
+        "window_days": 7,
+        "total_runs": 0,
+        "evaluated": 0,
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0,
+        "pass_rate": null,
+        "latest_conclusion": null
+      },
+      "health": {
+        "label": "ACTIVE",
+        "symbol": "●",
+        "reason": "active; no evaluated CI signal"
+      }
+    }
+  ],
   "activity_stream": [
+    {
+      "label": "PR",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "Opened PR #39",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
+      "at": "2026-12-04T17:54:13Z"
+    },
+    {
+      "label": "ISSUE",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "Opened issue #38",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/38",
+      "at": "2026-12-04T17:18:26Z"
+    },
     {
       "label": "ISSUE",
       "repo": "ivRooom/ivrm-hoyolab-extension",
@@ -88,7 +127,7 @@
       "at": "2026-12-04T15:43:12Z"
     }
   ],
-  "generated_at": "2026-12-05T02:07:52+09:00",
+  "generated_at": "2026-12-05T07:35:21+09:00",
   "ci_signal": {
     "label": "NO SIGNAL",
     "symbol": "○",
@@ -103,7 +142,7 @@
   "dev_recap": {
     "tracked_from": "2026-08-25",
     "tracked_days": 103,
-    "active_days": 90,
+    "active_days": 91,
     "longest_streak": 27,
     "weekly": {
       "schema_version": 1,
@@ -115,16 +154,16 @@
         "start_date": "2026-11-30",
         "end_date": "2026-12-05",
         "tracked_days": 6,
-        "active_days": 4
+        "active_days": 5
       },
       "metrics": {
         "commits": 15,
-        "prs_opened": 13,
-        "issues_created": 9,
+        "prs_opened": 14,
+        "issues_created": 11,
         "issues_completed": 9,
-        "activity_total": 46
+        "activity_total": 49
       },
-      "generated_at": "2026-12-05T00:01:25+09:00"
+      "generated_at": "2026-12-05T07:35:21+09:00"
     },
     "monthly": {
       "schema_version": 1,
@@ -136,16 +175,16 @@
         "start_date": "2026-12-01",
         "end_date": "2026-12-05",
         "tracked_days": 5,
-        "active_days": 3
+        "active_days": 4
       },
       "metrics": {
         "commits": 8,
-        "prs_opened": 8,
-        "issues_created": 3,
+        "prs_opened": 9,
+        "issues_created": 5,
         "issues_completed": 5,
-        "activity_total": 24
+        "activity_total": 27
       },
-      "generated_at": "2026-12-05T00:01:25+09:00"
+      "generated_at": "2026-12-05T07:35:21+09:00"
     },
     "achievements": [
       {
@@ -193,28 +232,28 @@
     "year": 2026,
     "yearly": {
       "tracked_days": 103,
-      "active_days": 90,
+      "active_days": 91,
       "first_date": "2026-08-25",
       "last_date": "2026-12-05",
       "metrics": {
         "commits": 2400,
-        "prs_opened": 945,
-        "issues_created": 599,
+        "prs_opened": 946,
+        "issues_created": 601,
         "issues_completed": 316,
-        "activity_total": 4260
+        "activity_total": 4263
       }
     },
     "lifetime": {
       "tracked_days": 103,
-      "active_days": 90,
+      "active_days": 91,
       "first_date": "2026-08-25",
       "last_date": "2026-12-05",
       "metrics": {
         "commits": 2400,
-        "prs_opened": 945,
-        "issues_created": 599,
+        "prs_opened": 946,
+        "issues_created": 601,
         "issues_completed": 316,
-        "activity_total": 4260
+        "activity_total": 4263
       }
     }
   }
