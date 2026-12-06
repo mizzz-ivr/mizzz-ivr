@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "timezone": "Asia/Tokyo",
+  "scope": "public",
+  "github_login": "mizzz-ivr",
+  "metrics": {
+    "commits": 0,
+    "prs_opened": 0,
+    "issues_created": 1,
+    "issues_completed": 0
+  },
+  "activity": [
+    {
+      "type": "issue",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "Issue #42 (将来対応) 白銀の城 (Silver Palace) の拡張対応 — リリース後に着手",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/42",
+      "at": "2026-12-06T17:25:38Z"
+    }
+  ],
+  "generated_at": "2026-12-07T02:58:30+09:00"
+}
