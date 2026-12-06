@@ -6,10 +6,25 @@
   "github_login": "mizzz-ivr",
   "metrics": {
     "commits": 0,
-    "prs_opened": 0,
-    "issues_created": 0,
+    "prs_opened": 1,
+    "issues_created": 1,
     "issues_completed": 0
   },
-  "activity": [],
-  "generated_at": "2026-12-06T00:57:39+09:00"
+  "activity": [
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1123 feat(valorant): ポータル向け VC スナップショット ルートを追加する (S9-2, #1122)",
+      "url": "https://github.com/ivRooom/Herta/pull/1123",
+      "at": "2026-12-06T03:52:03Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1122 feat(valorant): ポータル向け VC スナップショット ルートを追加する (S9-2)",
+      "url": "https://github.com/ivRooom/Herta/issues/1122",
+      "at": "2026-12-06T03:33:24Z"
+    }
+  ],
+  "generated_at": "2026-12-06T16:47:00+09:00"
 }
