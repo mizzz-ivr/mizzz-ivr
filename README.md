@@ -55,8 +55,8 @@
 
 <table width="100%">
   <tr>
-    <td width="62%" valign="top"><strong><a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong><br/><sub>weighted activity 100% · score 14 · 8 events</sub></td>
-    <td width="38%" valign="top"><strong>CURRENT STACK</strong><br/><code>JavaScript</code> <code>CSS</code> <code>HTML</code></td>
+    <td width="62%" valign="top"><strong><a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong><br/><sub>weighted activity 100% · score 11 · 5 events</sub></td>
+    <td width="38%" valign="top"><strong>CURRENT STACK</strong><br/><sub>technology data will refresh on the next full run</sub></td>
   </tr>
 </table>
 <!-- PROFILE-SIGNAL:FOCUS:END -->
@@ -83,7 +83,7 @@
 <!-- PROFILE-SIGNAL:NOW-BUILDING:START -->
 ## NOW BUILDING // Active repositories
 
-<table width="100%"><tr><td width="33%" valign="top"><strong>01 · <a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong><br/><sub>100% weighted · ACTIVE · CI N/A<br/>last activity · 04:26 JST</sub></td><td width="33%" valign="top"><sub>—</sub></td><td width="33%" valign="top"><sub>—</sub></td></tr></table>
+<table width="100%"><tr><td width="33%" valign="top"><strong>01 · <a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong><br/><sub>100% weighted · ACTIVE · CI N/A<br/>last activity · 04:23 JST</sub></td><td width="33%" valign="top"><sub>—</sub></td><td width="33%" valign="top"><sub>—</sub></td></tr></table>
 <!-- PROFILE-SIGNAL:NOW-BUILDING:END -->
 
 <!-- PROFILE-SIGNAL:ACTIVITY-STREAM:START -->
@@ -91,10 +91,10 @@
 
 <table width="100%">
   <tbody>
-    <tr><td width="10%"><code>04:26</code></td><td width="14%"><code>ISSUE</code></td><td><strong><a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong> — <a href="https://github.com/ivRooom/ivrm-hoyolab-extension/issues/38">Issue #38を完了</a></td></tr>
-    <tr><td width="10%"><code>04:23</code></td><td width="14%"><code>PR</code></td><td><strong><a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong> — <a href="https://github.com/ivRooom/ivrm-hoyolab-extension">PR #43をマージ</a></td></tr>
-    <tr><td width="10%"><code>03:49</code></td><td width="14%"><code>PR</code></td><td><strong><a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong> — <a href="https://github.com/ivRooom/ivrm-hoyolab-extension">PR #43を作成</a></td></tr>
-    <tr><td width="10%"><code>03:46</code></td><td width="14%"><code>PUSH</code></td><td><strong><a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong> — <a href="https://github.com/ivRooom/ivrm-hoyolab-extension/commits">feat/petitplanet-checkin-38へ1コミットをPush</a></td></tr>
+    <tr><td width="10%"><code>04:23</code></td><td width="14%"><code>PUSH</code></td><td><strong><a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong> — <a href="https://github.com/ivRooom/ivrm-hoyolab-extension/commits">1 commit pushed</a></td></tr>
+    <tr><td width="10%"><code>04:22</code></td><td width="14%"><code>PUSH</code></td><td><strong><a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong> — <a href="https://github.com/ivRooom/ivrm-hoyolab-extension/commits">1 commit pushed</a></td></tr>
+    <tr><td width="10%"><code>04:26</code></td><td width="14%"><code>ISSUE</code></td><td><strong><a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong> — <a href="https://github.com/ivRooom/ivrm-hoyolab-extension">Closed issue</a></td></tr>
+    <tr><td width="10%"><code>03:49</code></td><td width="14%"><code>PR</code></td><td><strong><a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong> — <a href="https://github.com/ivRooom/ivrm-hoyolab-extension">Opened PR</a></td></tr>
   </tbody>
 </table>
 <!-- PROFILE-SIGNAL:ACTIVITY-STREAM:END -->

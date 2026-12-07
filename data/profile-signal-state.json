@@ -17,15 +17,11 @@
   "activity_total": 5,
   "current_focus": {
     "repo": "ivRooom/ivrm-hoyolab-extension",
-    "score": 14,
-    "events": 8,
-    "last_activity_at": "2026-12-06T19:26:30Z",
+    "score": 11,
+    "events": 5,
+    "last_activity_at": "2026-12-07T04:23:12.000+09:00",
     "share": 100,
-    "stack": [
-      "JavaScript",
-      "CSS",
-      "HTML"
-    ]
+    "stack": []
   },
   "dev_pulse": [
     {
@@ -81,9 +77,9 @@
   "now_building": [
     {
       "repo": "ivRooom/ivrm-hoyolab-extension",
-      "score": 14,
-      "events": 8,
-      "last_activity_at": "2026-12-06T19:26:30Z",
+      "score": 11,
+      "events": 5,
+      "last_activity_at": "2026-12-07T04:23:12.000+09:00",
       "share": 100,
       "ci": {
         "label": "NO SIGNAL",
@@ -106,35 +102,35 @@
   ],
   "activity_stream": [
     {
+      "label": "PUSH",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "1 commit pushed",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commits",
+      "at": "2026-12-07T04:23:12.000+09:00"
+    },
+    {
+      "label": "PUSH",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "1 commit pushed",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commits",
+      "at": "2026-12-07T04:22:19.000+09:00"
+    },
+    {
       "label": "ISSUE",
       "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "Closed issue #38",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/38",
+      "title": "Closed issue",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
       "at": "2026-12-06T19:26:30Z"
     },
     {
       "label": "PR",
       "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "PR merged #43",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
-      "at": "2026-12-06T19:23:12Z"
-    },
-    {
-      "label": "PR",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "Opened PR #43",
+      "title": "Opened PR",
       "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
       "at": "2026-12-06T18:49:17Z"
-    },
-    {
-      "label": "PUSH",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "1 commit pushed to feat/petitplanet-checkin-38",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commits",
-      "at": "2026-12-06T18:46:38Z"
     }
   ],
-  "generated_at": "2026-12-07T20:44:51+09:00",
+  "generated_at": "2026-12-07T22:48:05+09:00",
   "ci_signal": {
     "label": "NO SIGNAL",
     "symbol": "○",
