@@ -5,12 +5,40 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
-    "prs_opened": 0,
+    "commits": 2,
+    "prs_opened": 1,
     "issues_created": 1,
-    "issues_completed": 0
+    "issues_completed": 1
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "プチプラネットの自動チェックインとコード交換を追加する (#38) (#43)  * feat: プチプラネットの自動チェックインとコード交換を追加する (#38)  * feat(petit",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/80101a8e41dd6d872cc5326752a527b02feb5886",
+      "at": "2026-12-07T04:23:12.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "プチプラネットの自動チェックインとコード交換を追加する (#38) (#43)  * feat: プチプラネットの自動チェックインとコード交換を追加する (#38)  * feat(petit",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/9da3e37bd72cdfe9c94b3fdfef71c55a3fdb159d",
+      "at": "2026-12-07T04:22:19.000+09:00"
+    },
+    {
+      "type": "done",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "Issue #38 プチプラネット対応: チェックイン追加 (コード交換は Web 交換確認時のみ)",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/38",
+      "at": "2026-12-06T19:26:30Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "PR #43 プチプラネットの自動チェックインとコード交換を追加する (#38)",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/pull/43",
+      "at": "2026-12-06T18:49:17Z"
+    },
     {
       "type": "issue",
       "repo": "ivRooom/ivrm-hoyolab-extension",
@@ -19,5 +47,5 @@
       "at": "2026-12-06T17:25:38Z"
     }
   ],
-  "generated_at": "2026-12-07T02:58:30+09:00"
+  "generated_at": "2026-12-07T09:21:53+09:00"
 }
