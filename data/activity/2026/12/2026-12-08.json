@@ -6,7 +6,7 @@
   "github_login": "mizzz-ivr",
   "metrics": {
     "commits": 1,
-    "prs_opened": 1,
+    "prs_opened": 2,
     "issues_created": 0,
     "issues_completed": 0
   },
@@ -20,11 +20,18 @@
     },
     {
       "type": "pr",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "PR #44 feat: Chrome Web Store 読み取り専用版の提出準備を main ベースで再構築する (#4)",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/pull/44",
+      "at": "2026-12-08T02:30:28Z"
+    },
+    {
+      "type": "pr",
       "repo": "ivRooom/Herta",
       "title": "PR #1124 fix(deps): cross-spawn を 7.1.1 へ更新（CVE-2026-137197）",
       "url": "https://github.com/ivRooom/Herta/pull/1124",
       "at": "2026-12-07T21:46:48Z"
     }
   ],
-  "generated_at": "2026-12-08T10:38:26+09:00"
+  "generated_at": "2026-12-08T13:27:43+09:00"
 }
