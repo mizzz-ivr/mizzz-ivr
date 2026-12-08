@@ -5,12 +5,19 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 1,
+    "commits": 2,
     "prs_opened": 2,
     "issues_created": 0,
     "issues_completed": 0
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "fix(deps): cross-spawn を 7.1.1 へ更新 (CVE-2026-137197) (#1124)",
+      "url": "https://github.com/ivRooom/Herta/commit/a288b48bc4d5ea41d32a18eee8b7b82b2a92f485",
+      "at": "2026-12-08T20:15:09.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/ivrm-hoyolab-extension",
@@ -33,5 +40,5 @@
       "at": "2026-12-07T21:46:48Z"
     }
   ],
-  "generated_at": "2026-12-08T13:27:43+09:00"
+  "generated_at": "2026-12-08T20:24:14+09:00"
 }

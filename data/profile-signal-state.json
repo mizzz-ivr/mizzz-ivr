@@ -5,22 +5,22 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "status": {
-    "label": "RECENTLY ACTIVE",
-    "symbol": "◐",
-    "last_activity_at": "2026-12-08T02:39:38Z"
+    "label": "BUILDING",
+    "symbol": "●",
+    "last_activity_at": "2026-12-08T11:15:10Z"
   },
   "code_weather": {
     "label": "LIGHT CODING",
     "icon": "☁️"
   },
   "streak": 5,
-  "activity_total": 3,
+  "activity_total": 4,
   "current_focus": {
     "repo": "ivRooom/ivrm-hoyolab-extension",
     "score": 16,
     "events": 4,
     "last_activity_at": "2026-12-08T02:39:38Z",
-    "share": 80,
+    "share": 76,
     "stack": [
       "JavaScript",
       "CSS",
@@ -72,8 +72,8 @@
     },
     {
       "date": "2026-12-08",
-      "total": 3,
-      "commits": 1,
+      "total": 4,
+      "commits": 2,
       "prs": 2,
       "issues": 0
     }
@@ -84,7 +84,7 @@
       "score": 16,
       "events": 4,
       "last_activity_at": "2026-12-08T02:39:38Z",
-      "share": 80,
+      "share": 76,
       "ci": {
         "label": "NO SIGNAL",
         "symbol": "○",
@@ -105,20 +105,20 @@
     },
     {
       "repo": "ivRooom/Herta",
-      "score": 4,
-      "events": 1,
-      "last_activity_at": "2026-12-07T21:46:48Z",
-      "share": 20,
+      "score": 5,
+      "events": 2,
+      "last_activity_at": "2026-12-08T11:15:10Z",
+      "share": 24,
       "ci": {
-        "label": "STABLE",
+        "label": "PASSING",
         "symbol": "●",
         "window_days": 7,
         "total_runs": 10,
-        "evaluated": 10,
+        "evaluated": 9,
         "passed": 9,
-        "failed": 1,
-        "ignored": 0,
-        "pass_rate": 90,
+        "failed": 0,
+        "ignored": 1,
+        "pass_rate": 100,
         "latest_conclusion": "success"
       },
       "health": {
@@ -129,6 +129,13 @@
     }
   ],
   "activity_stream": [
+    {
+      "label": "PR",
+      "repo": "ivRooom/Herta",
+      "title": "PR merged #1124",
+      "url": "https://github.com/ivRooom/Herta",
+      "at": "2026-12-08T11:15:10Z"
+    },
     {
       "label": "PR",
       "repo": "ivRooom/ivrm-hoyolab-extension",
@@ -151,16 +158,16 @@
       "at": "2026-12-07T21:46:48Z"
     }
   ],
-  "generated_at": "2026-12-08T13:27:43+09:00",
+  "generated_at": "2026-12-08T20:24:14+09:00",
   "ci_signal": {
-    "label": "STABLE",
+    "label": "PASSING",
     "symbol": "●",
     "window_days": 7,
-    "evaluated": 10,
+    "evaluated": 9,
     "passed": 9,
-    "failed": 1,
-    "ignored": 0,
-    "pass_rate": 90,
+    "failed": 0,
+    "ignored": 1,
+    "pass_rate": 100,
     "repos_with_signal": 1
   },
   "dev_recap": {
@@ -181,13 +188,13 @@
         "active_days": 2
       },
       "metrics": {
-        "commits": 3,
+        "commits": 4,
         "prs_opened": 3,
         "issues_created": 1,
         "issues_completed": 1,
-        "activity_total": 8
+        "activity_total": 9
       },
-      "generated_at": "2026-12-08T13:27:43+09:00"
+      "generated_at": "2026-12-08T20:24:14+09:00"
     },
     "monthly": {
       "schema_version": 1,
@@ -202,13 +209,13 @@
         "active_days": 7
       },
       "metrics": {
-        "commits": 13,
+        "commits": 14,
         "prs_opened": 13,
         "issues_created": 9,
         "issues_completed": 6,
-        "activity_total": 41
+        "activity_total": 42
       },
-      "generated_at": "2026-12-08T13:27:43+09:00"
+      "generated_at": "2026-12-08T20:24:14+09:00"
     },
     "achievements": [
       {
@@ -260,11 +267,11 @@
       "first_date": "2026-08-25",
       "last_date": "2026-12-08",
       "metrics": {
-        "commits": 2405,
+        "commits": 2406,
         "prs_opened": 950,
         "issues_created": 605,
         "issues_completed": 317,
-        "activity_total": 4277
+        "activity_total": 4278
       }
     },
     "lifetime": {
@@ -273,11 +280,11 @@
       "first_date": "2026-08-25",
       "last_date": "2026-12-08",
       "metrics": {
-        "commits": 2405,
+        "commits": 2406,
         "prs_opened": 950,
         "issues_created": 605,
         "issues_completed": 317,
-        "activity_total": 4277
+        "activity_total": 4278
       }
     }
   }
