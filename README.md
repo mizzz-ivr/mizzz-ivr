@@ -28,7 +28,7 @@
 
 <table width="100%">
   <tr>
-    <td width="33%" align="center"><strong>○ OFFLINE</strong><br/><sub>last public activity · 12/08 21:55 JST</sub></td>
+    <td width="33%" align="center"><strong>○ OFFLINE</strong><br/><sub>last public activity · 12/09 21:52 JST</sub></td>
     <td width="34%" align="center"><strong>🌙 REST DAY</strong><br/><sub>0 public actions today</sub></td>
     <td width="33%" align="center"><strong>🔥 0 DAY STREAK</strong><br/><sub>public GitHub activity</sub></td>
   </tr>
@@ -38,7 +38,7 @@
 <!-- DAILY-ACTIVITY:START -->
 ## TODAY // Activity overview
 
-<p align="center"><sub>2026-12-09 JST · public GitHub activity</sub></p>
+<p align="center"><sub>2026-12-10 JST · public GitHub activity</sub></p>
 
 <table width="100%">
   <tr>
@@ -190,7 +190,7 @@
   <tr>
     <td width="25%" align="center"><strong>🔥 0</strong><br/><sub>DAY STREAK</sub></td>
     <td width="25%" align="center"><strong>5</strong><br/><sub>COMMITS · THIS WEEK</sub></td>
-    <td width="25%" align="center"><strong>3</strong><br/><sub>PRS · THIS WEEK</sub></td>
+    <td width="25%" align="center"><strong>4</strong><br/><sub>PRS · THIS WEEK</sub></td>
     <td width="25%" align="center"><strong>1</strong><br/><sub>ISSUES DONE · THIS WEEK</sub></td>
   </tr>
 </table>
@@ -198,14 +198,14 @@
 <details>
 <summary><strong>MONTHLY SUMMARY</strong></summary>
 <br/>
-<table width="100%"><tr><td width="25%" align="center"><strong>15</strong><br/><sub>COMMITS</sub></td><td width="25%" align="center"><strong>13</strong><br/><sub>PRS</sub></td><td width="25%" align="center"><strong>6</strong><br/><sub>ISSUES DONE</sub></td><td width="25%" align="center"><strong>43</strong><br/><sub>ACTIVITY</sub></td></tr></table>
+<table width="100%"><tr><td width="25%" align="center"><strong>15</strong><br/><sub>COMMITS</sub></td><td width="25%" align="center"><strong>14</strong><br/><sub>PRS</sub></td><td width="25%" align="center"><strong>6</strong><br/><sub>ISSUES DONE</sub></td><td width="25%" align="center"><strong>45</strong><br/><sub>ACTIVITY</sub></td></tr></table>
 </details>
 
 <details>
 <summary><strong>YEARLY SUMMARY // 2026</strong></summary>
 <br/>
-<table width="100%"><tr><td width="20%" align="center"><strong>94</strong><br/><sub>ACTIVE DAYS</sub></td><td width="20%" align="center"><strong>2407</strong><br/><sub>COMMITS</sub></td><td width="20%" align="center"><strong>950</strong><br/><sub>PRS</sub></td><td width="20%" align="center"><strong>317</strong><br/><sub>ISSUES DONE</sub></td><td width="20%" align="center"><strong>4279</strong><br/><sub>ACTIVITY</sub></td></tr></table>
-<p><sub>107 tracked days in 2026 · tracked since 2026-08-25.</sub></p>
+<table width="100%"><tr><td width="20%" align="center"><strong>95</strong><br/><sub>ACTIVE DAYS</sub></td><td width="20%" align="center"><strong>2407</strong><br/><sub>COMMITS</sub></td><td width="20%" align="center"><strong>951</strong><br/><sub>PRS</sub></td><td width="20%" align="center"><strong>317</strong><br/><sub>ISSUES DONE</sub></td><td width="20%" align="center"><strong>4281</strong><br/><sub>ACTIVITY</sub></td></tr></table>
+<p><sub>108 tracked days in 2026 · tracked since 2026-08-25.</sub></p>
 </details>
 <!-- PROFILE-SIGNAL:RECAP:END -->
 
