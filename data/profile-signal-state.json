@@ -7,15 +7,22 @@
   "status": {
     "label": "OFFLINE",
     "symbol": "○",
-    "last_activity_at": "2026-12-09T12:52:36Z"
+    "last_activity_at": "2026-12-10T02:48:37Z"
   },
   "code_weather": {
-    "label": "REST DAY",
-    "icon": "🌙"
+    "label": "ACTIVE",
+    "icon": "🌤️"
   },
-  "streak": 0,
-  "activity_total": 0,
-  "current_focus": null,
+  "streak": 7,
+  "activity_total": 8,
+  "current_focus": {
+    "repo": "ivRooom/Herta",
+    "score": 9,
+    "events": 4,
+    "last_activity_at": "2026-12-10T11:00:33.000+09:00",
+    "share": 69,
+    "stack": []
+  },
   "dev_pulse": [
     {
       "date": "2026-12-04",
@@ -61,30 +68,108 @@
     },
     {
       "date": "2026-12-10",
-      "total": 0,
-      "commits": 0,
-      "prs": 0,
-      "issues": 0
+      "total": 8,
+      "commits": 2,
+      "prs": 2,
+      "issues": 4
     }
   ],
-  "now_building": [],
-  "activity_stream": [],
-  "generated_at": "2026-12-10T07:22:21+09:00",
+  "now_building": [
+    {
+      "repo": "ivRooom/Herta",
+      "score": 9,
+      "events": 4,
+      "last_activity_at": "2026-12-10T11:00:33.000+09:00",
+      "share": 69,
+      "ci": {
+        "label": "PASSING",
+        "symbol": "●",
+        "window_days": 7,
+        "total_runs": 10,
+        "evaluated": 9,
+        "passed": 9,
+        "failed": 0,
+        "ignored": 1,
+        "pass_rate": 100,
+        "latest_conclusion": "success"
+      },
+      "health": {
+        "label": "HEALTHY",
+        "symbol": "●",
+        "reason": "active with passing recent CI"
+      }
+    },
+    {
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "score": 4,
+      "events": 1,
+      "last_activity_at": "2026-12-10T02:48:37Z",
+      "share": 31,
+      "ci": {
+        "label": "NO SIGNAL",
+        "symbol": "○",
+        "window_days": 7,
+        "total_runs": 0,
+        "evaluated": 0,
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0,
+        "pass_rate": null,
+        "latest_conclusion": null
+      },
+      "health": {
+        "label": "ACTIVE",
+        "symbol": "●",
+        "reason": "active; no evaluated CI signal"
+      }
+    }
+  ],
+  "activity_stream": [
+    {
+      "label": "PUSH",
+      "repo": "ivRooom/Herta",
+      "title": "1 commit pushed",
+      "url": "https://github.com/ivRooom/Herta/commits",
+      "at": "2026-12-10T11:00:33.000+09:00"
+    },
+    {
+      "label": "PUSH",
+      "repo": "ivRooom/Herta",
+      "title": "1 commit pushed",
+      "url": "https://github.com/ivRooom/Herta/commits",
+      "at": "2026-12-10T07:40:39.000+09:00"
+    },
+    {
+      "label": "PR",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "Opened PR",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
+      "at": "2026-12-10T02:48:37Z"
+    },
+    {
+      "label": "ISSUE",
+      "repo": "ivRooom/Herta",
+      "title": "Closed issue",
+      "url": "https://github.com/ivRooom/Herta",
+      "at": "2026-12-10T02:06:35Z"
+    }
+  ],
+  "generated_at": "2026-12-10T19:36:07+09:00",
   "ci_signal": {
-    "label": "NO SIGNAL",
-    "symbol": "○",
+    "label": "PASSING",
+    "symbol": "●",
     "window_days": 7,
-    "evaluated": 0,
-    "passed": 0,
+    "evaluated": 9,
+    "passed": 9,
     "failed": 0,
-    "ignored": 0,
-    "pass_rate": null,
-    "repos_with_signal": 0
+    "ignored": 1,
+    "pass_rate": 100,
+    "repos_with_signal": 1
   },
   "dev_recap": {
     "tracked_from": "2026-08-25",
     "tracked_days": 108,
-    "active_days": 95,
+    "active_days": 96,
     "longest_streak": 27,
     "weekly": {
       "schema_version": 1,
@@ -96,16 +181,16 @@
         "start_date": "2026-12-07",
         "end_date": "2026-12-10",
         "tracked_days": 4,
-        "active_days": 3
+        "active_days": 4
       },
       "metrics": {
-        "commits": 5,
-        "prs_opened": 4,
-        "issues_created": 2,
-        "issues_completed": 1,
-        "activity_total": 12
+        "commits": 7,
+        "prs_opened": 6,
+        "issues_created": 3,
+        "issues_completed": 4,
+        "activity_total": 20
       },
-      "generated_at": "2026-12-10T06:19:30+09:00"
+      "generated_at": "2026-12-10T19:36:07+09:00"
     },
     "monthly": {
       "schema_version": 1,
@@ -117,16 +202,16 @@
         "start_date": "2026-12-01",
         "end_date": "2026-12-10",
         "tracked_days": 10,
-        "active_days": 8
+        "active_days": 9
       },
       "metrics": {
-        "commits": 15,
-        "prs_opened": 14,
-        "issues_created": 10,
-        "issues_completed": 6,
-        "activity_total": 45
+        "commits": 17,
+        "prs_opened": 16,
+        "issues_created": 11,
+        "issues_completed": 9,
+        "activity_total": 53
       },
-      "generated_at": "2026-12-10T06:19:30+09:00"
+      "generated_at": "2026-12-10T19:36:07+09:00"
     },
     "achievements": [
       {
@@ -174,28 +259,28 @@
     "year": 2026,
     "yearly": {
       "tracked_days": 108,
-      "active_days": 95,
+      "active_days": 96,
       "first_date": "2026-08-25",
       "last_date": "2026-12-10",
       "metrics": {
-        "commits": 2407,
-        "prs_opened": 951,
-        "issues_created": 606,
-        "issues_completed": 317,
-        "activity_total": 4281
+        "commits": 2409,
+        "prs_opened": 953,
+        "issues_created": 607,
+        "issues_completed": 320,
+        "activity_total": 4289
       }
     },
     "lifetime": {
       "tracked_days": 108,
-      "active_days": 95,
+      "active_days": 96,
       "first_date": "2026-08-25",
       "last_date": "2026-12-10",
       "metrics": {
-        "commits": 2407,
-        "prs_opened": 951,
-        "issues_created": 606,
-        "issues_completed": 317,
-        "activity_total": 4281
+        "commits": 2409,
+        "prs_opened": 953,
+        "issues_created": 607,
+        "issues_completed": 320,
+        "activity_total": 4289
       }
     }
   }

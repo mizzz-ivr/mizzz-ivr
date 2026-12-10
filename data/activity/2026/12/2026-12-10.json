@@ -5,11 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
-    "prs_opened": 0,
-    "issues_created": 0,
-    "issues_completed": 0
+    "commits": 2,
+    "prs_opened": 2,
+    "issues_created": 1,
+    "issues_completed": 3
   },
-  "activity": [],
-  "generated_at": "2026-12-10T06:19:30+09:00"
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(valorant): ポータル向け縛りガチャ結果の投稿ルートを追加する (S9-3, #1127) (#1128)",
+      "url": "https://github.com/ivRooom/Herta/commit/afa944cfb51937b37eff3a2f2a442d846adb49bc",
+      "at": "2026-12-10T11:00:33.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "fix(bot): クエストボード履歴の general/event を受理する (#1125) (#1126)",
+      "url": "https://github.com/ivRooom/Herta/commit/a39c6162637495869b9b4861eb732c9ad157c44b",
+      "at": "2026-12-10T07:40:39.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "PR #45 崩壊3rdの自動チェックインを追加する (#41)",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/pull/45",
+      "at": "2026-12-10T02:48:37Z"
+    },
+    {
+      "type": "done",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1127 feat(valorant): ポータル向け縛りガチャ結果の投稿ルートを追加する (S9-3)",
+      "url": "https://github.com/ivRooom/Herta/issues/1127",
+      "at": "2026-12-10T02:06:35Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1128 feat(valorant): ポータル向け縛りガチャ結果の投稿ルートを追加する (S9-3, #1127)",
+      "url": "https://github.com/ivRooom/Herta/pull/1128",
+      "at": "2026-12-10T00:44:41Z"
+    }
+  ],
+  "generated_at": "2026-12-10T19:36:07+09:00"
 }
