@@ -5,12 +5,26 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 2,
-    "prs_opened": 2,
+    "commits": 3,
+    "prs_opened": 3,
     "issues_created": 1,
     "issues_completed": 3
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "崩壊3rdの自動チェックインを追加する (#41) (#45)  * feat: 崩壊3rdの自動チェックインを追加する (#41)  * test: 崩壊3rd対応のテストを追随させる (#",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/a6500c504fe43a4328f4d2b378abca85736684b4",
+      "at": "2026-12-10T21:15:00.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/ivrm-mcmod",
+      "title": "PR #39 feat(player-bridge): Puffish→PMMO XP変換のサーバー側フックを追加する (#2563 S2)",
+      "url": "https://github.com/ivRooom/ivrm-mcmod/pull/39",
+      "at": "2026-12-10T13:45:16Z"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
@@ -31,21 +45,7 @@
       "title": "PR #45 崩壊3rdの自動チェックインを追加する (#41)",
       "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/pull/45",
       "at": "2026-12-10T02:48:37Z"
-    },
-    {
-      "type": "done",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1127 feat(valorant): ポータル向け縛りガチャ結果の投稿ルートを追加する (S9-3)",
-      "url": "https://github.com/ivRooom/Herta/issues/1127",
-      "at": "2026-12-10T02:06:35Z"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1128 feat(valorant): ポータル向け縛りガチャ結果の投稿ルートを追加する (S9-3, #1127)",
-      "url": "https://github.com/ivRooom/Herta/pull/1128",
-      "at": "2026-12-10T00:44:41Z"
     }
   ],
-  "generated_at": "2026-12-10T19:36:07+09:00"
+  "generated_at": "2026-12-10T23:34:28+09:00"
 }
