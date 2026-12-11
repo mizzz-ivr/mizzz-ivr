@@ -5,12 +5,19 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 3,
+    "commits": 4,
     "prs_opened": 3,
     "issues_created": 1,
     "issues_completed": 3
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-mcmod",
+      "title": "feat(player-bridge): Puffish→PMMO XP変換のサーバー側フックを追加する (#2563 S2) (#39)",
+      "url": "https://github.com/ivRooom/ivrm-mcmod/commit/92e8727edf8ca6bc87c220ed6c61fd19bc63acfe",
+      "at": "2026-12-10T23:34:21.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/ivrm-hoyolab-extension",
@@ -38,14 +45,7 @@
       "title": "fix(bot): クエストボード履歴の general/event を受理する (#1125) (#1126)",
       "url": "https://github.com/ivRooom/Herta/commit/a39c6162637495869b9b4861eb732c9ad157c44b",
       "at": "2026-12-10T07:40:39.000+09:00"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "PR #45 崩壊3rdの自動チェックインを追加する (#41)",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/pull/45",
-      "at": "2026-12-10T02:48:37Z"
     }
   ],
-  "generated_at": "2026-12-10T23:34:28+09:00"
+  "generated_at": "2026-12-11T12:50:46+09:00"
 }
