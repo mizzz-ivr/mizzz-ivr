@@ -28,7 +28,7 @@
 
 <table width="100%">
   <tr>
-    <td width="33%" align="center"><strong>○ OFFLINE</strong><br/><sub>last public activity · 12/10 23:34 JST</sub></td>
+    <td width="33%" align="center"><strong>◐ RECENTLY ACTIVE</strong><br/><sub>last public activity · 12/11 23:40 JST</sub></td>
     <td width="34%" align="center"><strong>🌙 REST DAY</strong><br/><sub>0 public actions today</sub></td>
     <td width="33%" align="center"><strong>🔥 0 DAY STREAK</strong><br/><sub>public GitHub activity</sub></td>
   </tr>
@@ -38,7 +38,7 @@
 <!-- DAILY-ACTIVITY:START -->
 ## TODAY // Activity overview
 
-<p align="center"><sub>2026-12-11 JST · public GitHub activity</sub></p>
+<p align="center"><sub>2026-12-12 JST · public GitHub activity</sub></p>
 
 <table width="100%">
   <tr>
@@ -189,8 +189,8 @@
 <table width="100%">
   <tr>
     <td width="25%" align="center"><strong>🔥 0</strong><br/><sub>DAY STREAK</sub></td>
-    <td width="25%" align="center"><strong>9</strong><br/><sub>COMMITS · THIS WEEK</sub></td>
-    <td width="25%" align="center"><strong>7</strong><br/><sub>PRS · THIS WEEK</sub></td>
+    <td width="25%" align="center"><strong>10</strong><br/><sub>COMMITS · THIS WEEK</sub></td>
+    <td width="25%" align="center"><strong>8</strong><br/><sub>PRS · THIS WEEK</sub></td>
     <td width="25%" align="center"><strong>4</strong><br/><sub>ISSUES DONE · THIS WEEK</sub></td>
   </tr>
 </table>
@@ -198,14 +198,14 @@
 <details>
 <summary><strong>MONTHLY SUMMARY</strong></summary>
 <br/>
-<table width="100%"><tr><td width="25%" align="center"><strong>19</strong><br/><sub>COMMITS</sub></td><td width="25%" align="center"><strong>17</strong><br/><sub>PRS</sub></td><td width="25%" align="center"><strong>9</strong><br/><sub>ISSUES DONE</sub></td><td width="25%" align="center"><strong>56</strong><br/><sub>ACTIVITY</sub></td></tr></table>
+<table width="100%"><tr><td width="25%" align="center"><strong>20</strong><br/><sub>COMMITS</sub></td><td width="25%" align="center"><strong>18</strong><br/><sub>PRS</sub></td><td width="25%" align="center"><strong>9</strong><br/><sub>ISSUES DONE</sub></td><td width="25%" align="center"><strong>58</strong><br/><sub>ACTIVITY</sub></td></tr></table>
 </details>
 
 <details>
 <summary><strong>YEARLY SUMMARY // 2026</strong></summary>
 <br/>
-<table width="100%"><tr><td width="20%" align="center"><strong>96</strong><br/><sub>ACTIVE DAYS</sub></td><td width="20%" align="center"><strong>2411</strong><br/><sub>COMMITS</sub></td><td width="20%" align="center"><strong>954</strong><br/><sub>PRS</sub></td><td width="20%" align="center"><strong>320</strong><br/><sub>ISSUES DONE</sub></td><td width="20%" align="center"><strong>4292</strong><br/><sub>ACTIVITY</sub></td></tr></table>
-<p><sub>109 tracked days in 2026 · tracked since 2026-08-25.</sub></p>
+<table width="100%"><tr><td width="20%" align="center"><strong>97</strong><br/><sub>ACTIVE DAYS</sub></td><td width="20%" align="center"><strong>2412</strong><br/><sub>COMMITS</sub></td><td width="20%" align="center"><strong>955</strong><br/><sub>PRS</sub></td><td width="20%" align="center"><strong>320</strong><br/><sub>ISSUES DONE</sub></td><td width="20%" align="center"><strong>4294</strong><br/><sub>ACTIVITY</sub></td></tr></table>
+<p><sub>110 tracked days in 2026 · tracked since 2026-08-25.</sub></p>
 </details>
 <!-- PROFILE-SIGNAL:RECAP:END -->
 

@@ -5,11 +5,26 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
-    "prs_opened": 0,
+    "commits": 1,
+    "prs_opened": 1,
     "issues_created": 0,
     "issues_completed": 0
   },
-  "activity": [],
-  "generated_at": "2026-12-11T12:50:46+09:00"
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(bot): Year Recap向けにVC/メッセージ日次とゲーム別日次をivrm-webへ送る (#1129)  * feat(bot): Year Recap向けにVC/メッセー",
+      "url": "https://github.com/ivRooom/Herta/commit/466a6095f8ad22b98074d06f084fecbc7cf14982",
+      "at": "2026-12-11T23:40:39.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1129 feat(bot): Year Recap向けにVC/メッセージ日次とゲーム別日次をivrm-webへ送る",
+      "url": "https://github.com/ivRooom/Herta/pull/1129",
+      "at": "2026-12-11T10:19:41Z"
+    }
+  ],
+  "generated_at": "2026-12-12T05:18:42+09:00"
 }

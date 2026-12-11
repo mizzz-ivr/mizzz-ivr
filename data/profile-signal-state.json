@@ -1,13 +1,13 @@
 {
   "schema_version": 4,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "timezone": "Asia/Tokyo",
   "scope": "public",
   "github_login": "mizzz-ivr",
   "status": {
-    "label": "OFFLINE",
-    "symbol": "○",
-    "last_activity_at": "2026-12-10T14:34:22Z"
+    "label": "RECENTLY ACTIVE",
+    "symbol": "◐",
+    "last_activity_at": "2026-12-11T14:40:40Z"
   },
   "code_weather": {
     "label": "REST DAY",
@@ -17,13 +17,6 @@
   "activity_total": 0,
   "current_focus": null,
   "dev_pulse": [
-    {
-      "date": "2026-12-05",
-      "total": 7,
-      "commits": 2,
-      "prs": 1,
-      "issues": 4
-    },
     {
       "date": "2026-12-06",
       "total": 2,
@@ -61,6 +54,13 @@
     },
     {
       "date": "2026-12-11",
+      "total": 2,
+      "commits": 1,
+      "prs": 1,
+      "issues": 0
+    },
+    {
+      "date": "2026-12-12",
       "total": 0,
       "commits": 0,
       "prs": 0,
@@ -69,7 +69,7 @@
   ],
   "now_building": [],
   "activity_stream": [],
-  "generated_at": "2026-12-11T16:39:18+09:00",
+  "generated_at": "2026-12-12T05:18:42+09:00",
   "ci_signal": {
     "label": "NO SIGNAL",
     "symbol": "○",
@@ -83,8 +83,8 @@
   },
   "dev_recap": {
     "tracked_from": "2026-08-25",
-    "tracked_days": 109,
-    "active_days": 96,
+    "tracked_days": 110,
+    "active_days": 97,
     "longest_streak": 27,
     "weekly": {
       "schema_version": 1,
@@ -94,18 +94,18 @@
       "github_login": "mizzz-ivr",
       "coverage": {
         "start_date": "2026-12-07",
-        "end_date": "2026-12-11",
-        "tracked_days": 5,
-        "active_days": 4
+        "end_date": "2026-12-12",
+        "tracked_days": 6,
+        "active_days": 5
       },
       "metrics": {
-        "commits": 9,
-        "prs_opened": 7,
+        "commits": 10,
+        "prs_opened": 8,
         "issues_created": 3,
         "issues_completed": 4,
-        "activity_total": 23
+        "activity_total": 25
       },
-      "generated_at": "2026-12-11T12:50:46+09:00"
+      "generated_at": "2026-12-12T05:18:42+09:00"
     },
     "monthly": {
       "schema_version": 1,
@@ -115,18 +115,18 @@
       "github_login": "mizzz-ivr",
       "coverage": {
         "start_date": "2026-12-01",
-        "end_date": "2026-12-11",
-        "tracked_days": 11,
-        "active_days": 9
+        "end_date": "2026-12-12",
+        "tracked_days": 12,
+        "active_days": 10
       },
       "metrics": {
-        "commits": 19,
-        "prs_opened": 17,
+        "commits": 20,
+        "prs_opened": 18,
         "issues_created": 11,
         "issues_completed": 9,
-        "activity_total": 56
+        "activity_total": 58
       },
-      "generated_at": "2026-12-11T12:50:46+09:00"
+      "generated_at": "2026-12-12T05:18:42+09:00"
     },
     "achievements": [
       {
@@ -173,29 +173,29 @@
   "tracked_summary": {
     "year": 2026,
     "yearly": {
-      "tracked_days": 109,
-      "active_days": 96,
+      "tracked_days": 110,
+      "active_days": 97,
       "first_date": "2026-08-25",
-      "last_date": "2026-12-11",
+      "last_date": "2026-12-12",
       "metrics": {
-        "commits": 2411,
-        "prs_opened": 954,
+        "commits": 2412,
+        "prs_opened": 955,
         "issues_created": 607,
         "issues_completed": 320,
-        "activity_total": 4292
+        "activity_total": 4294
       }
     },
     "lifetime": {
-      "tracked_days": 109,
-      "active_days": 96,
+      "tracked_days": 110,
+      "active_days": 97,
       "first_date": "2026-08-25",
-      "last_date": "2026-12-11",
+      "last_date": "2026-12-12",
       "metrics": {
-        "commits": 2411,
-        "prs_opened": 954,
+        "commits": 2412,
+        "prs_opened": 955,
         "issues_created": 607,
         "issues_completed": 320,
-        "activity_total": 4292
+        "activity_total": 4294
       }
     }
   }
