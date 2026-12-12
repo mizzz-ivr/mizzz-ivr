@@ -5,11 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
-    "prs_opened": 0,
-    "issues_created": 0,
-    "issues_completed": 0
+    "commits": 2,
+    "prs_opened": 2,
+    "issues_created": 3,
+    "issues_completed": 2
   },
-  "activity": [],
-  "generated_at": "2026-12-12T05:18:42+09:00"
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-mcmod",
+      "title": "fix(player-bridge): Exchange コマンド登録へ @SubscribeEvent を付与する (#42) (#43)",
+      "url": "https://github.com/ivRooom/ivrm-mcmod/commit/3a3df5373265283c0001adef275cdf214bb36429",
+      "at": "2026-12-12T18:02:35.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-mcmod",
+      "title": "fix(player-bridge): mods.toml の pmmo 依存 versionRange を実バージョンに合わせて修正する (#40) (#41)",
+      "url": "https://github.com/ivRooom/ivrm-mcmod/commit/340cf8bfbbe413f26e8c9a876da7aa95a080a6b6",
+      "at": "2026-12-12T17:01:54.000+09:00"
+    },
+    {
+      "type": "done",
+      "repo": "ivRooom/ivrm-mcmod",
+      "title": "Issue #42 fix(player-bridge): Exchange コマンド登録の @SubscribeEvent 漏れで初期化が失敗する",
+      "url": "https://github.com/ivRooom/ivrm-mcmod/issues/42",
+      "at": "2026-12-12T09:02:37Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/ivrm-mcmod",
+      "title": "PR #43 fix(player-bridge): Exchange コマンド登録へ @SubscribeEvent を付与する (#42)",
+      "url": "https://github.com/ivRooom/ivrm-mcmod/pull/43",
+      "at": "2026-12-12T08:15:59Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/ivrm-mcmod",
+      "title": "Issue #42 fix(player-bridge): Exchange コマンド登録の @SubscribeEvent 漏れで初期化が失敗する",
+      "url": "https://github.com/ivRooom/ivrm-mcmod/issues/42",
+      "at": "2026-12-12T08:08:14Z"
+    }
+  ],
+  "generated_at": "2026-12-12T19:37:06+09:00"
 }
