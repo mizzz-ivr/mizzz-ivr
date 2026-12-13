@@ -5,12 +5,33 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 11,
-    "prs_opened": 9,
+    "commits": 14,
+    "prs_opened": 10,
     "issues_created": 8,
     "issues_completed": 2
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(bot): 新春ストーリーまとめ投稿ルートを追加する (S5b-1) (#1138)  * feat(bot): 新春ストーリーまとめ投稿ルートを追加する (S5b-1)  * fi",
+      "url": "https://github.com/ivRooom/Herta/commit/0ffdfd40f53fd35a5067b986a6c43c3ecb47980b",
+      "at": "2026-12-13T23:36:17.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "chore: bump version to 0.4.13",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/96e9c35004bb3729e9e754fdfec52f56b58ac5a7",
+      "at": "2026-12-13T22:21:10.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "feat: VALORANT ストア連携（開発用）を追加 (#2466 S10-0) (#54)  Riot auth Cookie を libsodium sealed box で暗号化して",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/4d871e91f94e76729be545e447461e5843a16f14",
+      "at": "2026-12-13T22:18:42.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
@@ -24,28 +45,7 @@
       "title": "fix(compose): bot に HERTA_SUBMIT_BOT_SECRET を配線する (ivrm-web #2600 G3) (#1141)",
       "url": "https://github.com/ivRooom/Herta/commit/7d020a55ca85b1ae00282bc9f31aaefea87506bc",
       "at": "2026-12-13T16:29:27.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "feat(ci): CI / Deploy 可視化 S1 (CI ビュー) を追加 (#254) (#257)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/a99ae81962003c7f2bd60c50c342587faecf9671",
-      "at": "2026-12-13T15:01:50.000+09:00"
-    },
-    {
-      "type": "done",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1139 [Community] 時間帯別プレイ傾向の収集と供給 (community-game-stats v11 / hourSeconds)",
-      "url": "https://github.com/ivRooom/Herta/issues/1139",
-      "at": "2026-12-13T07:54:14Z"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1141 fix(compose): bot に HERTA_SUBMIT_BOT_SECRET を配線する (ivrm-web #2600 G3)",
-      "url": "https://github.com/ivRooom/Herta/pull/1141",
-      "at": "2026-12-13T07:10:57Z"
     }
   ],
-  "generated_at": "2026-12-13T18:09:32+09:00"
+  "generated_at": "2026-12-14T01:17:54+09:00"
 }
