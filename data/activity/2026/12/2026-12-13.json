@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
-    "prs_opened": 2,
-    "issues_created": 5,
+    "commits": 8,
+    "prs_opened": 7,
+    "issues_created": 6,
     "issues_completed": 0
   },
   "activity": [
     {
-      "type": "issue",
+      "type": "commit",
+      "repo": "ivRooom/ivrm-mcmod",
+      "title": "feat(player-bridge): ivrmexchange に読み取り専用 balance コマンドを追加する (ivrm-web #2686) (#44)",
+      "url": "https://github.com/ivRooom/ivrm-mcmod/commit/c5de9e8e9d7e4b3d33db07dcc972297e2cc5fc83",
+      "at": "2026-12-13T06:27:58.000+09:00"
+    },
+    {
+      "type": "commit",
       "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "Issue #49 プチプラネットのコード交換が全件 failed になり試行回数を焼く（Risk エンドポイントの POST 化と止血）",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/49",
-      "at": "2026-12-12T18:20:28Z"
+      "title": "chore: bump version to 0.4.12",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/89397321b6e59c7af7e34336f210be7529cf2c00",
+      "at": "2026-12-13T06:18:15.000+09:00"
     },
     {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1138 feat(bot): 新春ストーリーまとめ投稿ルートを追加する (S5b-1)",
-      "url": "https://github.com/ivRooom/Herta/pull/1138",
-      "at": "2026-12-12T17:57:47Z"
+      "type": "commit",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "feat: 自動チェックインのデフォルトを ON にし、コード交換と分離する (#52) (#53)",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/a140b743dc791e66d3b21e75cf4bbfd766e0c286",
+      "at": "2026-12-13T06:15:45.000+09:00"
     },
     {
-      "type": "pr",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "PR #257 feat(ci): CI / Deploy 可視化 S1 — CI ビューを追加 (#254)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/pull/257",
-      "at": "2026-12-12T16:27:30Z"
+      "type": "commit",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "chore: bump version to 0.4.11",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/5cabf80778191370a917aae1ce1acc136b224b85",
+      "at": "2026-12-13T05:33:53.000+09:00"
     },
     {
-      "type": "issue",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "Issue #256 [S3] デプロイ／列車ビュー (dispatch 状態 + 着地確認)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/256",
-      "at": "2026-12-12T15:36:18Z"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "Issue #255 [S2] ランナービュー (自宅PC + AWS fleet)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/255",
-      "at": "2026-12-12T15:35:27Z"
+      "type": "commit",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "feat: アプリアイコン（ヘルタ）を追加 (#51)  * feat: アプリアイコン（ヘルタ）を manifest に設定する  * feat: アプリアイコン（ヘルタ）の画像を追加",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/3d12609382ad3d4bea30006352897d7fa6de1f78",
+      "at": "2026-12-13T05:02:35.000+09:00"
     }
   ],
-  "generated_at": "2026-12-13T03:31:03+09:00"
+  "generated_at": "2026-12-13T11:19:43+09:00"
 }
