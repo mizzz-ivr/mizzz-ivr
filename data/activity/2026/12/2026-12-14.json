@@ -5,11 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
-    "prs_opened": 0,
-    "issues_created": 0,
+    "commits": 3,
+    "prs_opened": 4,
+    "issues_created": 1,
     "issues_completed": 0
   },
-  "activity": [],
-  "generated_at": "2026-12-14T01:17:54+09:00"
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "fix(ci): allow ci-fleet ingest through proxy matcher (S2b) (#262)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/ec070bb88bdc8980b4716adf547ea86272131e1b",
+      "at": "2026-12-14T04:05:34.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-ai",
+      "title": "fix(infra): deploy.sh の DATABASE_URL 検証に relay 形を許可する（runtime のみ） (#94) (#95)",
+      "url": "https://github.com/ivRooom/ivrm-ai/commit/c2bdb134883f2d93cb60f029c75867c9aef2550a",
+      "at": "2026-12-14T03:53:11.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "feat(ci): add runner view with home-PC runners and fleet ingest (S2a, #255) (#260)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/1479cca438fe30073db54ffd367f58b1d6e91421",
+      "at": "2026-12-14T03:49:52.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "PR #262 fix(ci): ci-fleet ingest をプロキシ対象外に追加 (S2b)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/pull/262",
+      "at": "2026-12-13T19:03:05Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "PR #261 feat(cloud-monitor): HTTPターゲットのprovider使用量超過を reason_code で区別する (#259)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/pull/261",
+      "at": "2026-12-13T18:52:40Z"
+    }
+  ],
+  "generated_at": "2026-12-14T10:05:25+09:00"
 }
