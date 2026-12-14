@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 7,
-    "prs_opened": 8,
-    "issues_created": 3,
-    "issues_completed": 2
+    "commits": 11,
+    "prs_opened": 10,
+    "issues_created": 4,
+    "issues_completed": 4
   },
   "activity": [
     {
       "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "fix(bot): パネル Embed のデイリー問題案内をメディア（画像・音声・動画）＋提出ページリンク付きに改善する (#1142) (#1143)",
-      "url": "https://github.com/ivRooom/Herta/commit/20abcf3454fff6bbb22ce300aea936c87f8785f5",
-      "at": "2026-12-14T11:27:06.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "chore: bump version to 0.4.14",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/07b6de18c7da0527b03118cb9665b6d49f250dc5",
-      "at": "2026-12-14T10:49:25.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "feat: VALORANT ストア連携セクションに Riot ログインリンクを追加 (#2466) (#56)",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/142d3639a538a0416ae681575c3f1097087fb9fa",
-      "at": "2026-12-14T10:48:52.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "fix: VALORANT ストア連携の暗号化が MV3 CSP で失敗する問題を修正 (#2466) (#55)",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/b8617ba10653adafbd347d113e1ffed3f0728205",
-      "at": "2026-12-14T10:33:31.000+09:00"
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "feat(ci): add deploy/train view with dispatch status and landing check (S3a, #256) (#265)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/c3099bfef46104b216267203cc28d1408bcdb724",
+      "at": "2026-12-14T23:48:04.000+09:00"
     },
     {
       "type": "commit",
       "repo": "ivRooom/ivrm-dashboard",
-      "title": "fix(ci): allow ci-fleet ingest through proxy matcher (S2b) (#262)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/ec070bb88bdc8980b4716adf547ea86272131e1b",
-      "at": "2026-12-14T04:05:34.000+09:00"
+      "title": "feat(cloud-monitor): HTTPターゲットのprovider使用量超過を reason_code で区別する (#259) (#261)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/922efef43426b03073bb70f452f2637fc7aaeed3",
+      "at": "2026-12-14T22:35:04.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(bot): 新春ストーリーまとめ テスト送信ルート (S5c) を追加する (#1146)  * feat(bot): 新春ストーリーまとめ テスト送信ルート (S5c) を追加する",
+      "url": "https://github.com/ivRooom/Herta/commit/e8ca561d5a4d66cfde099d6f7fec3e95f3d16a3d",
+      "at": "2026-12-14T21:56:14.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(community): 契約v12 (曜日別VC・曜日×時間帯・時間帯VC) とVC時間帯の収集を追加する (#1144) (#1145)",
+      "url": "https://github.com/ivRooom/Herta/commit/8a81402515faf0ccd2395840ee284a31eef59383",
+      "at": "2026-12-14T15:49:30.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "PR #265 feat(ci): デプロイ・列車ビュー (dispatch 状態 + 着地確認) (S3a, #256)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/pull/265",
+      "at": "2026-12-14T13:59:32Z"
     }
   ],
-  "generated_at": "2026-12-14T15:33:15+09:00"
+  "generated_at": "2026-12-15T04:37:02+09:00"
 }

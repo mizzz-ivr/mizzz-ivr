@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "timezone": "Asia/Tokyo",
+  "scope": "public",
+  "github_login": "mizzz-ivr",
+  "metrics": {
+    "commits": 2,
+    "prs_opened": 2,
+    "issues_created": 1,
+    "issues_completed": 2
+  },
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "fix(dispatch-worker): honor sslmode=disable in the connection string (#267) (#268)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/186ff6f4a340e09ed3e050c287cc4a13dc372d19",
+      "at": "2026-12-15T02:25:04.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "refactor(ci): read deploy image SHAs from root helper snapshot (S3b, #256) (#266)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/7f76c192e0aac5508c584a51d515af3d8cdeefa6",
+      "at": "2026-12-15T00:29:12.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "PR #268 fix(dispatch-worker): sslmode=disable を尊重して relay 経由の接続を可能にする (#267)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/pull/268",
+      "at": "2026-12-14T17:18:56Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "Issue #267 relay 本線化 dashboard ステージ前提: dispatch worker が sslmode=disable を尊重するようにする (B案)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/267",
+      "at": "2026-12-14T17:14:48Z"
+    },
+    {
+      "type": "done",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "Issue #253 [Epic] CI／デプロイ状態の可視化 (Console)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/253",
+      "at": "2026-12-14T15:34:57Z"
+    }
+  ],
+  "generated_at": "2026-12-15T04:37:02+09:00"
+}
