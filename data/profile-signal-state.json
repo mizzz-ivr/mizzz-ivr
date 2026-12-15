@@ -5,22 +5,22 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "status": {
-    "label": "BUILDING",
-    "symbol": "●",
-    "last_activity_at": "2026-12-15T15:07:29Z"
+    "label": "RECENTLY ACTIVE",
+    "symbol": "◐",
+    "last_activity_at": "2026-12-15T17:58:11Z"
   },
   "code_weather": {
-    "label": "LIGHT CODING",
-    "icon": "☁️"
+    "label": "ACTIVE",
+    "icon": "🌤️"
   },
   "streak": 13,
-  "activity_total": 2,
+  "activity_total": 10,
   "current_focus": {
     "repo": "mizzz-ivr/ivmz-home",
-    "score": 8,
-    "events": 3,
-    "last_activity_at": "2026-12-15T15:07:29Z",
-    "share": 100,
+    "score": 22,
+    "events": 13,
+    "last_activity_at": "2026-12-15T16:19:30Z",
+    "share": 69,
     "stack": [
       "TypeScript",
       "CSS",
@@ -73,19 +73,67 @@
     },
     {
       "date": "2026-12-16",
-      "total": 2,
-      "commits": 0,
-      "prs": 1,
-      "issues": 1
+      "total": 10,
+      "commits": 5,
+      "prs": 2,
+      "issues": 3
     }
   ],
   "now_building": [
     {
       "repo": "mizzz-ivr/ivmz-home",
-      "score": 8,
-      "events": 3,
-      "last_activity_at": "2026-12-15T15:07:29Z",
-      "share": 100,
+      "score": 22,
+      "events": 13,
+      "last_activity_at": "2026-12-15T16:19:30Z",
+      "share": 69,
+      "ci": {
+        "label": "ATTENTION",
+        "symbol": "!",
+        "window_days": 7,
+        "total_runs": 10,
+        "evaluated": 10,
+        "passed": 9,
+        "failed": 1,
+        "ignored": 0,
+        "pass_rate": 90,
+        "latest_conclusion": "failure"
+      },
+      "health": {
+        "label": "ATTENTION",
+        "symbol": "!",
+        "reason": "recent CI needs attention"
+      }
+    },
+    {
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "score": 7,
+      "events": 4,
+      "last_activity_at": "2026-12-15T16:48:55Z",
+      "share": 22,
+      "ci": {
+        "label": "NO SIGNAL",
+        "symbol": "○",
+        "window_days": 7,
+        "total_runs": 0,
+        "evaluated": 0,
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0,
+        "pass_rate": null,
+        "latest_conclusion": null
+      },
+      "health": {
+        "label": "ACTIVE",
+        "symbol": "●",
+        "reason": "active; no evaluated CI signal"
+      }
+    },
+    {
+      "repo": "ivRooom/ivrm-dashboard",
+      "score": 2,
+      "events": 2,
+      "last_activity_at": "2026-12-15T17:58:11Z",
+      "share": 6,
       "ci": {
         "label": "PASSING",
         "symbol": "●",
@@ -108,30 +156,44 @@
   "activity_stream": [
     {
       "label": "PR",
-      "repo": "mizzz-ivr/ivmz-home",
-      "title": "Opened PR #226",
-      "url": "https://github.com/mizzz-ivr/ivmz-home",
-      "at": "2026-12-15T15:07:29Z"
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "PR merged #61",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
+      "at": "2026-12-15T16:48:55Z"
     },
     {
-      "label": "ISSUE",
-      "repo": "mizzz-ivr/ivmz-home",
-      "title": "Closed issue #216",
-      "url": "https://github.com/mizzz-ivr/ivmz-home/issues/216",
-      "at": "2026-12-15T15:02:17Z"
+      "label": "PR",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "Closed PR #58",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
+      "at": "2026-12-15T16:47:52Z"
+    },
+    {
+      "label": "PR",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "Opened PR #61",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
+      "at": "2026-12-15T16:47:16Z"
+    },
+    {
+      "label": "PR",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "PR merged #272",
+      "url": "https://github.com/ivRooom/ivrm-dashboard",
+      "at": "2026-12-15T16:24:24Z"
     }
   ],
-  "generated_at": "2026-12-16T00:28:22+09:00",
+  "generated_at": "2026-12-16T07:09:43+09:00",
   "ci_signal": {
-    "label": "PASSING",
-    "symbol": "●",
+    "label": "ATTENTION",
+    "symbol": "!",
     "window_days": 7,
-    "evaluated": 10,
-    "passed": 10,
-    "failed": 0,
+    "evaluated": 20,
+    "passed": 19,
+    "failed": 1,
     "ignored": 0,
-    "pass_rate": 100,
-    "repos_with_signal": 1
+    "pass_rate": 95,
+    "repos_with_signal": 2
   },
   "dev_recap": {
     "tracked_from": "2026-08-25",
@@ -151,13 +213,13 @@
         "active_days": 3
       },
       "metrics": {
-        "commits": 21,
-        "prs_opened": 30,
+        "commits": 26,
+        "prs_opened": 31,
         "issues_created": 13,
-        "issues_completed": 9,
-        "activity_total": 73
+        "issues_completed": 11,
+        "activity_total": 81
       },
-      "generated_at": "2026-12-16T00:28:22+09:00"
+      "generated_at": "2026-12-16T07:09:43+09:00"
     },
     "monthly": {
       "schema_version": 1,
@@ -172,13 +234,13 @@
         "active_days": 15
       },
       "metrics": {
-        "commits": 64,
-        "prs_opened": 67,
+        "commits": 69,
+        "prs_opened": 68,
         "issues_created": 38,
-        "issues_completed": 25,
-        "activity_total": 194
+        "issues_completed": 27,
+        "activity_total": 202
       },
-      "generated_at": "2026-12-16T00:28:22+09:00"
+      "generated_at": "2026-12-16T07:09:43+09:00"
     },
     "achievements": [
       {
@@ -230,11 +292,11 @@
       "first_date": "2026-08-25",
       "last_date": "2026-12-16",
       "metrics": {
-        "commits": 2456,
-        "prs_opened": 1004,
+        "commits": 2461,
+        "prs_opened": 1005,
         "issues_created": 634,
-        "issues_completed": 336,
-        "activity_total": 4430
+        "issues_completed": 338,
+        "activity_total": 4438
       }
     },
     "lifetime": {
@@ -243,11 +305,11 @@
       "first_date": "2026-08-25",
       "last_date": "2026-12-16",
       "metrics": {
-        "commits": 2456,
-        "prs_opened": 1004,
+        "commits": 2461,
+        "prs_opened": 1005,
         "issues_created": 634,
-        "issues_completed": 336,
-        "activity_total": 4430
+        "issues_completed": 338,
+        "activity_total": 4438
       }
     }
   }

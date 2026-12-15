@@ -5,26 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
-    "prs_opened": 1,
+    "commits": 5,
+    "prs_opened": 2,
     "issues_created": 0,
-    "issues_completed": 1
+    "issues_completed": 3
   },
   "activity": [
     {
-      "type": "pr",
-      "repo": "mizzz-ivr/ivmz-home",
-      "title": "PR #226 feat(scene): Process ピン留め＋Deploy ターミナル／実績トースト＋仕上げ (S4 #217)",
-      "url": "https://github.com/mizzz-ivr/ivmz-home/pull/226",
-      "at": "2026-12-15T15:07:29Z"
+      "type": "commit",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "feat: VALORANT ストア連携の自動連携（ペアリングコード＋ブリッジ）を追加する (ivrm-web #2841) (#61)",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/67627002fa2625e1518b42fd9f9481a35bd29318",
+      "at": "2026-12-16T01:48:54.000+09:00"
     },
     {
-      "type": "done",
+      "type": "commit",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "ci: add timeout-minutes to all CI jobs (S5b R2) (#272)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/8b1a7881d711caceb525d163639ee8467bf735be",
+      "at": "2026-12-16T01:24:23.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "ci(database-topology): add timeout-minutes to topology job (S5b R2) (#1151)",
+      "url": "https://github.com/ivRooom/Herta/commit/09bfbfb936fa51ed4bc1d047d2c034a8d2f2bba3",
+      "at": "2026-12-16T01:23:33.000+09:00"
+    },
+    {
+      "type": "commit",
       "repo": "mizzz-ivr/ivmz-home",
-      "title": "Issue #216 [S3] Works ピン留めシーン＋抽象ビジュアルパネル",
-      "url": "https://github.com/mizzz-ivr/ivmz-home/issues/216",
-      "at": "2026-12-15T15:02:15Z"
+      "title": "Live Preview + インライン編集プラグイン本採用（#218） (#220)  * spike(cms): Live Preview + inline visual editor f",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/6760ef91967b0ab54c113e860241d24fa6c81c79",
+      "at": "2026-12-16T01:14:08.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "feat(scene): Process pinned scene + Deploy terminal / achievement toasts (S4, #217) (#226)",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/e783ccc0c4f11150e14b86bf2782007d149e1dae",
+      "at": "2026-12-16T00:31:03.000+09:00"
     }
   ],
-  "generated_at": "2026-12-16T00:28:22+09:00"
+  "generated_at": "2026-12-16T07:09:43+09:00"
 }
