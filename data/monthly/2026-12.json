@@ -6,16 +6,16 @@
   "github_login": "mizzz-ivr",
   "coverage": {
     "start_date": "2026-12-01",
-    "end_date": "2026-12-15",
-    "tracked_days": 15,
-    "active_days": 14
+    "end_date": "2026-12-16",
+    "tracked_days": 16,
+    "active_days": 15
   },
   "metrics": {
-    "commits": 58,
-    "prs_opened": 51,
-    "issues_created": 30,
-    "issues_completed": 22,
-    "activity_total": 161
+    "commits": 64,
+    "prs_opened": 67,
+    "issues_created": 38,
+    "issues_completed": 25,
+    "activity_total": 194
   },
-  "generated_at": "2026-12-15T11:37:27+09:00"
+  "generated_at": "2026-12-16T00:28:22+09:00"
 }

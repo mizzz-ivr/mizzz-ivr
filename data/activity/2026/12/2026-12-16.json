@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "timezone": "Asia/Tokyo",
+  "scope": "public",
+  "github_login": "mizzz-ivr",
+  "metrics": {
+    "commits": 0,
+    "prs_opened": 1,
+    "issues_created": 0,
+    "issues_completed": 1
+  },
+  "activity": [
+    {
+      "type": "pr",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "PR #226 feat(scene): Process ピン留め＋Deploy ターミナル／実績トースト＋仕上げ (S4 #217)",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/pull/226",
+      "at": "2026-12-15T15:07:29Z"
+    },
+    {
+      "type": "done",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "Issue #216 [S3] Works ピン留めシーン＋抽象ビジュアルパネル",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/issues/216",
+      "at": "2026-12-15T15:02:15Z"
+    }
+  ],
+  "generated_at": "2026-12-16T00:28:22+09:00"
+}

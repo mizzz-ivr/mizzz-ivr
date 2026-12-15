@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 4,
-    "prs_opened": 4,
-    "issues_created": 1,
-    "issues_completed": 2
+    "commits": 10,
+    "prs_opened": 19,
+    "issues_created": 9,
+    "issues_completed": 4
   },
   "activity": [
     {
       "type": "commit",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "feat(scene): Works pinned scene + abstract visual panels (S3, #216) (#225)",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/dfe8ae70072f92e65d02313d197ae25c0f832719",
+      "at": "2026-12-15T23:57:35.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "feat(scene): SPECIMEN disassembly scene (S2, #215) (#224)",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/0ad744e07845b3840f1632cd0f72b86d53402309",
+      "at": "2026-12-15T22:34:21.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "chore: bump version to 0.4.15 (#60)",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/ccd83f149c19dbf3f1530e36da4e0b83659f81fd",
+      "at": "2026-12-15T22:26:22.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "feat(home): scene design foundation + hero visual stage (S1, #214) (#219)",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/297b830aedeb0efcb07e0564d51325b286445a26",
+      "at": "2026-12-15T22:18:39.000+09:00"
+    },
+    {
+      "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "test(bot): 新春まとめ送信のワイヤ契約テストを追加する (S5e, ivrm-web #2829) (#1148)",
-      "url": "https://github.com/ivRooom/Herta/commit/ba4292d3e91de9e12f4aa599bea19d8f7e063552",
-      "at": "2026-12-15T11:13:09.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "chore(deploy/oci): log reporter の送信間隔を10秒→60秒に変更 (Vercel Fluid CPU 間引き案A) (#269)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/6cd8d81c4c77ab3bf6735d6c1305d1ded463c19f",
-      "at": "2026-12-15T09:39:22.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "fix(dispatch-worker): honor sslmode=disable in the connection string (#267) (#268)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/186ff6f4a340e09ed3e050c287cc4a13dc372d19",
-      "at": "2026-12-15T02:25:04.000+09:00"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1148 test(bot): 新春まとめ送信のワイヤ契約テストを追加する (S5e, ivrm-web #2829)",
-      "url": "https://github.com/ivRooom/Herta/pull/1148",
-      "at": "2026-12-15T01:09:25Z"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "refactor(ci): read deploy image SHAs from root helper snapshot (S3b, #256) (#266)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/7f76c192e0aac5508c584a51d515af3d8cdeefa6",
-      "at": "2026-12-15T00:29:12.000+09:00"
+      "title": "feat(studio,db): member-activity read に対象軸 targetUserId フィルタを追加する (#1149) (#1150)",
+      "url": "https://github.com/ivRooom/Herta/commit/1ca3ed4010947a5c2926d927161b65c67ed56866",
+      "at": "2026-12-15T15:28:04.000+09:00"
     }
   ],
-  "generated_at": "2026-12-15T11:37:27+09:00"
+  "generated_at": "2026-12-16T00:28:22+09:00"
 }
