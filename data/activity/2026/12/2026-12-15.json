@@ -5,12 +5,26 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 2,
-    "prs_opened": 2,
+    "commits": 4,
+    "prs_opened": 4,
     "issues_created": 1,
     "issues_completed": 2
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "test(bot): 新春まとめ送信のワイヤ契約テストを追加する (S5e, ivrm-web #2829) (#1148)",
+      "url": "https://github.com/ivRooom/Herta/commit/ba4292d3e91de9e12f4aa599bea19d8f7e063552",
+      "at": "2026-12-15T11:13:09.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "chore(deploy/oci): log reporter の送信間隔を10秒→60秒に変更 (Vercel Fluid CPU 間引き案A) (#269)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/6cd8d81c4c77ab3bf6735d6c1305d1ded463c19f",
+      "at": "2026-12-15T09:39:22.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/ivrm-dashboard",
@@ -19,33 +33,19 @@
       "at": "2026-12-15T02:25:04.000+09:00"
     },
     {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1148 test(bot): 新春まとめ送信のワイヤ契約テストを追加する (S5e, ivrm-web #2829)",
+      "url": "https://github.com/ivRooom/Herta/pull/1148",
+      "at": "2026-12-15T01:09:25Z"
+    },
+    {
       "type": "commit",
       "repo": "ivRooom/ivrm-dashboard",
       "title": "refactor(ci): read deploy image SHAs from root helper snapshot (S3b, #256) (#266)",
       "url": "https://github.com/ivRooom/ivrm-dashboard/commit/7f76c192e0aac5508c584a51d515af3d8cdeefa6",
       "at": "2026-12-15T00:29:12.000+09:00"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "PR #268 fix(dispatch-worker): sslmode=disable を尊重して relay 経由の接続を可能にする (#267)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/pull/268",
-      "at": "2026-12-14T17:18:56Z"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "Issue #267 relay 本線化 dashboard ステージ前提: dispatch worker が sslmode=disable を尊重するようにする (B案)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/267",
-      "at": "2026-12-14T17:14:48Z"
-    },
-    {
-      "type": "done",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "Issue #253 [Epic] CI／デプロイ状態の可視化 (Console)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/253",
-      "at": "2026-12-14T15:34:57Z"
     }
   ],
-  "generated_at": "2026-12-15T04:37:02+09:00"
+  "generated_at": "2026-12-15T11:37:27+09:00"
 }
