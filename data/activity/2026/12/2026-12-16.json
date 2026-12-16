@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 12,
-    "prs_opened": 7,
+    "commits": 17,
+    "prs_opened": 10,
     "issues_created": 10,
-    "issues_completed": 9
+    "issues_completed": 10
   },
   "activity": [
     {
       "type": "commit",
-      "repo": "mizzz-ivr/ivmz-home",
-      "title": "fix(scene): 本番確認で見つかった表示問題を是正する (#227) (#235)",
-      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/64c9b9484d0e25cbd325b47dfdb158ffb28330ab",
-      "at": "2026-12-16T16:09:07.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "feat: VALORANT ストア連携のポップアップをワンボタン動線に簡素化する (ivrm-web #2931 S10-16) (#62)",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/2073e38f84a3069f8f42f7d997f349557c7c1354",
-      "at": "2026-12-16T15:57:59.000+09:00"
+      "repo": "ivRooom/Herta",
+      "title": "feat(bot): Activity Logにリアクション追加・削除の記録を追加する (ivrm-web#2868) (#1157)",
+      "url": "https://github.com/ivRooom/Herta/commit/0ea20190a8809ccdaa9531596d8f885898b75bfd",
+      "at": "2026-12-16T23:26:03.000+09:00"
     },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "feat(bot): VALORANT ストア連携の入口コマンド /valorant store を追加する (#1152) (#1154)",
-      "url": "https://github.com/ivRooom/Herta/commit/18eee86d3f3dee3c4f692e04ca52b96547b61d93",
-      "at": "2026-12-16T15:53:30.000+09:00"
+      "title": "ci: add concurrency to valorant workflows (S5b R1) (#1156)",
+      "url": "https://github.com/ivRooom/Herta/commit/658422c83e8d42878e39dbf2e22fdd6308e02891",
+      "at": "2026-12-16T22:38:26.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "fix(scene): SPECIMEN LAYER 03/04 の札をカード下へ移し分解途中の欠けを解消する (#231) (#236)",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/c3f90d51213aec08756912c5bd06a39c417b20bf",
+      "at": "2026-12-16T21:59:50.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "ci: add concurrency to PR-triggered workflows (S5b R1) (#1155)",
+      "url": "https://github.com/ivRooom/Herta/commit/c1d5219804a48877451e5d6098029f74fb46ea59",
+      "at": "2026-12-16T20:52:21.000+09:00"
     },
     {
       "type": "commit",
       "repo": "ivRooom/ivrm-dashboard",
-      "title": "deploy: add mem_limit to postgrest (256m) and dispatch-worker (128m) (#271)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/18681513bae2de06e99ab1e57efb3a661e66845d",
-      "at": "2026-12-16T11:02:48.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "console: app-01 移行 G2（standalone イメージ化・compose・Caddy 定義） (#270)  * console: app-01 migration G2 ",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/d6cfbffdeac52ed3847cc35371f025c12e00a3d9",
-      "at": "2026-12-16T10:35:48.000+09:00"
+      "title": "ci: add concurrency to CI workflow (S5b R1) (#273)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/582a3886cee21e5082382739a188e28e6b3dea7a",
+      "at": "2026-12-16T18:16:40.000+09:00"
     }
   ],
-  "generated_at": "2026-12-16T17:41:29+09:00"
+  "generated_at": "2026-12-17T04:30:05+09:00"
 }
