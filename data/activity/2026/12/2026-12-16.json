@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 5,
-    "prs_opened": 2,
-    "issues_created": 0,
-    "issues_completed": 3
+    "commits": 12,
+    "prs_opened": 7,
+    "issues_created": 10,
+    "issues_completed": 9
   },
   "activity": [
     {
       "type": "commit",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "feat: VALORANT ストア連携の自動連携（ペアリングコード＋ブリッジ）を追加する (ivrm-web #2841) (#61)",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/67627002fa2625e1518b42fd9f9481a35bd29318",
-      "at": "2026-12-16T01:48:54.000+09:00"
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "fix(scene): 本番確認で見つかった表示問題を是正する (#227) (#235)",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/64c9b9484d0e25cbd325b47dfdb158ffb28330ab",
+      "at": "2026-12-16T16:09:07.000+09:00"
     },
     {
       "type": "commit",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "ci: add timeout-minutes to all CI jobs (S5b R2) (#272)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/8b1a7881d711caceb525d163639ee8467bf735be",
-      "at": "2026-12-16T01:24:23.000+09:00"
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "feat: VALORANT ストア連携のポップアップをワンボタン動線に簡素化する (ivrm-web #2931 S10-16) (#62)",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/2073e38f84a3069f8f42f7d997f349557c7c1354",
+      "at": "2026-12-16T15:57:59.000+09:00"
     },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "ci(database-topology): add timeout-minutes to topology job (S5b R2) (#1151)",
-      "url": "https://github.com/ivRooom/Herta/commit/09bfbfb936fa51ed4bc1d047d2c034a8d2f2bba3",
-      "at": "2026-12-16T01:23:33.000+09:00"
+      "title": "feat(bot): VALORANT ストア連携の入口コマンド /valorant store を追加する (#1152) (#1154)",
+      "url": "https://github.com/ivRooom/Herta/commit/18eee86d3f3dee3c4f692e04ca52b96547b61d93",
+      "at": "2026-12-16T15:53:30.000+09:00"
     },
     {
       "type": "commit",
-      "repo": "mizzz-ivr/ivmz-home",
-      "title": "Live Preview + インライン編集プラグイン本採用（#218） (#220)  * spike(cms): Live Preview + inline visual editor f",
-      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/6760ef91967b0ab54c113e860241d24fa6c81c79",
-      "at": "2026-12-16T01:14:08.000+09:00"
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "deploy: add mem_limit to postgrest (256m) and dispatch-worker (128m) (#271)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/18681513bae2de06e99ab1e57efb3a661e66845d",
+      "at": "2026-12-16T11:02:48.000+09:00"
     },
     {
       "type": "commit",
-      "repo": "mizzz-ivr/ivmz-home",
-      "title": "feat(scene): Process pinned scene + Deploy terminal / achievement toasts (S4, #217) (#226)",
-      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/e783ccc0c4f11150e14b86bf2782007d149e1dae",
-      "at": "2026-12-16T00:31:03.000+09:00"
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "console: app-01 移行 G2（standalone イメージ化・compose・Caddy 定義） (#270)  * console: app-01 migration G2 ",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/d6cfbffdeac52ed3847cc35371f025c12e00a3d9",
+      "at": "2026-12-16T10:35:48.000+09:00"
     }
   ],
-  "generated_at": "2026-12-16T07:09:43+09:00"
+  "generated_at": "2026-12-16T17:41:29+09:00"
 }

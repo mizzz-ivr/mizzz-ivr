@@ -7,20 +7,20 @@
   "status": {
     "label": "RECENTLY ACTIVE",
     "symbol": "◐",
-    "last_activity_at": "2026-12-15T17:58:11Z"
+    "last_activity_at": "2026-12-16T07:41:21Z"
   },
   "code_weather": {
-    "label": "ACTIVE",
-    "icon": "🌤️"
+    "label": "HEAVY CODING",
+    "icon": "⚡"
   },
   "streak": 13,
-  "activity_total": 10,
+  "activity_total": 38,
   "current_focus": {
     "repo": "mizzz-ivr/ivmz-home",
-    "score": 22,
-    "events": 13,
-    "last_activity_at": "2026-12-15T16:19:30Z",
-    "share": 69,
+    "score": 70,
+    "events": 38,
+    "last_activity_at": "2026-12-16T07:41:21Z",
+    "share": 59,
     "stack": [
       "TypeScript",
       "CSS",
@@ -73,29 +73,29 @@
     },
     {
       "date": "2026-12-16",
-      "total": 10,
-      "commits": 5,
-      "prs": 2,
-      "issues": 3
+      "total": 38,
+      "commits": 12,
+      "prs": 7,
+      "issues": 19
     }
   ],
   "now_building": [
     {
       "repo": "mizzz-ivr/ivmz-home",
-      "score": 22,
-      "events": 13,
-      "last_activity_at": "2026-12-15T16:19:30Z",
-      "share": 69,
+      "score": 70,
+      "events": 38,
+      "last_activity_at": "2026-12-16T07:41:21Z",
+      "share": 59,
       "ci": {
         "label": "ATTENTION",
         "symbol": "!",
         "window_days": 7,
         "total_runs": 10,
         "evaluated": 10,
-        "passed": 9,
-        "failed": 1,
+        "passed": 8,
+        "failed": 2,
         "ignored": 0,
-        "pass_rate": 90,
+        "pass_rate": 80,
         "latest_conclusion": "failure"
       },
       "health": {
@@ -106,10 +106,10 @@
     },
     {
       "repo": "ivRooom/ivrm-hoyolab-extension",
-      "score": 7,
-      "events": 4,
-      "last_activity_at": "2026-12-15T16:48:55Z",
-      "share": 22,
+      "score": 24,
+      "events": 9,
+      "last_activity_at": "2026-12-16T06:58:00Z",
+      "share": 20,
       "ci": {
         "label": "NO SIGNAL",
         "symbol": "○",
@@ -129,20 +129,20 @@
       }
     },
     {
-      "repo": "ivRooom/ivrm-dashboard",
-      "score": 2,
-      "events": 2,
-      "last_activity_at": "2026-12-15T17:58:11Z",
-      "share": 6,
+      "repo": "ivRooom/Herta",
+      "score": 16,
+      "events": 8,
+      "last_activity_at": "2026-12-16T06:54:55Z",
+      "share": 13,
       "ci": {
         "label": "PASSING",
         "symbol": "●",
         "window_days": 7,
         "total_runs": 10,
-        "evaluated": 10,
-        "passed": 10,
+        "evaluated": 9,
+        "passed": 9,
         "failed": 0,
-        "ignored": 0,
+        "ignored": 1,
         "pass_rate": 100,
         "latest_conclusion": "success"
       },
@@ -155,44 +155,44 @@
   ],
   "activity_stream": [
     {
-      "label": "PR",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "PR merged #61",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
-      "at": "2026-12-15T16:48:55Z"
+      "label": "ISSUE",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "Closed issue #233",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/issues/233",
+      "at": "2026-12-16T07:40:36Z"
     },
     {
-      "label": "PR",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "Closed PR #58",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
-      "at": "2026-12-15T16:47:52Z"
+      "label": "ISSUE",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "Closed issue #232",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/issues/232",
+      "at": "2026-12-16T07:40:03Z"
     },
     {
-      "label": "PR",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "Opened PR #61",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension",
-      "at": "2026-12-15T16:47:16Z"
+      "label": "ISSUE",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "Closed issue #231",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/issues/231",
+      "at": "2026-12-16T07:39:00Z"
     },
     {
-      "label": "PR",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "PR merged #272",
-      "url": "https://github.com/ivRooom/ivrm-dashboard",
-      "at": "2026-12-15T16:24:24Z"
+      "label": "ISSUE",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "Closed issue #230",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/issues/230",
+      "at": "2026-12-16T07:38:34Z"
     }
   ],
-  "generated_at": "2026-12-16T07:09:43+09:00",
+  "generated_at": "2026-12-16T17:41:29+09:00",
   "ci_signal": {
     "label": "ATTENTION",
     "symbol": "!",
     "window_days": 7,
-    "evaluated": 20,
-    "passed": 19,
-    "failed": 1,
-    "ignored": 0,
-    "pass_rate": 95,
+    "evaluated": 19,
+    "passed": 17,
+    "failed": 2,
+    "ignored": 1,
+    "pass_rate": 89,
     "repos_with_signal": 2
   },
   "dev_recap": {
@@ -213,13 +213,13 @@
         "active_days": 3
       },
       "metrics": {
-        "commits": 26,
-        "prs_opened": 31,
-        "issues_created": 13,
-        "issues_completed": 11,
-        "activity_total": 81
+        "commits": 33,
+        "prs_opened": 36,
+        "issues_created": 23,
+        "issues_completed": 17,
+        "activity_total": 109
       },
-      "generated_at": "2026-12-16T07:09:43+09:00"
+      "generated_at": "2026-12-16T17:41:29+09:00"
     },
     "monthly": {
       "schema_version": 1,
@@ -234,13 +234,13 @@
         "active_days": 15
       },
       "metrics": {
-        "commits": 69,
-        "prs_opened": 68,
-        "issues_created": 38,
-        "issues_completed": 27,
-        "activity_total": 202
+        "commits": 76,
+        "prs_opened": 73,
+        "issues_created": 48,
+        "issues_completed": 33,
+        "activity_total": 230
       },
-      "generated_at": "2026-12-16T07:09:43+09:00"
+      "generated_at": "2026-12-16T17:41:29+09:00"
     },
     "achievements": [
       {
@@ -292,11 +292,11 @@
       "first_date": "2026-08-25",
       "last_date": "2026-12-16",
       "metrics": {
-        "commits": 2461,
-        "prs_opened": 1005,
-        "issues_created": 634,
-        "issues_completed": 338,
-        "activity_total": 4438
+        "commits": 2468,
+        "prs_opened": 1010,
+        "issues_created": 644,
+        "issues_completed": 344,
+        "activity_total": 4466
       }
     },
     "lifetime": {
@@ -305,11 +305,11 @@
       "first_date": "2026-08-25",
       "last_date": "2026-12-16",
       "metrics": {
-        "commits": 2461,
-        "prs_opened": 1005,
-        "issues_created": 634,
-        "issues_completed": 338,
-        "activity_total": 4438
+        "commits": 2468,
+        "prs_opened": 1010,
+        "issues_created": 644,
+        "issues_completed": 344,
+        "activity_total": 4466
       }
     }
   }
