@@ -7,7 +7,7 @@
   "status": {
     "label": "RECENTLY ACTIVE",
     "symbol": "◐",
-    "last_activity_at": "2026-12-17T00:42:15Z"
+    "last_activity_at": "2026-12-17T06:15:19Z"
   },
   "code_weather": {
     "label": "LIGHT CODING",
@@ -17,10 +17,10 @@
   "activity_total": 5,
   "current_focus": {
     "repo": "mizzz-ivr/ivmz-home",
-    "score": 12,
-    "events": 9,
-    "last_activity_at": "2026-12-17T00:12:51Z",
-    "share": 55,
+    "score": 13,
+    "events": 10,
+    "last_activity_at": "2026-12-17T06:15:19Z",
+    "share": 57,
     "stack": [
       "TypeScript",
       "CSS",
@@ -82,20 +82,20 @@
   "now_building": [
     {
       "repo": "mizzz-ivr/ivmz-home",
-      "score": 12,
-      "events": 9,
-      "last_activity_at": "2026-12-17T00:12:51Z",
-      "share": 55,
+      "score": 13,
+      "events": 10,
+      "last_activity_at": "2026-12-17T06:15:19Z",
+      "share": 57,
       "ci": {
         "label": "ATTENTION",
         "symbol": "!",
         "window_days": 7,
         "total_runs": 10,
         "evaluated": 10,
-        "passed": 7,
-        "failed": 3,
+        "passed": 6,
+        "failed": 4,
         "ignored": 0,
-        "pass_rate": 70,
+        "pass_rate": 60,
         "latest_conclusion": "failure"
       },
       "health": {
@@ -109,23 +109,23 @@
       "score": 10,
       "events": 5,
       "last_activity_at": "2026-12-17T00:42:15Z",
-      "share": 45,
+      "share": 43,
       "ci": {
-        "label": "PASSING",
-        "symbol": "●",
+        "label": "ATTENTION",
+        "symbol": "!",
         "window_days": 7,
         "total_runs": 10,
         "evaluated": 9,
-        "passed": 9,
-        "failed": 0,
+        "passed": 8,
+        "failed": 1,
         "ignored": 1,
-        "pass_rate": 100,
-        "latest_conclusion": "success"
+        "pass_rate": 89,
+        "latest_conclusion": "failure"
       },
       "health": {
-        "label": "HEALTHY",
-        "symbol": "●",
-        "reason": "active with passing recent CI"
+        "label": "ATTENTION",
+        "symbol": "!",
+        "reason": "recent CI needs attention"
       }
     }
   ],
@@ -159,16 +159,16 @@
       "at": "2026-12-16T23:54:39Z"
     }
   ],
-  "generated_at": "2026-12-17T10:48:24+09:00",
+  "generated_at": "2026-12-17T16:16:31+09:00",
   "ci_signal": {
     "label": "ATTENTION",
     "symbol": "!",
     "window_days": 7,
     "evaluated": 19,
-    "passed": 16,
-    "failed": 3,
+    "passed": 14,
+    "failed": 5,
     "ignored": 1,
-    "pass_rate": 84,
+    "pass_rate": 74,
     "repos_with_signal": 2
   },
   "dev_recap": {
