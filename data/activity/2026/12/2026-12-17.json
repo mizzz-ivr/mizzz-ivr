@@ -8,7 +8,7 @@
     "commits": 2,
     "prs_opened": 2,
     "issues_created": 0,
-    "issues_completed": 1
+    "issues_completed": 2
   },
   "activity": [
     {
@@ -27,6 +27,13 @@
     },
     {
       "type": "done",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "Issue #267 relay 本線化 dashboard ステージ前提: dispatch worker が sslmode=disable を尊重するようにする (B案)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/267",
+      "at": "2026-12-17T08:12:48Z"
+    },
+    {
+      "type": "done",
       "repo": "ivRooom/Herta",
       "title": "Issue #1153 VALORANT ストア Discord 内表示コマンド（valobot 形式、S10-11 Herta 側）",
       "url": "https://github.com/ivRooom/Herta/issues/1153",
@@ -38,14 +45,7 @@
       "title": "PR #237 fix(db): DBプールにタイムアウトを追加しサーバーレス時の接続消費を削減する (#234)",
       "url": "https://github.com/mizzz-ivr/ivmz-home/pull/237",
       "at": "2026-12-16T23:54:39Z"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1158 feat(bot): VALORANT ストア表示コマンド /valorant daily・nightmarket・wallet を追加する (#1153)",
-      "url": "https://github.com/ivRooom/Herta/pull/1158",
-      "at": "2026-12-16T23:37:56Z"
     }
   ],
-  "generated_at": "2026-12-17T10:07:47+09:00"
+  "generated_at": "2026-12-17T19:03:27+09:00"
 }
