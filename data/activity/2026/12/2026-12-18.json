@@ -6,10 +6,25 @@
   "github_login": "mizzz-ivr",
   "metrics": {
     "commits": 0,
-    "prs_opened": 0,
-    "issues_created": 0,
+    "prs_opened": 1,
+    "issues_created": 1,
     "issues_completed": 0
   },
-  "activity": [],
-  "generated_at": "2026-12-18T02:57:19+09:00"
+  "activity": [
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1160 feat(bot): VALORANT ストア表示を強化する（動画リンク・ボタン・ウォレット行） (#1159)",
+      "url": "https://github.com/ivRooom/Herta/pull/1160",
+      "at": "2026-12-18T01:18:12Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1159 VALORANT ストア表示の強化: 動画リンク・ティア色/アイコン・アクセサリー/バンドルボタン・ウォレット統合 (ivrm-web S10-19 #3103)",
+      "url": "https://github.com/ivRooom/Herta/issues/1159",
+      "at": "2026-12-18T00:44:15Z"
+    }
+  ],
+  "generated_at": "2026-12-18T10:56:21+09:00"
 }
