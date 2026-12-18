@@ -7,7 +7,7 @@
   "status": {
     "label": "BUILDING",
     "symbol": "●",
-    "last_activity_at": "2026-12-18T12:48:22Z"
+    "last_activity_at": "2026-12-18T14:32:22Z"
   },
   "code_weather": {
     "label": "HEAVY CODING",
@@ -17,10 +17,10 @@
   "activity_total": 24,
   "current_focus": {
     "repo": "ivRooom/Herta",
-    "score": 68,
-    "events": 38,
-    "last_activity_at": "2026-12-18T12:48:22Z",
-    "share": 86,
+    "score": 84,
+    "events": 48,
+    "last_activity_at": "2026-12-18T14:32:22Z",
+    "share": 88,
     "stack": [
       "TypeScript",
       "JavaScript",
@@ -133,33 +133,33 @@
     {
       "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "PR merged #1174",
+      "title": "PR merged #1164",
       "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-18T12:46:29Z"
+      "at": "2026-12-18T14:27:57Z"
     },
     {
       "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "Opened PR #1174",
+      "title": "PR merged #1176",
       "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-18T11:49:53Z"
+      "at": "2026-12-18T14:01:00Z"
     },
     {
       "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "PR merged #1171",
+      "title": "PR merged #1175",
       "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-18T10:58:09Z"
+      "at": "2026-12-18T13:22:49Z"
     },
     {
-      "label": "ISSUE",
+      "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "Opened issue #1173",
-      "url": "https://github.com/ivRooom/Herta/issues/1173",
-      "at": "2026-12-18T10:57:02Z"
+      "title": "Opened PR #1176",
+      "url": "https://github.com/ivRooom/Herta",
+      "at": "2026-12-18T13:07:42Z"
     }
   ],
-  "generated_at": "2026-12-18T21:58:59+09:00",
+  "generated_at": "2026-12-18T23:51:39+09:00",
   "ci_signal": {
     "label": "ATTENTION",
     "symbol": "!",
