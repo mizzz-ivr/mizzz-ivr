@@ -5,9 +5,9 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "status": {
-    "label": "BUILDING",
-    "symbol": "●",
-    "last_activity_at": "2026-12-18T05:33:16Z"
+    "label": "RECENTLY ACTIVE",
+    "symbol": "◐",
+    "last_activity_at": "2026-12-18T06:54:34Z"
   },
   "code_weather": {
     "label": "ACTIVE",
@@ -17,10 +17,10 @@
   "activity_total": 8,
   "current_focus": {
     "repo": "ivRooom/Herta",
-    "score": 18,
-    "events": 8,
-    "last_activity_at": "2026-12-18T05:33:16Z",
-    "share": 62,
+    "score": 19,
+    "events": 9,
+    "last_activity_at": "2026-12-18T06:54:34Z",
+    "share": 63,
     "stack": [
       "TypeScript",
       "JavaScript",
@@ -159,7 +159,7 @@
       "at": "2026-12-18T02:23:22Z"
     }
   ],
-  "generated_at": "2026-12-18T14:35:55+09:00",
+  "generated_at": "2026-12-18T16:56:59+09:00",
   "ci_signal": {
     "label": "MIXED",
     "symbol": "◐",
