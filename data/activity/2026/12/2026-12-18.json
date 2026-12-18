@@ -5,26 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
-    "prs_opened": 1,
-    "issues_created": 1,
-    "issues_completed": 0
+    "commits": 1,
+    "prs_opened": 3,
+    "issues_created": 3,
+    "issues_completed": 1
   },
   "activity": [
     {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "chore(docker): Node.js を 22.23.5 から 22.24.0 へ更新する (#1161) (#1162)  * chore(docker): Node.js を 22",
+      "url": "https://github.com/ivRooom/Herta/commit/c3c801daa56da8d1152054b3478bf8b489ce81ef",
+      "at": "2026-12-18T14:33:14.000+09:00"
+    },
+    {
+      "type": "done",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1161 Node.js 22.23.5 → 22.24.0 へ更新する（Grype High CVE 4件・必須チェック停止の解消）",
+      "url": "https://github.com/ivRooom/Herta/issues/1161",
+      "at": "2026-12-18T05:33:16Z"
+    },
+    {
       "type": "pr",
       "repo": "ivRooom/Herta",
-      "title": "PR #1160 feat(bot): VALORANT ストア表示を強化する（動画リンク・ボタン・ウォレット行） (#1159)",
-      "url": "https://github.com/ivRooom/Herta/pull/1160",
-      "at": "2026-12-18T01:18:12Z"
+      "title": "PR #1162 chore(docker): Node.js を 22.23.5 から 22.24.0 へ更新する (#1161)",
+      "url": "https://github.com/ivRooom/Herta/pull/1162",
+      "at": "2026-12-18T02:25:09Z"
+    },
+    {
+      "type": "pr",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "PR #239 feat(home): トップページをターミナル中心に刷新する (#238)",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/pull/239",
+      "at": "2026-12-18T02:23:22Z"
     },
     {
       "type": "issue",
       "repo": "ivRooom/Herta",
-      "title": "Issue #1159 VALORANT ストア表示の強化: 動画リンク・ティア色/アイコン・アクセサリー/バンドルボタン・ウォレット統合 (ivrm-web S10-19 #3103)",
-      "url": "https://github.com/ivRooom/Herta/issues/1159",
-      "at": "2026-12-18T00:44:15Z"
+      "title": "Issue #1161 Node.js 22.23.5 → 22.24.0 へ更新する（Grype High CVE 4件・必須チェック停止の解消）",
+      "url": "https://github.com/ivRooom/Herta/issues/1161",
+      "at": "2026-12-18T02:20:22Z"
     }
   ],
-  "generated_at": "2026-12-18T10:56:21+09:00"
+  "generated_at": "2026-12-18T14:35:55+09:00"
 }
