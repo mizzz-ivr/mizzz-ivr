@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "timezone": "Asia/Tokyo",
+  "scope": "public",
+  "github_login": "mizzz-ivr",
+  "metrics": {
+    "commits": 1,
+    "prs_opened": 3,
+    "issues_created": 1,
+    "issues_completed": 0
+  },
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(bot): YouTube OAuth (TV クライアント) を有効化し refresh token を env 注入にする (#1168) (#1180)  * feat(bot",
+      "url": "https://github.com/ivRooom/Herta/commit/d640a5a72f1e708e8fad802dd0919b8dc01d052c",
+      "at": "2026-12-19T03:26:22.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1180 feat(bot): YouTube OAuth (TV クライアント) を有効化し refresh token を env 注入にする (#1168)",
+      "url": "https://github.com/ivRooom/Herta/pull/1180",
+      "at": "2026-12-18T17:38:50Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1179 feat(hoyolab): /hoyolab-checkin コマンドを追加する (#1178)",
+      "url": "https://github.com/ivRooom/Herta/pull/1179",
+      "at": "2026-12-18T16:25:52Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1178 feat(hoyolab): /hoyolab-checkin コマンド追加（Bot API W1 接続、既定無効）",
+      "url": "https://github.com/ivRooom/Herta/issues/1178",
+      "at": "2026-12-18T15:08:31Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1177 feat(bot): 音楽プレイリスト保存・呼び出しと再生履歴を追加する (#1170)",
+      "url": "https://github.com/ivRooom/Herta/pull/1177",
+      "at": "2026-12-18T15:02:44Z"
+    }
+  ],
+  "generated_at": "2026-12-19T04:25:35+09:00"
+}
