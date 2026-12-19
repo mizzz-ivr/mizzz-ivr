@@ -5,19 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
-    "prs_opened": 0,
-    "issues_created": 0,
-    "issues_completed": 1
+    "commits": 1,
+    "prs_opened": 3,
+    "issues_created": 1,
+    "issues_completed": 2
   },
   "activity": [
     {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(x-embed): S3 プロバイダ構造化＋YouTube/Spotify/TikTok の oEmbed 展開 (#1193)  * feat(x-embed): S3 プロバイダ",
+      "url": "https://github.com/ivRooom/Herta/commit/3f25c25e5eaa95b7167b906fafa4d687f9860c53",
+      "at": "2026-12-20T04:22:25.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1196 feat(x-embed): S4 GitHub/Steam/ニコニコ動画のリンク展開 (#1187)",
+      "url": "https://github.com/ivRooom/Herta/pull/1196",
+      "at": "2026-12-19T19:34:38Z"
+    },
+    {
       "type": "done",
       "repo": "ivRooom/Herta",
-      "title": "Issue #1185 x-embed S2: X展開の強化（動画/GIF・引用・翻訳ボタン・メディア添付・Media情報）",
-      "url": "https://github.com/ivRooom/Herta/issues/1185",
-      "at": "2026-12-19T16:56:43Z"
+      "title": "Issue #1191 feat(hoyolab): /hoyolab-checkin 結果に前回受け取りを表示する",
+      "url": "https://github.com/ivRooom/Herta/issues/1191",
+      "at": "2026-12-19T18:28:53Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1195 feat(music): YouTube cipher 解読を yt-cipher サイドカーへ分離する (#1194)",
+      "url": "https://github.com/ivRooom/Herta/pull/1195",
+      "at": "2026-12-19T18:28:20Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1194 音楽: YouTube cipher 対策に yt-cipher サイドカー（remoteCipher）を追加する",
+      "url": "https://github.com/ivRooom/Herta/issues/1194",
+      "at": "2026-12-19T18:17:23Z"
     }
   ],
-  "generated_at": "2026-12-20T02:10:36+09:00"
+  "generated_at": "2026-12-20T05:59:52+09:00"
 }
