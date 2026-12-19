@@ -6,46 +6,46 @@
   "github_login": "mizzz-ivr",
   "metrics": {
     "commits": 3,
-    "prs_opened": 5,
-    "issues_created": 2,
-    "issues_completed": 0
+    "prs_opened": 6,
+    "issues_created": 8,
+    "issues_completed": 1
   },
   "activity": [
     {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "fix(hoyolab): HERTA_HOYOLAB_BOT_SECRET を bot サービスへ配線する (#1178) (#1183)",
-      "url": "https://github.com/ivRooom/Herta/commit/e49deb795ac275a6e2a8fa1586d7112a2dbde8c9",
-      "at": "2026-12-19T06:27:19.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(hoyolab): /hoyolab-checkin コマンドを追加する (#1178) (#1179)",
-      "url": "https://github.com/ivRooom/Herta/commit/3149c789cddbaecb2e1385cb564d9de36b4916b3",
-      "at": "2026-12-19T04:35:10.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(bot): YouTube OAuth (TV クライアント) を有効化し refresh token を env 注入にする (#1168) (#1180)  * feat(bot",
-      "url": "https://github.com/ivRooom/Herta/commit/d640a5a72f1e708e8fad802dd0919b8dc01d052c",
-      "at": "2026-12-19T03:26:22.000+09:00"
-    },
-    {
       "type": "pr",
       "repo": "ivRooom/Herta",
-      "title": "PR #1183 fix(hoyolab): HERTA_HOYOLAB_BOT_SECRET を bot サービスへ配線する (#1178)",
-      "url": "https://github.com/ivRooom/Herta/pull/1183",
-      "at": "2026-12-18T21:00:21Z"
+      "title": "PR #1190 feat(x-embed): S2 X展開の強化（動画fixupx併記・引用表示・翻訳/メディア添付ボタン・Media情報）",
+      "url": "https://github.com/ivRooom/Herta/pull/1190",
+      "at": "2026-12-19T09:06:51Z"
     },
     {
-      "type": "pr",
+      "type": "issue",
       "repo": "ivRooom/Herta",
-      "title": "PR #1182 feat(hoyolab): /hoyolab-link コマンドを追加する (#1181)",
-      "url": "https://github.com/ivRooom/Herta/pull/1182",
-      "at": "2026-12-18T20:57:02Z"
+      "title": "Issue #1189 x-embed パーク: ツイート保存／あとで見る／あとで通知（DB保存が必要・優先度低）",
+      "url": "https://github.com/ivRooom/Herta/issues/1189",
+      "at": "2026-12-19T08:41:49Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1188 x-embed S5: 第3弾 Pixiv/Booth＋制限サービス（Instagram/Amazon/Twitch）の代替経路評価",
+      "url": "https://github.com/ivRooom/Herta/issues/1188",
+      "at": "2026-12-19T08:39:47Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1187 x-embed S4: 第2弾 GitHub/Steam/ニコニコ",
+      "url": "https://github.com/ivRooom/Herta/issues/1187",
+      "at": "2026-12-19T08:39:29Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1186 x-embed S3: 基盤拡張（サービス別設定＋プロバイダ構造化）＋第1弾 YouTube/Spotify/TikTok",
+      "url": "https://github.com/ivRooom/Herta/issues/1186",
+      "at": "2026-12-19T08:39:14Z"
     }
   ],
-  "generated_at": "2026-12-19T09:39:37+09:00"
+  "generated_at": "2026-12-19T18:24:41+09:00"
 }
