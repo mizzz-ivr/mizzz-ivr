@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 3,
-    "prs_opened": 6,
-    "issues_created": 8,
-    "issues_completed": 1
+    "commits": 9,
+    "prs_opened": 8,
+    "issues_created": 10,
+    "issues_completed": 2
   },
   "activity": [
     {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1190 feat(x-embed): S2 X展開の強化（動画fixupx併記・引用表示・翻訳/メディア添付ボタン・Media情報）",
-      "url": "https://github.com/ivRooom/Herta/pull/1190",
-      "at": "2026-12-19T09:06:51Z"
+      "type": "commit",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "fix: Deploy Web のビルドをarm64明示のbuildxに変更 (#274)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/2cf36f8d59b1d3b623990dc71563e3a17060f33a",
+      "at": "2026-12-19T22:06:05.000+09:00"
     },
     {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1189 x-embed パーク: ツイート保存／あとで見る／あとで通知（DB保存が必要・優先度低）",
-      "url": "https://github.com/ivRooom/Herta/issues/1189",
-      "at": "2026-12-19T08:41:49Z"
+      "type": "commit",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "fix: Deploy Web のリモート手順にECRログインを追加 (#274)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/158fea6c6d94daf314f3fd8905e14c49c2caa91f",
+      "at": "2026-12-19T21:44:04.000+09:00"
     },
     {
-      "type": "issue",
+      "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "Issue #1188 x-embed S5: 第3弾 Pixiv/Booth＋制限サービス（Instagram/Amazon/Twitch）の代替経路評価",
-      "url": "https://github.com/ivRooom/Herta/issues/1188",
-      "at": "2026-12-19T08:39:47Z"
+      "title": "feat(bot): 音楽プレイリスト保存・呼び出しと再生履歴を追加する (#1170) (#1177)",
+      "url": "https://github.com/ivRooom/Herta/commit/e8df85ee5406077e31c212f3051c2f7f6a40e21b",
+      "at": "2026-12-19T21:25:07.000+09:00"
     },
     {
-      "type": "issue",
+      "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "Issue #1187 x-embed S4: 第2弾 GitHub/Steam/ニコニコ",
-      "url": "https://github.com/ivRooom/Herta/issues/1187",
-      "at": "2026-12-19T08:39:29Z"
+      "title": "feat(hoyolab): /hoyolab-checkin 結果に前回受け取りを表示する (#1191) (#1192)",
+      "url": "https://github.com/ivRooom/Herta/commit/a63265996da4e6744decd05d2c14ee1c81f9cacb",
+      "at": "2026-12-19T21:01:08.000+09:00"
     },
     {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1186 x-embed S3: 基盤拡張（サービス別設定＋プロバイダ構造化）＋第1弾 YouTube/Spotify/TikTok",
-      "url": "https://github.com/ivRooom/Herta/issues/1186",
-      "at": "2026-12-19T08:39:14Z"
+      "type": "commit",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "fix: Host監視イベントの全周ページングを集計RPCとTTLキャッシュで是正 (#274) (#275)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/80fda20f9ba4e816ade043a6cb0295487635b3c6",
+      "at": "2026-12-19T19:58:04.000+09:00"
     }
   ],
-  "generated_at": "2026-12-19T18:24:41+09:00"
+  "generated_at": "2026-12-19T22:38:15+09:00"
 }
