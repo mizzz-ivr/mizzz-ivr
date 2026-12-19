@@ -5,12 +5,26 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 9,
-    "prs_opened": 8,
-    "issues_created": 10,
-    "issues_completed": 2
+    "commits": 11,
+    "prs_opened": 9,
+    "issues_created": 11,
+    "issues_completed": 3
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "fix: Operation Agent の SUPABASE_URL 検証で内部 rest-bridge の HTTP を限定許可する (#276) (#277)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/d33a82f63c45cb373f4b6feabdcd43a1e2965e1c",
+      "at": "2026-12-19T23:28:48.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(x-embed): S2 X展開の強化（動画fixupx併記・引用表示・翻訳/メディア添付ボタン・Media情報） (#1190)  * feat(x-embed): S2 X展開の",
+      "url": "https://github.com/ivRooom/Herta/commit/d73cd34e353fe728ca929e1298ed918e36920f43",
+      "at": "2026-12-19T22:43:09.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/ivrm-dashboard",
@@ -31,21 +45,7 @@
       "title": "feat(bot): 音楽プレイリスト保存・呼び出しと再生履歴を追加する (#1170) (#1177)",
       "url": "https://github.com/ivRooom/Herta/commit/e8df85ee5406077e31c212f3051c2f7f6a40e21b",
       "at": "2026-12-19T21:25:07.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(hoyolab): /hoyolab-checkin 結果に前回受け取りを表示する (#1191) (#1192)",
-      "url": "https://github.com/ivRooom/Herta/commit/a63265996da4e6744decd05d2c14ee1c81f9cacb",
-      "at": "2026-12-19T21:01:08.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "fix: Host監視イベントの全周ページングを集計RPCとTTLキャッシュで是正 (#274) (#275)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/80fda20f9ba4e816ade043a6cb0295487635b3c6",
-      "at": "2026-12-19T19:58:04.000+09:00"
     }
   ],
-  "generated_at": "2026-12-19T22:38:15+09:00"
+  "generated_at": "2026-12-20T02:10:36+09:00"
 }

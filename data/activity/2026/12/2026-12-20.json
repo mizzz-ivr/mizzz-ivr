@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "timezone": "Asia/Tokyo",
+  "scope": "public",
+  "github_login": "mizzz-ivr",
+  "metrics": {
+    "commits": 0,
+    "prs_opened": 0,
+    "issues_created": 0,
+    "issues_completed": 1
+  },
+  "activity": [
+    {
+      "type": "done",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1185 x-embed S2: X展開の強化（動画/GIF・引用・翻訳ボタン・メディア添付・Media情報）",
+      "url": "https://github.com/ivRooom/Herta/issues/1185",
+      "at": "2026-12-19T16:56:43Z"
+    }
+  ],
+  "generated_at": "2026-12-20T02:10:36+09:00"
+}
