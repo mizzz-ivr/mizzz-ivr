@@ -5,12 +5,19 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 2,
-    "prs_opened": 3,
-    "issues_created": 1,
+    "commits": 3,
+    "prs_opened": 5,
+    "issues_created": 2,
     "issues_completed": 0
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "fix(hoyolab): HERTA_HOYOLAB_BOT_SECRET を bot サービスへ配線する (#1178) (#1183)",
+      "url": "https://github.com/ivRooom/Herta/commit/e49deb795ac275a6e2a8fa1586d7112a2dbde8c9",
+      "at": "2026-12-19T06:27:19.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
@@ -28,24 +35,17 @@
     {
       "type": "pr",
       "repo": "ivRooom/Herta",
-      "title": "PR #1180 feat(bot): YouTube OAuth (TV クライアント) を有効化し refresh token を env 注入にする (#1168)",
-      "url": "https://github.com/ivRooom/Herta/pull/1180",
-      "at": "2026-12-18T17:38:50Z"
+      "title": "PR #1183 fix(hoyolab): HERTA_HOYOLAB_BOT_SECRET を bot サービスへ配線する (#1178)",
+      "url": "https://github.com/ivRooom/Herta/pull/1183",
+      "at": "2026-12-18T21:00:21Z"
     },
     {
       "type": "pr",
       "repo": "ivRooom/Herta",
-      "title": "PR #1179 feat(hoyolab): /hoyolab-checkin コマンドを追加する (#1178)",
-      "url": "https://github.com/ivRooom/Herta/pull/1179",
-      "at": "2026-12-18T16:25:52Z"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1178 feat(hoyolab): /hoyolab-checkin コマンド追加（Bot API W1 接続、既定無効）",
-      "url": "https://github.com/ivRooom/Herta/issues/1178",
-      "at": "2026-12-18T15:08:31Z"
+      "title": "PR #1182 feat(hoyolab): /hoyolab-link コマンドを追加する (#1181)",
+      "url": "https://github.com/ivRooom/Herta/pull/1182",
+      "at": "2026-12-18T20:57:02Z"
     }
   ],
-  "generated_at": "2026-12-19T04:49:59+09:00"
+  "generated_at": "2026-12-19T09:39:37+09:00"
 }
