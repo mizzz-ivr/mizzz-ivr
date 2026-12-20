@@ -7,7 +7,7 @@
   "metrics": {
     "commits": 3,
     "prs_opened": 3,
-    "issues_created": 1,
+    "issues_created": 2,
     "issues_completed": 4
   },
   "activity": [
@@ -26,6 +26,13 @@
       "at": "2026-12-20T17:11:32.000+09:00"
     },
     {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1197 Deploy Production が profile `music` を有効化せず、lavalink / yt-cipher が通常デプロイで更新されない",
+      "url": "https://github.com/ivRooom/Herta/issues/1197",
+      "at": "2026-12-20T11:10:33Z"
+    },
+    {
       "type": "done",
       "repo": "mizzz-ivr/ivmz-home",
       "title": "Issue #238 feat(home): トップページをターミナル中心に刷新する（承認済みモック実装）",
@@ -38,14 +45,7 @@
       "title": "Issue #1186 x-embed S3: 基盤拡張（サービス別設定＋プロバイダ構造化）＋第1弾 YouTube/Spotify/TikTok",
       "url": "https://github.com/ivRooom/Herta/issues/1186",
       "at": "2026-12-20T07:24:28Z"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(x-embed): S3 プロバイダ構造化＋YouTube/Spotify/TikTok の oEmbed 展開 (#1193)  * feat(x-embed): S3 プロバイダ",
-      "url": "https://github.com/ivRooom/Herta/commit/3f25c25e5eaa95b7167b906fafa4d687f9860c53",
-      "at": "2026-12-20T04:22:25.000+09:00"
     }
   ],
-  "generated_at": "2026-12-20T17:43:46+09:00"
+  "generated_at": "2026-12-20T21:35:30+09:00"
 }

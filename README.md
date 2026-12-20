@@ -28,8 +28,8 @@
 
 <table width="100%">
   <tr>
-    <td width="33%" align="center"><strong>● BUILDING</strong><br/><sub>last public activity · 17:33 JST</sub></td>
-    <td width="34%" align="center"><strong>🌤️ ACTIVE</strong><br/><sub>11 public actions today</sub></td>
+    <td width="33%" align="center"><strong>◐ RECENTLY ACTIVE</strong><br/><sub>last public activity · 20:18 JST</sub></td>
+    <td width="34%" align="center"><strong>🌤️ ACTIVE</strong><br/><sub>12 public actions today</sub></td>
     <td width="33%" align="center"><strong>🔥 17 DAY STREAK</strong><br/><sub>public GitHub activity</sub></td>
   </tr>
 </table>
@@ -44,7 +44,7 @@
   <tr>
     <td width="25%" align="center"><strong>3</strong><br/><sub>COMMITS</sub></td>
     <td width="25%" align="center"><strong>3</strong><br/><sub>PRS OPENED</sub></td>
-    <td width="25%" align="center"><strong>1</strong><br/><sub>ISSUES CREATED</sub></td>
+    <td width="25%" align="center"><strong>2</strong><br/><sub>ISSUES CREATED</sub></td>
     <td width="25%" align="center"><strong>4</strong><br/><sub>ISSUES DONE</sub></td>
   </tr>
 </table>
@@ -55,7 +55,7 @@
 
 <table width="100%">
   <tr>
-    <td width="62%" valign="top"><strong><a href="https://github.com/ivRooom/Herta">ivRooom/Herta</a></strong><br/><sub>weighted activity 86% · score 51 · 35 events</sub></td>
+    <td width="62%" valign="top"><strong><a href="https://github.com/ivRooom/Herta">ivRooom/Herta</a></strong><br/><sub>weighted activity 88% · score 58 · 41 events</sub></td>
     <td width="38%" valign="top"><strong>CURRENT STACK</strong><br/><code>TypeScript</code> <code>JavaScript</code> <code>Python</code> <code>Shell</code></td>
   </tr>
 </table>
@@ -83,7 +83,7 @@
 <!-- PROFILE-SIGNAL:NOW-BUILDING:START -->
 ## NOW BUILDING // Active repositories
 
-<table width="100%"><tr><td width="33%" valign="top"><strong>01 · <a href="https://github.com/ivRooom/Herta">ivRooom/Herta</a></strong><br/><sub>86% weighted · HEALTHY · CI pass rate 100%<br/>last activity · 17:33 JST</sub></td><td width="33%" valign="top"><strong>02 · <a href="https://github.com/mizzz-ivr/ivmz-home">mizzz-ivr/ivmz-home</a></strong><br/><sub>12% weighted · ATTENTION · CI pass rate 30%<br/>last activity · 17:28 JST</sub></td><td width="33%" valign="top"><strong>03 · <a href="https://github.com/ivRooom/ivrm-dashboard">ivRooom/ivrm-dashboard</a></strong><br/><sub>2% weighted · HEALTHY · CI pass rate 90%<br/>last activity · 10:57 JST</sub></td></tr></table>
+<table width="100%"><tr><td width="33%" valign="top"><strong>01 · <a href="https://github.com/ivRooom/Herta">ivRooom/Herta</a></strong><br/><sub>88% weighted · HEALTHY · CI pass rate 100%<br/>last activity · 20:18 JST</sub></td><td width="33%" valign="top"><strong>02 · <a href="https://github.com/mizzz-ivr/ivmz-home">mizzz-ivr/ivmz-home</a></strong><br/><sub>11% weighted · ATTENTION · CI pass rate 30%<br/>last activity · 17:28 JST</sub></td><td width="33%" valign="top"><strong>03 · <a href="https://github.com/ivRooom/ivrm-dashboard">ivRooom/ivrm-dashboard</a></strong><br/><sub>2% weighted · HEALTHY · CI pass rate 90%<br/>last activity · 10:57 JST</sub></td></tr></table>
 <!-- PROFILE-SIGNAL:NOW-BUILDING:END -->
 
 <!-- PROFILE-SIGNAL:ACTIVITY-STREAM:START -->
@@ -91,10 +91,10 @@
 
 <table width="100%">
   <tbody>
+    <tr><td width="10%"><code>20:10</code></td><td width="14%"><code>ISSUE</code></td><td><strong><a href="https://github.com/ivRooom/Herta">ivRooom/Herta</a></strong> — <a href="https://github.com/ivRooom/Herta/issues/1197">Issue #1197を作成</a></td></tr>
     <tr><td width="10%"><code>17:11</code></td><td width="14%"><code>ISSUE</code></td><td><strong><a href="https://github.com/mizzz-ivr/ivmz-home">mizzz-ivr/ivmz-home</a></strong> — <a href="https://github.com/mizzz-ivr/ivmz-home/issues/238">Issue #238を完了</a></td></tr>
     <tr><td width="10%"><code>17:11</code></td><td width="14%"><code>PR</code></td><td><strong><a href="https://github.com/mizzz-ivr/ivmz-home">mizzz-ivr/ivmz-home</a></strong> — <a href="https://github.com/mizzz-ivr/ivmz-home">PR #239をマージ</a></td></tr>
     <tr><td width="10%"><code>17:11</code></td><td width="14%"><code>PR</code></td><td><strong><a href="https://github.com/ivRooom/Herta">ivRooom/Herta</a></strong> — <a href="https://github.com/ivRooom/Herta">PR #1195をマージ</a></td></tr>
-    <tr><td width="10%"><code>16:24</code></td><td width="14%"><code>ISSUE</code></td><td><strong><a href="https://github.com/ivRooom/Herta">ivRooom/Herta</a></strong> — <a href="https://github.com/ivRooom/Herta/issues/1186">Issue #1186を完了</a></td></tr>
   </tbody>
 </table>
 <!-- PROFILE-SIGNAL:ACTIVITY-STREAM:END -->
@@ -206,13 +206,13 @@
 <details>
 <summary><strong>MONTHLY SUMMARY</strong></summary>
 <br/>
-<table width="100%"><tr><td width="25%" align="center"><strong>104</strong><br/><sub>COMMITS</sub></td><td width="25%" align="center"><strong>98</strong><br/><sub>PRS</sub></td><td width="25%" align="center"><strong>45</strong><br/><sub>ISSUES DONE</sub></td><td width="25%" align="center"><strong>319</strong><br/><sub>ACTIVITY</sub></td></tr></table>
+<table width="100%"><tr><td width="25%" align="center"><strong>104</strong><br/><sub>COMMITS</sub></td><td width="25%" align="center"><strong>98</strong><br/><sub>PRS</sub></td><td width="25%" align="center"><strong>45</strong><br/><sub>ISSUES DONE</sub></td><td width="25%" align="center"><strong>320</strong><br/><sub>ACTIVITY</sub></td></tr></table>
 </details>
 
 <details>
 <summary><strong>YEARLY SUMMARY // 2026</strong></summary>
 <br/>
-<table width="100%"><tr><td width="20%" align="center"><strong>106</strong><br/><sub>ACTIVE DAYS</sub></td><td width="20%" align="center"><strong>2496</strong><br/><sub>COMMITS</sub></td><td width="20%" align="center"><strong>1035</strong><br/><sub>PRS</sub></td><td width="20%" align="center"><strong>356</strong><br/><sub>ISSUES DONE</sub></td><td width="20%" align="center"><strong>4555</strong><br/><sub>ACTIVITY</sub></td></tr></table>
+<table width="100%"><tr><td width="20%" align="center"><strong>106</strong><br/><sub>ACTIVE DAYS</sub></td><td width="20%" align="center"><strong>2496</strong><br/><sub>COMMITS</sub></td><td width="20%" align="center"><strong>1035</strong><br/><sub>PRS</sub></td><td width="20%" align="center"><strong>356</strong><br/><sub>ISSUES DONE</sub></td><td width="20%" align="center"><strong>4556</strong><br/><sub>ACTIVITY</sub></td></tr></table>
 <p><sub>118 tracked days in 2026 · tracked since 2026-08-25.</sub></p>
 </details>
 <!-- PROFILE-SIGNAL:RECAP:END -->

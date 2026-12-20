@@ -5,22 +5,22 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "status": {
-    "label": "BUILDING",
-    "symbol": "●",
-    "last_activity_at": "2026-12-20T08:33:53Z"
+    "label": "RECENTLY ACTIVE",
+    "symbol": "◐",
+    "last_activity_at": "2026-12-20T11:18:22Z"
   },
   "code_weather": {
     "label": "ACTIVE",
     "icon": "🌤️"
   },
   "streak": 17,
-  "activity_total": 11,
+  "activity_total": 12,
   "current_focus": {
     "repo": "ivRooom/Herta",
-    "score": 51,
-    "events": 35,
-    "last_activity_at": "2026-12-20T08:33:53Z",
-    "share": 86,
+    "score": 58,
+    "events": 41,
+    "last_activity_at": "2026-12-20T11:18:22Z",
+    "share": 88,
     "stack": [
       "TypeScript",
       "JavaScript",
@@ -73,19 +73,19 @@
     },
     {
       "date": "2026-12-20",
-      "total": 11,
+      "total": 12,
       "commits": 3,
       "prs": 3,
-      "issues": 5
+      "issues": 6
     }
   ],
   "now_building": [
     {
       "repo": "ivRooom/Herta",
-      "score": 51,
-      "events": 35,
-      "last_activity_at": "2026-12-20T08:33:53Z",
-      "share": 86,
+      "score": 58,
+      "events": 41,
+      "last_activity_at": "2026-12-20T11:18:22Z",
+      "share": 88,
       "ci": {
         "label": "PASSING",
         "symbol": "●",
@@ -109,7 +109,7 @@
       "score": 7,
       "events": 5,
       "last_activity_at": "2026-12-20T08:28:44Z",
-      "share": 12,
+      "share": 11,
       "ci": {
         "label": "ATTENTION",
         "symbol": "!",
@@ -120,7 +120,7 @@
         "failed": 7,
         "ignored": 0,
         "pass_rate": 30,
-        "latest_conclusion": "success"
+        "latest_conclusion": "failure"
       },
       "health": {
         "label": "ATTENTION",
@@ -156,6 +156,13 @@
   "activity_stream": [
     {
       "label": "ISSUE",
+      "repo": "ivRooom/Herta",
+      "title": "Opened issue #1197",
+      "url": "https://github.com/ivRooom/Herta/issues/1197",
+      "at": "2026-12-20T11:10:35Z"
+    },
+    {
+      "label": "ISSUE",
       "repo": "mizzz-ivr/ivmz-home",
       "title": "Closed issue #238",
       "url": "https://github.com/mizzz-ivr/ivmz-home/issues/238",
@@ -174,16 +181,9 @@
       "title": "PR merged #1195",
       "url": "https://github.com/ivRooom/Herta",
       "at": "2026-12-20T08:11:33Z"
-    },
-    {
-      "label": "ISSUE",
-      "repo": "ivRooom/Herta",
-      "title": "Closed issue #1186",
-      "url": "https://github.com/ivRooom/Herta/issues/1186",
-      "at": "2026-12-20T07:24:29Z"
     }
   ],
-  "generated_at": "2026-12-20T17:43:46+09:00",
+  "generated_at": "2026-12-20T21:35:30+09:00",
   "ci_signal": {
     "label": "ATTENTION",
     "symbol": "!",
@@ -215,11 +215,11 @@
       "metrics": {
         "commits": 61,
         "prs_opened": 61,
-        "issues_created": 47,
+        "issues_created": 48,
         "issues_completed": 29,
-        "activity_total": 198
+        "activity_total": 199
       },
-      "generated_at": "2026-12-20T17:43:46+09:00"
+      "generated_at": "2026-12-20T21:35:30+09:00"
     },
     "monthly": {
       "schema_version": 1,
@@ -236,11 +236,11 @@
       "metrics": {
         "commits": 104,
         "prs_opened": 98,
-        "issues_created": 72,
+        "issues_created": 73,
         "issues_completed": 45,
-        "activity_total": 319
+        "activity_total": 320
       },
-      "generated_at": "2026-12-20T17:43:46+09:00"
+      "generated_at": "2026-12-20T21:35:30+09:00"
     },
     "achievements": [
       {
@@ -294,9 +294,9 @@
       "metrics": {
         "commits": 2496,
         "prs_opened": 1035,
-        "issues_created": 668,
+        "issues_created": 669,
         "issues_completed": 356,
-        "activity_total": 4555
+        "activity_total": 4556
       }
     },
     "lifetime": {
@@ -307,9 +307,9 @@
       "metrics": {
         "commits": 2496,
         "prs_opened": 1035,
-        "issues_created": 668,
+        "issues_created": 669,
         "issues_completed": 356,
-        "activity_total": 4555
+        "activity_total": 4556
       }
     }
   }
