@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 7,
-    "prs_opened": 9,
-    "issues_created": 10,
-    "issues_completed": 6
+    "commits": 11,
+    "prs_opened": 14,
+    "issues_created": 16,
+    "issues_completed": 7
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(x-embed): 後で通知（リマインド）を追加 (S7 #1205) (#1220)",
+      "url": "https://github.com/ivRooom/Herta/commit/24db9c9aa05431da861f230a2940b0a2a9688e29",
+      "at": "2026-12-21T23:07:46.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(bot): /valorant ranking の指標選択肢を5指標＋プレーン名に追随する (S10-27) (#1211) (#1213)",
+      "url": "https://github.com/ivRooom/Herta/commit/df09059d0a8343dbfe172d93eaca2aa5780f113d",
+      "at": "2026-12-21T22:50:44.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(x-embed): Booth リンク展開対応を追加する (S5a #1207) (#1212)",
+      "url": "https://github.com/ivRooom/Herta/commit/ac277c9ad77d31299c6f14c03f96822b92577f86",
+      "at": "2026-12-21T22:25:51.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "fix(deploy): profile music を常時有効化し lavalink / yt-cipher を通常デプロイ対象にする (#1197) (#1198)",
+      "url": "https://github.com/ivRooom/Herta/commit/ca11bea657108a5abddbbec2bbec05cb845027ae",
+      "at": "2026-12-21T22:03:11.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
       "title": "feat(x-embed): 引用ツイートを『引用元ポストを見る』ボタンで任意表示にする (S6 #1206) (#1208)",
       "url": "https://github.com/ivRooom/Herta/commit/a73d4f16e22692dd108e832b0736a5fc78359a20",
       "at": "2026-12-21T17:05:30.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(bot): VALORANT ストア表示にポータルボタン追加と残高・動画ラベルの表示形統一 (#1200, #1172) (#1204)  * feat(bot): VALORANT",
-      "url": "https://github.com/ivRooom/Herta/commit/2f7dcf7ce16e9973c164561c72bff78feba83ebd",
-      "at": "2026-12-21T14:54:59.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "fix(monitoring): heartbeat gap閾値を送信間隔60秒に整合させ150秒へ戻す (#281) (#282)  capture_host_monitoring_even",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/9820ce2e3a1ebea6a8ee5424340d3692fffb803e",
-      "at": "2026-12-21T14:14:03.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "chore: 拡張ポップアップから VALORANT 開発用セクションを撤去する (#64) (#66)  * chore: 拡張ポップアップから VALORANT 開発用セクションを撤去する",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/1e66a2d7f531f0c05ec74d97036d2f6fd59f4f8d",
-      "at": "2026-12-21T11:28:14.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(valorant): /valorant ranking サブコマンドを追加する (S10-25) (#1199) (#1201)",
-      "url": "https://github.com/ivRooom/Herta/commit/c46dac593210f1b5c17ef468138ece78b982e7f1",
-      "at": "2026-12-21T11:09:33.000+09:00"
     }
   ],
-  "generated_at": "2026-12-21T19:51:30+09:00"
+  "generated_at": "2026-12-22T02:13:14+09:00"
 }

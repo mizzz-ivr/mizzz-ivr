@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "timezone": "Asia/Tokyo",
+  "scope": "public",
+  "github_login": "mizzz-ivr",
+  "metrics": {
+    "commits": 1,
+    "prs_opened": 1,
+    "issues_created": 1,
+    "issues_completed": 1
+  },
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(senryu-detection): 検出コア (S1) を追加する (#1215) (#1219)",
+      "url": "https://github.com/ivRooom/Herta/commit/f35160d24b5a5efe44223cb685935e320726ad6f",
+      "at": "2026-12-22T00:03:06.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1222 feat(bot): /game gacha-import でスタレ保存キー再実行に対応 (S-A3 #1221)",
+      "url": "https://github.com/ivRooom/Herta/pull/1222",
+      "at": "2026-12-21T15:39:40Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1221 [HoYoLAB Gacha S-A3] /game gacha-import スタレ保存キー再実行の結果表示 (#3067 連携)",
+      "url": "https://github.com/ivRooom/Herta/issues/1221",
+      "at": "2026-12-21T15:27:19Z"
+    },
+    {
+      "type": "done",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1215 [senryu-detection S1] 検出コア: 読み取得・モーラ数え・単語境界判定とテストコーパス",
+      "url": "https://github.com/ivRooom/Herta/issues/1215",
+      "at": "2026-12-21T15:05:59Z"
+    }
+  ],
+  "generated_at": "2026-12-22T02:13:14+09:00"
+}
