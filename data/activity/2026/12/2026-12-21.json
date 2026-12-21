@@ -5,26 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 1,
-    "prs_opened": 1,
-    "issues_created": 0,
-    "issues_completed": 0
+    "commits": 6,
+    "prs_opened": 7,
+    "issues_created": 10,
+    "issues_completed": 6
   },
   "activity": [
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "feat(x-embed): S4 GitHub/Steam/ニコニコ動画のリンク展開 (#1187) (#1196)  * feat(x-embed): S4 GitHub/Steam/ニコ",
-      "url": "https://github.com/ivRooom/Herta/commit/2797da885a08f42e2acbd4f5281a5204315fb13b",
-      "at": "2026-12-21T09:26:51.000+09:00"
+      "title": "feat(bot): VALORANT ストア表示にポータルボタン追加と残高・動画ラベルの表示形統一 (#1200, #1172) (#1204)  * feat(bot): VALORANT",
+      "url": "https://github.com/ivRooom/Herta/commit/2f7dcf7ce16e9973c164561c72bff78feba83ebd",
+      "at": "2026-12-21T14:54:59.000+09:00"
     },
     {
-      "type": "pr",
+      "type": "commit",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "fix(monitoring): heartbeat gap閾値を送信間隔60秒に整合させ150秒へ戻す (#281) (#282)  capture_host_monitoring_even",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/9820ce2e3a1ebea6a8ee5424340d3692fffb803e",
+      "at": "2026-12-21T14:14:03.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "chore: 拡張ポップアップから VALORANT 開発用セクションを撤去する (#64) (#66)  * chore: 拡張ポップアップから VALORANT 開発用セクションを撤去する",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/1e66a2d7f531f0c05ec74d97036d2f6fd59f4f8d",
+      "at": "2026-12-21T11:28:14.000+09:00"
+    },
+    {
+      "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "PR #1198 fix(deploy): profile music を常時有効化し lavalink / yt-cipher を通常デプロイ対象にする (#1197)",
-      "url": "https://github.com/ivRooom/Herta/pull/1198",
-      "at": "2026-12-21T00:16:26Z"
+      "title": "feat(valorant): /valorant ranking サブコマンドを追加する (S10-25) (#1199) (#1201)",
+      "url": "https://github.com/ivRooom/Herta/commit/c46dac593210f1b5c17ef468138ece78b982e7f1",
+      "at": "2026-12-21T11:09:33.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "feat: ポータルの実行経路（サーバー／拡張）に追随して拡張側の自動化を自動で止める (#63) (#65)",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/16d52f276cd1965a66cb930609836c16c89cc3f3",
+      "at": "2026-12-21T11:08:23.000+09:00"
     }
   ],
-  "generated_at": "2026-12-21T09:28:57+09:00"
+  "generated_at": "2026-12-21T16:37:30+09:00"
 }
