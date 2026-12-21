@@ -5,11 +5,26 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
-    "prs_opened": 0,
+    "commits": 1,
+    "prs_opened": 1,
     "issues_created": 0,
     "issues_completed": 0
   },
-  "activity": [],
-  "generated_at": "2026-12-21T04:04:38+09:00"
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(x-embed): S4 GitHub/Steam/ニコニコ動画のリンク展開 (#1187) (#1196)  * feat(x-embed): S4 GitHub/Steam/ニコ",
+      "url": "https://github.com/ivRooom/Herta/commit/2797da885a08f42e2acbd4f5281a5204315fb13b",
+      "at": "2026-12-21T09:26:51.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1198 fix(deploy): profile music を常時有効化し lavalink / yt-cipher を通常デプロイ対象にする (#1197)",
+      "url": "https://github.com/ivRooom/Herta/pull/1198",
+      "at": "2026-12-21T00:16:26Z"
+    }
+  ],
+  "generated_at": "2026-12-21T09:28:57+09:00"
 }
