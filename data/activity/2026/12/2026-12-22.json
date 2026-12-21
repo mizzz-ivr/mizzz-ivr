@@ -7,8 +7,8 @@
   "metrics": {
     "commits": 1,
     "prs_opened": 1,
-    "issues_created": 1,
-    "issues_completed": 1
+    "issues_created": 2,
+    "issues_completed": 5
   },
   "activity": [
     {
@@ -19,26 +19,33 @@
       "at": "2026-12-22T00:03:06.000+09:00"
     },
     {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1222 feat(bot): /game gacha-import でスタレ保存キー再実行に対応 (S-A3 #1221)",
-      "url": "https://github.com/ivRooom/Herta/pull/1222",
-      "at": "2026-12-21T15:39:40Z"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1221 [HoYoLAB Gacha S-A3] /game gacha-import スタレ保存キー再実行の結果表示 (#3067 連携)",
-      "url": "https://github.com/ivRooom/Herta/issues/1221",
-      "at": "2026-12-21T15:27:19Z"
+      "type": "done",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "Issue #49 プチプラネットのコード交換が全件 failed になり試行回数を焼く（Risk エンドポイントの POST 化と止血）",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/49",
+      "at": "2026-12-21T19:07:53Z"
     },
     {
       "type": "done",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1215 [senryu-detection S1] 検出コア: 読み取得・モーラ数え・単語境界判定とテストコーパス",
-      "url": "https://github.com/ivRooom/Herta/issues/1215",
-      "at": "2026-12-21T15:05:59Z"
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "Issue #57 祈願履歴のワンクリック取り込み（ポップアップから authkey 発行→ポータル受け口へ）",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/57",
+      "at": "2026-12-21T19:07:52Z"
+    },
+    {
+      "type": "done",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "Issue #52 自動チェックインのデフォルトを ON にする（コード交換は既定 OFF のまま分離）",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/52",
+      "at": "2026-12-21T19:07:43Z"
+    },
+    {
+      "type": "done",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "Issue #37 [拡張] コード交換の宛先をポータル登録済み UID に固定し、-2011 等の失敗コードを再試行する",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/37",
+      "at": "2026-12-21T19:07:22Z"
     }
   ],
-  "generated_at": "2026-12-22T02:13:14+09:00"
+  "generated_at": "2026-12-22T06:09:00+09:00"
 }
