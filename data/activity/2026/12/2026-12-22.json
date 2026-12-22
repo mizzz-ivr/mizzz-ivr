@@ -6,11 +6,25 @@
   "github_login": "mizzz-ivr",
   "metrics": {
     "commits": 1,
-    "prs_opened": 1,
+    "prs_opened": 3,
     "issues_created": 2,
     "issues_completed": 5
   },
   "activity": [
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1225 feat(bot): /valorant login（Riotモバイルでログイン）を追加する (S10-26, #1203)",
+      "url": "https://github.com/ivRooom/Herta/pull/1225",
+      "at": "2026-12-22T11:20:08Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1224 ゲームプレイ時間の算出で Discord 離席中（idle）区間を除外する（#1223）",
+      "url": "https://github.com/ivRooom/Herta/pull/1224",
+      "at": "2026-12-22T11:18:43Z"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
@@ -31,21 +45,7 @@
       "title": "Issue #57 祈願履歴のワンクリック取り込み（ポップアップから authkey 発行→ポータル受け口へ）",
       "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/57",
       "at": "2026-12-21T19:07:52Z"
-    },
-    {
-      "type": "done",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "Issue #52 自動チェックインのデフォルトを ON にする（コード交換は既定 OFF のまま分離）",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/52",
-      "at": "2026-12-21T19:07:43Z"
-    },
-    {
-      "type": "done",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "Issue #37 [拡張] コード交換の宛先をポータル登録済み UID に固定し、-2011 等の失敗コードを再試行する",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/37",
-      "at": "2026-12-21T19:07:22Z"
     }
   ],
-  "generated_at": "2026-12-22T06:09:00+09:00"
+  "generated_at": "2026-12-22T20:47:39+09:00"
 }
