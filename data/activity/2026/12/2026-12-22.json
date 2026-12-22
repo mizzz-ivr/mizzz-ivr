@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 1,
-    "prs_opened": 3,
+    "commits": 4,
+    "prs_opened": 4,
     "issues_created": 2,
-    "issues_completed": 5
+    "issues_completed": 6
   },
   "activity": [
     {
-      "type": "pr",
+      "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "PR #1225 feat(bot): /valorant login（Riotモバイルでログイン）を追加する (S10-26, #1203)",
-      "url": "https://github.com/ivRooom/Herta/pull/1225",
-      "at": "2026-12-22T11:20:08Z"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1224 ゲームプレイ時間の算出で Discord 離席中（idle）区間を除外する（#1223）",
-      "url": "https://github.com/ivRooom/Herta/pull/1224",
-      "at": "2026-12-22T11:18:43Z"
+      "title": "feat(bot): /game gacha-import でスタレ保存キー再実行に対応 (S-A3 #1221) (#1222)  - スタレのリクエストにだけ保存キー再実行の能力宣言 sa",
+      "url": "https://github.com/ivRooom/Herta/commit/b69ad9e7c21a7a3daaedd6f8e31470f25ee23721",
+      "at": "2026-12-22T23:10:31.000+09:00"
     },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "feat(senryu-detection): 検出コア (S1) を追加する (#1215) (#1219)",
-      "url": "https://github.com/ivRooom/Herta/commit/f35160d24b5a5efe44223cb685935e320726ad6f",
-      "at": "2026-12-22T00:03:06.000+09:00"
+      "title": "feat(bot): /valorant login（Riotモバイルでログイン）を追加する (S10-26, #1203) (#1225)",
+      "url": "https://github.com/ivRooom/Herta/commit/89cb5635a086e3be7c57c327d2ab047d2b24181a",
+      "at": "2026-12-22T22:18:34.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "ゲームプレイ時間の算出で Discord 離席中（idle）区間を除外する (#1224)  Closes #1223",
+      "url": "https://github.com/ivRooom/Herta/commit/55d4f0d9ec56e6f5c69e6373e252cfb8c802af1d",
+      "at": "2026-12-22T20:54:15.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1226 Revert: ゲームプレイ時間の idle 区間除外（#1224）を取りやめる",
+      "url": "https://github.com/ivRooom/Herta/pull/1226",
+      "at": "2026-12-22T13:23:19Z"
     },
     {
       "type": "done",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "Issue #49 プチプラネットのコード交換が全件 failed になり試行回数を焼く（Risk エンドポイントの POST 化と止血）",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/49",
-      "at": "2026-12-21T19:07:53Z"
-    },
-    {
-      "type": "done",
-      "repo": "ivRooom/ivrm-hoyolab-extension",
-      "title": "Issue #57 祈願履歴のワンクリック取り込み（ポップアップから authkey 発行→ポータル受け口へ）",
-      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/57",
-      "at": "2026-12-21T19:07:52Z"
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1223 ゲームプレイ時間の算出で Discord 離席中（idle）区間を除外する",
+      "url": "https://github.com/ivRooom/Herta/issues/1223",
+      "at": "2026-12-22T11:54:19Z"
     }
   ],
-  "generated_at": "2026-12-22T20:47:39+09:00"
+  "generated_at": "2026-12-23T03:20:50+09:00"
 }
