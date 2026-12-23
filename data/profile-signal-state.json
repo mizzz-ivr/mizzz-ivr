@@ -7,7 +7,7 @@
   "status": {
     "label": "BUILDING",
     "symbol": "●",
-    "last_activity_at": "2026-12-23T01:17:15Z"
+    "last_activity_at": "2026-12-23T02:33:27Z"
   },
   "code_weather": {
     "label": "LIGHT CODING",
@@ -16,16 +16,16 @@
   "streak": 20,
   "activity_total": 2,
   "current_focus": {
-    "repo": "ivRooom/Herta",
-    "score": 6,
-    "events": 4,
-    "last_activity_at": "2026-12-23T00:28:50Z",
-    "share": 40,
+    "repo": "ivRooom/ivrm-dashboard",
+    "score": 13,
+    "events": 9,
+    "last_activity_at": "2026-12-23T02:33:27Z",
+    "share": 54,
     "stack": [
       "TypeScript",
-      "JavaScript",
+      "PLpgSQL",
       "Python",
-      "Shell"
+      "CSS"
     ]
   },
   "dev_pulse": [
@@ -155,6 +155,20 @@
   ],
   "activity_stream": [
     {
+      "label": "PR",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "PR merged #284",
+      "url": "https://github.com/ivRooom/ivrm-dashboard",
+      "at": "2026-12-23T01:52:59Z"
+    },
+    {
+      "label": "PR",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "Opened PR #284",
+      "url": "https://github.com/ivRooom/ivrm-dashboard",
+      "at": "2026-12-23T01:44:35Z"
+    },
+    {
       "label": "ISSUE",
       "repo": "ivRooom/ivrm-dashboard",
       "title": "Opened issue #283",
@@ -167,23 +181,9 @@
       "title": "Closed issue #1223",
       "url": "https://github.com/ivRooom/Herta/issues/1223",
       "at": "2026-12-23T00:28:50Z"
-    },
-    {
-      "label": "ISSUE",
-      "repo": "ivRooom/Herta",
-      "title": "Reopened issue #1223",
-      "url": "https://github.com/ivRooom/Herta/issues/1223",
-      "at": "2026-12-23T00:28:24Z"
-    },
-    {
-      "label": "PR",
-      "repo": "ivRooom/Herta",
-      "title": "PR merged #1226",
-      "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-23T00:26:30Z"
     }
   ],
-  "generated_at": "2026-12-23T10:28:25+09:00",
+  "generated_at": "2026-12-23T12:30:47+09:00",
   "ci_signal": {
     "label": "PASSING",
     "symbol": "●",
