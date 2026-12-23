@@ -5,26 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 1,
-    "prs_opened": 0,
-    "issues_created": 1,
-    "issues_completed": 0
+    "commits": 4,
+    "prs_opened": 6,
+    "issues_created": 9,
+    "issues_completed": 3
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(bot): ウェルカムカード画像を参加メッセージへ添付可能にする (#1229, #1230) (#1232)",
+      "url": "https://github.com/ivRooom/Herta/commit/4837bf85e33820ff833d98e2513f80760d3ed90d",
+      "at": "2026-12-23T15:38:03.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(bot): /valorant login に連携方法の選択画面を追加する (#1227) (#1228)",
+      "url": "https://github.com/ivRooom/Herta/commit/a83e0a486110e62dab0474c1a6e922b95c91f7fe",
+      "at": "2026-12-23T14:09:49.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "fix: gap取得RPCを実gapのみのv2へ切り替え、TTLキャッシュと表示range連動を追加 (#283) (#284)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/855b100d67c3f9b585811bc11c85998f6735392b",
+      "at": "2026-12-23T10:52:58.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1239 feat(moderation): Safe Browsingによる悪性URL検知を追加する (S1 #1235)",
+      "url": "https://github.com/ivRooom/Herta/pull/1239",
+      "at": "2026-12-23T10:10:08Z"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
       "title": "Revert: ゲームプレイ時間の idle 区間除外（#1224）を取りやめる (#1226)  Kanata 判断（2026-12-22）: idle は PC の無操作で決まるため、除外",
       "url": "https://github.com/ivRooom/Herta/commit/85111445f3dd369f2a98b41fd99644ae4739d230",
       "at": "2026-12-23T09:26:29.000+09:00"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "Issue #283 [コスト] heartbeat_gap_detected 洪水の残存行（約19.1万件）が転送を占有 — 生成は停止済み、残件は purge と読み側",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/283",
-      "at": "2026-12-23T01:01:54Z"
     }
   ],
-  "generated_at": "2026-12-23T10:28:25+09:00"
+  "generated_at": "2026-12-23T19:24:16+09:00"
 }
