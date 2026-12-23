@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "timezone": "Asia/Tokyo",
+  "scope": "public",
+  "github_login": "mizzz-ivr",
+  "metrics": {
+    "commits": 1,
+    "prs_opened": 2,
+    "issues_created": 2,
+    "issues_completed": 0
+  },
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "feat(home): ガラスの動きと作品への到着を仕上げる v4 (#238) (#240)  * feat(home): ガラスの動きと作品への到着を仕上げる v4 (#238)  - P",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/5e5419eddb3b0818a2e3b5600a5e74d137778253",
+      "at": "2026-12-24T01:37:09.000+09:00"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1245 【S1】外部ゲームセッション基盤（community_external_game_sessions＋apps/apiエンドポイント＋日次加算共通化）",
+      "url": "https://github.com/ivRooom/Herta/issues/1245",
+      "at": "2026-12-23T17:34:46Z"
+    },
+    {
+      "type": "pr",
+      "repo": "mizzz-ivr/ivmz-home",
+      "title": "PR #241 feat(home): KVのアバターをXアイコンに差し替え",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/pull/241",
+      "at": "2026-12-23T17:30:24Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1244 feat(bot): /valorant store をデイリーストア表示にし daily を廃止する (#1243)",
+      "url": "https://github.com/ivRooom/Herta/pull/1244",
+      "at": "2026-12-23T17:11:01Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1243 /valorant コマンド整理: daily を store に改名し、連携案内は login に統合する",
+      "url": "https://github.com/ivRooom/Herta/issues/1243",
+      "at": "2026-12-23T16:50:23Z"
+    }
+  ],
+  "generated_at": "2026-12-24T02:38:25+09:00"
+}
