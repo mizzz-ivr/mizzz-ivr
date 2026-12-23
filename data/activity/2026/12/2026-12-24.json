@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 1,
-    "prs_opened": 2,
-    "issues_created": 2,
+    "commits": 7,
+    "prs_opened": 4,
+    "issues_created": 17,
     "issues_completed": 0
   },
   "activity": [
     {
       "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(moderation): スパム画像の知覚ハッシュ検知を追加する (S2 #1236) (#1246)  PR #1240 の作り直し。S1 (#1239) マージ後の main を",
+      "url": "https://github.com/ivRooom/Herta/commit/b3556731231d2bda6088fe6e816b5cb75bbd5f87",
+      "at": "2026-12-24T04:06:07.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/life-jackpot",
+      "title": "docs: GitHub連携完了（push・Issue #1-#15）を反映",
+      "url": "https://github.com/mizzz-ivr/life-jackpot/commit/ffbd77bcc7c48d5086fd0e34aea10f2eecd33ad6",
+      "at": "2026-12-24T04:05:53.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/life-jackpot",
+      "title": "LIFE JACKPOT v1.0.0 — 人生シミュレーション×スロットゲーム初版",
+      "url": "https://github.com/mizzz-ivr/life-jackpot/commit/b033414e6dd0c773d8d8208007cc952889110050",
+      "at": "2026-12-24T03:32:15.000+09:00"
+    },
+    {
+      "type": "commit",
       "repo": "mizzz-ivr/ivmz-home",
-      "title": "feat(home): ガラスの動きと作品への到着を仕上げる v4 (#238) (#240)  * feat(home): ガラスの動きと作品への到着を仕上げる v4 (#238)  - P",
-      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/5e5419eddb3b0818a2e3b5600a5e74d137778253",
-      "at": "2026-12-24T01:37:09.000+09:00"
+      "title": "feat(home): KVのアバターをXアイコンに差し替え (#241)  * feat(home): KVのアバターをXアイコンに差し替え（画像本体は別コミットで追加）  * feat(h",
+      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/6279ae892c5fbf3c304a24d2d5c600cf3ba1f91b",
+      "at": "2026-12-24T03:31:40.000+09:00"
     },
     {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1245 【S1】外部ゲームセッション基盤（community_external_game_sessions＋apps/apiエンドポイント＋日次加算共通化）",
-      "url": "https://github.com/ivRooom/Herta/issues/1245",
-      "at": "2026-12-23T17:34:46Z"
-    },
-    {
-      "type": "pr",
-      "repo": "mizzz-ivr/ivmz-home",
-      "title": "PR #241 feat(home): KVのアバターをXアイコンに差し替え",
-      "url": "https://github.com/mizzz-ivr/ivmz-home/pull/241",
-      "at": "2026-12-23T17:30:24Z"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1244 feat(bot): /valorant store をデイリーストア表示にし daily を廃止する (#1243)",
-      "url": "https://github.com/ivRooom/Herta/pull/1244",
-      "at": "2026-12-23T17:11:01Z"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1243 /valorant コマンド整理: daily を store に改名し、連携案内は login に統合する",
-      "url": "https://github.com/ivRooom/Herta/issues/1243",
-      "at": "2026-12-23T16:50:23Z"
+      "type": "commit",
+      "repo": "mizzz-ivr/life-jackpot",
+      "title": "Initial commit",
+      "url": "https://github.com/mizzz-ivr/life-jackpot/commit/1cf0344dd75ffa8024d4475c84f22d48671c0482",
+      "at": "2026-12-24T03:31:39.000+09:00"
     }
   ],
-  "generated_at": "2026-12-24T02:38:25+09:00"
+  "generated_at": "2026-12-24T04:06:58+09:00"
 }
