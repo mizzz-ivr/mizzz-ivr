@@ -5,11 +5,26 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
+    "commits": 1,
     "prs_opened": 0,
-    "issues_created": 0,
+    "issues_created": 1,
     "issues_completed": 0
   },
-  "activity": [],
-  "generated_at": "2026-12-23T03:20:50+09:00"
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "Revert: ゲームプレイ時間の idle 区間除外（#1224）を取りやめる (#1226)  Kanata 判断（2026-12-22）: idle は PC の無操作で決まるため、除外",
+      "url": "https://github.com/ivRooom/Herta/commit/85111445f3dd369f2a98b41fd99644ae4739d230",
+      "at": "2026-12-23T09:26:29.000+09:00"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "Issue #283 [コスト] heartbeat_gap_detected 洪水の残存行（約19.1万件）が転送を占有 — 生成は停止済み、残件は purge と読み側",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/283",
+      "at": "2026-12-23T01:01:54Z"
+    }
+  ],
+  "generated_at": "2026-12-23T10:28:25+09:00"
 }

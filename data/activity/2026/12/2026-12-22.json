@@ -8,7 +8,7 @@
     "commits": 4,
     "prs_opened": 4,
     "issues_created": 2,
-    "issues_completed": 6
+    "issues_completed": 5
   },
   "activity": [
     {
@@ -40,12 +40,12 @@
       "at": "2026-12-22T13:23:19Z"
     },
     {
-      "type": "done",
+      "type": "pr",
       "repo": "ivRooom/Herta",
-      "title": "Issue #1223 ゲームプレイ時間の算出で Discord 離席中（idle）区間を除外する",
-      "url": "https://github.com/ivRooom/Herta/issues/1223",
-      "at": "2026-12-22T11:54:19Z"
+      "title": "PR #1225 feat(bot): /valorant login（Riotモバイルでログイン）を追加する (S10-26, #1203)",
+      "url": "https://github.com/ivRooom/Herta/pull/1225",
+      "at": "2026-12-22T11:20:08Z"
     }
   ],
-  "generated_at": "2026-12-23T03:20:50+09:00"
+  "generated_at": "2026-12-23T10:28:25+09:00"
 }
