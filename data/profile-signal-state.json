@@ -7,7 +7,7 @@
   "status": {
     "label": "BUILDING",
     "symbol": "●",
-    "last_activity_at": "2026-12-24T01:31:12Z"
+    "last_activity_at": "2026-12-24T02:41:16Z"
   },
   "code_weather": {
     "label": "HEAVY CODING",
@@ -17,10 +17,10 @@
   "activity_total": 33,
   "current_focus": {
     "repo": "ivRooom/Herta",
-    "score": 50,
-    "events": 36,
-    "last_activity_at": "2026-12-24T01:31:12Z",
-    "share": 56,
+    "score": 80,
+    "events": 55,
+    "last_activity_at": "2026-12-24T02:41:16Z",
+    "share": 55,
     "stack": [
       "TypeScript",
       "JavaScript",
@@ -157,33 +157,33 @@
     {
       "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "PR merged #1242",
+      "title": "Opened PR #1251",
       "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-24T01:28:22Z"
+      "at": "2026-12-24T02:41:16Z"
+    },
+    {
+      "label": "ISSUE",
+      "repo": "ivRooom/Herta",
+      "title": "Closed issue #1216",
+      "url": "https://github.com/ivRooom/Herta/issues/1216",
+      "at": "2026-12-24T02:40:25Z"
     },
     {
       "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "PR merged #1248",
+      "title": "PR merged #1233",
       "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-24T00:59:01Z"
+      "at": "2026-12-24T02:37:54Z"
     },
     {
-      "label": "PR",
-      "repo": "ivRooom/Herta",
-      "title": "Closed PR #1241",
-      "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-24T00:11:53Z"
-    },
-    {
-      "label": "PR",
-      "repo": "ivRooom/Herta",
-      "title": "Opened PR #1248",
-      "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-24T00:11:11Z"
+      "label": "ISSUE",
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "Closed issue #5",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/issues/5",
+      "at": "2026-12-24T02:23:18Z"
     }
   ],
-  "generated_at": "2026-12-24T10:33:02+09:00",
+  "generated_at": "2026-12-24T11:43:15+09:00",
   "ci_signal": {
     "label": "ATTENTION",
     "symbol": "!",
