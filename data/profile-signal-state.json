@@ -7,7 +7,7 @@
   "status": {
     "label": "RECENTLY ACTIVE",
     "symbol": "◐",
-    "last_activity_at": "2026-12-25T02:09:45.000+09:00"
+    "last_activity_at": "2026-12-24T17:23:37Z"
   },
   "code_weather": {
     "label": "LIGHT CODING",
@@ -17,11 +17,16 @@
   "activity_total": 1,
   "current_focus": {
     "repo": "ivRooom/Herta",
-    "score": 1,
-    "events": 1,
-    "last_activity_at": "2026-12-25T02:09:45.000+09:00",
+    "score": 7,
+    "events": 5,
+    "last_activity_at": "2026-12-24T17:23:37Z",
     "share": 100,
-    "stack": []
+    "stack": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Shell"
+    ]
   },
   "dev_pulse": [
     {
@@ -102,14 +107,28 @@
   ],
   "activity_stream": [
     {
-      "label": "PUSH",
+      "label": "ISSUE",
       "repo": "ivRooom/Herta",
-      "title": "1 commit pushed",
-      "url": "https://github.com/ivRooom/Herta/commits",
-      "at": "2026-12-25T02:09:45.000+09:00"
+      "title": "Reopened issue #1257",
+      "url": "https://github.com/ivRooom/Herta/issues/1257",
+      "at": "2026-12-24T17:10:47Z"
+    },
+    {
+      "label": "ISSUE",
+      "repo": "ivRooom/Herta",
+      "title": "Closed issue #1257",
+      "url": "https://github.com/ivRooom/Herta/issues/1257",
+      "at": "2026-12-24T17:09:48Z"
+    },
+    {
+      "label": "PR",
+      "repo": "ivRooom/Herta",
+      "title": "PR merged #1258",
+      "url": "https://github.com/ivRooom/Herta",
+      "at": "2026-12-24T17:09:46Z"
     }
   ],
-  "generated_at": "2026-12-25T03:55:23+09:00",
+  "generated_at": "2026-12-25T06:40:49+09:00",
   "ci_signal": {
     "label": "NO SIGNAL",
     "symbol": "○",
