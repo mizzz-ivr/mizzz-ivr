@@ -7,15 +7,22 @@
   "status": {
     "label": "RECENTLY ACTIVE",
     "symbol": "◐",
-    "last_activity_at": "2026-12-24T14:54:25Z"
+    "last_activity_at": "2026-12-25T02:09:45.000+09:00"
   },
   "code_weather": {
-    "label": "REST DAY",
-    "icon": "🌙"
+    "label": "LIGHT CODING",
+    "icon": "☁️"
   },
-  "streak": 0,
-  "activity_total": 0,
-  "current_focus": null,
+  "streak": 22,
+  "activity_total": 1,
+  "current_focus": {
+    "repo": "ivRooom/Herta",
+    "score": 1,
+    "events": 1,
+    "last_activity_at": "2026-12-25T02:09:45.000+09:00",
+    "share": 100,
+    "stack": []
+  },
   "dev_pulse": [
     {
       "date": "2026-12-19",
@@ -61,15 +68,48 @@
     },
     {
       "date": "2026-12-25",
-      "total": 0,
-      "commits": 0,
+      "total": 1,
+      "commits": 1,
       "prs": 0,
       "issues": 0
     }
   ],
-  "now_building": [],
-  "activity_stream": [],
-  "generated_at": "2026-12-25T01:47:44+09:00",
+  "now_building": [
+    {
+      "repo": "ivRooom/Herta",
+      "score": 1,
+      "events": 1,
+      "last_activity_at": "2026-12-25T02:09:45.000+09:00",
+      "share": 100,
+      "ci": {
+        "label": "NO SIGNAL",
+        "symbol": "○",
+        "window_days": 7,
+        "total_runs": 0,
+        "evaluated": 0,
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0,
+        "pass_rate": null,
+        "latest_conclusion": null
+      },
+      "health": {
+        "label": "ACTIVE",
+        "symbol": "●",
+        "reason": "active; no evaluated CI signal"
+      }
+    }
+  ],
+  "activity_stream": [
+    {
+      "label": "PUSH",
+      "repo": "ivRooom/Herta",
+      "title": "1 commit pushed",
+      "url": "https://github.com/ivRooom/Herta/commits",
+      "at": "2026-12-25T02:09:45.000+09:00"
+    }
+  ],
+  "generated_at": "2026-12-25T03:55:23+09:00",
   "ci_signal": {
     "label": "NO SIGNAL",
     "symbol": "○",
@@ -84,7 +124,7 @@
   "dev_recap": {
     "tracked_from": "2026-08-25",
     "tracked_days": 123,
-    "active_days": 110,
+    "active_days": 111,
     "longest_streak": 27,
     "weekly": {
       "schema_version": 1,
@@ -96,16 +136,16 @@
         "start_date": "2026-12-21",
         "end_date": "2026-12-25",
         "tracked_days": 5,
-        "active_days": 4
+        "active_days": 5
       },
       "metrics": {
-        "commits": 41,
+        "commits": 42,
         "prs_opened": 38,
         "issues_created": 61,
         "issues_completed": 22,
-        "activity_total": 162
+        "activity_total": 163
       },
-      "generated_at": "2026-12-25T01:47:44+09:00"
+      "generated_at": "2026-12-25T03:55:23+09:00"
     },
     "monthly": {
       "schema_version": 1,
@@ -117,16 +157,16 @@
         "start_date": "2026-12-01",
         "end_date": "2026-12-25",
         "tracked_days": 25,
-        "active_days": 23
+        "active_days": 24
       },
       "metrics": {
-        "commits": 145,
+        "commits": 146,
         "prs_opened": 136,
         "issues_created": 134,
         "issues_completed": 67,
-        "activity_total": 482
+        "activity_total": 483
       },
-      "generated_at": "2026-12-25T01:47:44+09:00"
+      "generated_at": "2026-12-25T03:55:23+09:00"
     },
     "achievements": [
       {
@@ -174,28 +214,28 @@
     "year": 2026,
     "yearly": {
       "tracked_days": 123,
-      "active_days": 110,
+      "active_days": 111,
       "first_date": "2026-08-25",
       "last_date": "2026-12-25",
       "metrics": {
-        "commits": 2537,
+        "commits": 2538,
         "prs_opened": 1073,
         "issues_created": 730,
         "issues_completed": 378,
-        "activity_total": 4718
+        "activity_total": 4719
       }
     },
     "lifetime": {
       "tracked_days": 123,
-      "active_days": 110,
+      "active_days": 111,
       "first_date": "2026-08-25",
       "last_date": "2026-12-25",
       "metrics": {
-        "commits": 2537,
+        "commits": 2538,
         "prs_opened": 1073,
         "issues_created": 730,
         "issues_completed": 378,
-        "activity_total": 4718
+        "activity_total": 4719
       }
     }
   }
