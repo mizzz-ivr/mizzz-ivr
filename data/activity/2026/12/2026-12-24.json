@@ -5,12 +5,33 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 18,
-    "prs_opened": 8,
-    "issues_created": 32,
-    "issues_completed": 6
+    "commits": 21,
+    "prs_opened": 11,
+    "issues_created": 34,
+    "issues_completed": 7
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(x-embed): Pixiv プロバイダを追加 (S5b) (#1254) (#1255)",
+      "url": "https://github.com/ivRooom/Herta/commit/f5786dbd47e7bebaa97ae271bfae80a30f175599",
+      "at": "2026-12-24T22:23:44.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "chore(api): ウェルカム Admin 連携のシークレットを compose に列挙する (#511) (#1256)",
+      "url": "https://github.com/ivRooom/Herta/commit/35cd088d3b120afd1517a680abe3806390bd10ab",
+      "at": "2026-12-24T21:54:33.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(api,bot): Admin 向け Onboarding 設定 API＋テスト送信 API を追加 (S4 #1250) (#1251)  * feat(api,bot): Adm",
+      "url": "https://github.com/ivRooom/Herta/commit/a432c801777b09157163dfe1150ef5f48b2f6ecd",
+      "at": "2026-12-24T19:57:52.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
@@ -19,33 +40,12 @@
       "at": "2026-12-24T16:43:19.000+09:00"
     },
     {
-      "type": "commit",
+      "type": "pr",
       "repo": "ivRooom/Herta",
-      "title": "feat(bot): /valorant store をデイリーストア表示にし daily を廃止する (#1243) (#1244)",
-      "url": "https://github.com/ivRooom/Herta/commit/b1f7d93bb516daca724d50f2c27ff62b34c79205",
-      "at": "2026-12-24T13:51:12.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "mizzz-ivr/life-jackpot",
-      "title": "feat: LIFE JACKPOT 2.0 人生覚醒アップデート（確変階層・イベント305種・職業86種・ログイン不要オンライン基盤）",
-      "url": "https://github.com/mizzz-ivr/life-jackpot/commit/b558cfe9df4a3e4cc531fcb772a607a3e0f3409b",
-      "at": "2026-12-24T13:49:45.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(bot): ストア通知の投稿ワーカーと /valorant notify を追加する (#1202) (#1247)",
-      "url": "https://github.com/ivRooom/Herta/commit/602921116a18ce5208b1bb52ba46f574d078c226",
-      "at": "2026-12-24T12:10:45.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "mizzz-ivr/life-jackpot",
-      "title": "fix: Next.js 15.5.31へ更新（Vercelの脆弱性ブロック回避）＋eslintに.vercel除外",
-      "url": "https://github.com/mizzz-ivr/life-jackpot/commit/15c6c7499268bcc78dfd0355292bb95a42241552",
-      "at": "2026-12-24T11:56:24.000+09:00"
+      "title": "PR #1258 feat(x-embed): YouTube のネイティブ埋め込み保持で動画再生に対応 (#1257)",
+      "url": "https://github.com/ivRooom/Herta/pull/1258",
+      "at": "2026-12-24T14:54:25Z"
     }
   ],
-  "generated_at": "2026-12-24T18:29:18+09:00"
+  "generated_at": "2026-12-25T01:47:44+09:00"
 }
