@@ -5,8 +5,8 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 7,
-    "prs_opened": 4,
+    "commits": 11,
+    "prs_opened": 5,
     "issues_created": 17,
     "issues_completed": 0
   },
@@ -14,38 +14,38 @@
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
+      "title": "feat(api): Admin向け moderation API を追加 (S4, ivrm-web #3274) (#1242)  * feat(api): Admin向け moderat",
+      "url": "https://github.com/ivRooom/Herta/commit/7232709ef832b96d19fc836d8ada1c60336c3253",
+      "at": "2026-12-24T10:28:21.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(moderation): 違反点数（累積スコア＋閾値処置）を追加 (S3 #1237) (#1248)  * feat(moderation): 違反点数（累積スコア＋閾値処置）を追",
+      "url": "https://github.com/ivRooom/Herta/commit/f59334ad39257ccdf60cc92fc83f46d6a7a27d7f",
+      "at": "2026-12-24T09:59:01.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/life-jackpot",
+      "title": "fix(ci): tasks.md整形・e2eロケータ一意化とreloadテスト堅牢化",
+      "url": "https://github.com/mizzz-ivr/life-jackpot/commit/93087cfeb93239ea1f5a16d5c5475bd21afeae96",
+      "at": "2026-12-24T04:40:05.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/life-jackpot",
+      "title": "ci: GitHub Actions ワークフローを追加",
+      "url": "https://github.com/mizzz-ivr/life-jackpot/commit/272849288867a5569e9baf3f018bfcc60c1cc12d",
+      "at": "2026-12-24T04:07:02.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
       "title": "feat(moderation): スパム画像の知覚ハッシュ検知を追加する (S2 #1236) (#1246)  PR #1240 の作り直し。S1 (#1239) マージ後の main を",
       "url": "https://github.com/ivRooom/Herta/commit/b3556731231d2bda6088fe6e816b5cb75bbd5f87",
       "at": "2026-12-24T04:06:07.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "mizzz-ivr/life-jackpot",
-      "title": "docs: GitHub連携完了（push・Issue #1-#15）を反映",
-      "url": "https://github.com/mizzz-ivr/life-jackpot/commit/ffbd77bcc7c48d5086fd0e34aea10f2eecd33ad6",
-      "at": "2026-12-24T04:05:53.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "mizzz-ivr/life-jackpot",
-      "title": "LIFE JACKPOT v1.0.0 — 人生シミュレーション×スロットゲーム初版",
-      "url": "https://github.com/mizzz-ivr/life-jackpot/commit/b033414e6dd0c773d8d8208007cc952889110050",
-      "at": "2026-12-24T03:32:15.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "mizzz-ivr/ivmz-home",
-      "title": "feat(home): KVのアバターをXアイコンに差し替え (#241)  * feat(home): KVのアバターをXアイコンに差し替え（画像本体は別コミットで追加）  * feat(h",
-      "url": "https://github.com/mizzz-ivr/ivmz-home/commit/6279ae892c5fbf3c304a24d2d5c600cf3ba1f91b",
-      "at": "2026-12-24T03:31:40.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "mizzz-ivr/life-jackpot",
-      "title": "Initial commit",
-      "url": "https://github.com/mizzz-ivr/life-jackpot/commit/1cf0344dd75ffa8024d4475c84f22d48671c0482",
-      "at": "2026-12-24T03:31:39.000+09:00"
     }
   ],
-  "generated_at": "2026-12-24T04:06:58+09:00"
+  "generated_at": "2026-12-24T10:33:02+09:00"
 }
