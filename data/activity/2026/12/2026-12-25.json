@@ -5,19 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 1,
-    "prs_opened": 0,
-    "issues_created": 0,
+    "commits": 2,
+    "prs_opened": 2,
+    "issues_created": 6,
     "issues_completed": 0
   },
   "activity": [
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
+      "title": "feat(x-embed): YouTube を既定で展開対象から外す (providers.youtube 既定 OFF) (#1259) (#1260)",
+      "url": "https://github.com/ivRooom/Herta/commit/88b02515e4b9bfd12a8e7f0e8d49ce1456c9af96",
+      "at": "2026-12-25T10:17:34.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
       "title": "feat(x-embed): YouTube のネイティブ埋め込み保持で動画再生に対応 (#1257) (#1258)",
       "url": "https://github.com/ivRooom/Herta/commit/3e93a92f6d3b4dc39b1e62c72368d99aa5ad544f",
       "at": "2026-12-25T02:09:45.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1266 feat(senryu-detection): 短歌 (31音) の実効化と俳句/川柳の推定表示 (S3) を追加する (#1217)",
+      "url": "https://github.com/ivRooom/Herta/pull/1266",
+      "at": "2026-12-25T00:48:49Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1265 共通契約に基づくイベント送出とコマンド実行ログ",
+      "url": "https://github.com/ivRooom/Herta/issues/1265",
+      "at": "2026-12-25T00:24:03Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1264 メンバー・ロール・チャンネル・サーバー設定の変更収集と Audit Log 関連付け",
+      "url": "https://github.com/ivRooom/Herta/issues/1264",
+      "at": "2026-12-25T00:23:48Z"
     }
   ],
-  "generated_at": "2026-12-25T03:55:23+09:00"
+  "generated_at": "2026-12-25T10:25:59+09:00"
 }
