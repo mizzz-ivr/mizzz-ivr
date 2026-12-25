@@ -7,7 +7,7 @@
   "status": {
     "label": "BUILDING",
     "symbol": "●",
-    "last_activity_at": "2026-12-25T18:46:18Z"
+    "last_activity_at": "2026-12-25T20:59:56Z"
   },
   "code_weather": {
     "label": "LIGHT CODING",
@@ -17,10 +17,10 @@
   "activity_total": 5,
   "current_focus": {
     "repo": "ivRooom/Herta",
-    "score": 30,
-    "events": 23,
-    "last_activity_at": "2026-12-25T18:46:18Z",
-    "share": 100,
+    "score": 34,
+    "events": 26,
+    "last_activity_at": "2026-12-25T20:59:56Z",
+    "share": 94,
     "stack": [
       "TypeScript",
       "JavaScript",
@@ -107,6 +107,20 @@
   ],
   "activity_stream": [
     {
+      "label": "ISSUE",
+      "repo": "ivRooom/Herta",
+      "title": "Opened issue #1272",
+      "url": "https://github.com/ivRooom/Herta/issues/1272",
+      "at": "2026-12-25T20:59:56Z"
+    },
+    {
+      "label": "ISSUE",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "Opened issue #285",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/285",
+      "at": "2026-12-25T20:59:51Z"
+    },
+    {
       "label": "PR",
       "repo": "ivRooom/Herta",
       "title": "PR merged #1271",
@@ -114,28 +128,14 @@
       "at": "2026-12-25T18:45:35Z"
     },
     {
-      "label": "PR",
+      "label": "PUSH",
       "repo": "ivRooom/Herta",
-      "title": "PR merged #1270",
-      "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-25T17:05:57Z"
-    },
-    {
-      "label": "PR",
-      "repo": "ivRooom/Herta",
-      "title": "Opened PR #1271",
-      "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-25T15:44:14Z"
-    },
-    {
-      "label": "PR",
-      "repo": "ivRooom/Herta",
-      "title": "Opened PR #1270",
-      "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-25T15:43:17Z"
+      "title": "1 commit pushed to main",
+      "url": "https://github.com/ivRooom/Herta/commits",
+      "at": "2026-12-25T17:05:58Z"
     }
   ],
-  "generated_at": "2026-12-26T03:49:15+09:00",
+  "generated_at": "2026-12-26T06:15:04+09:00",
   "ci_signal": {
     "label": "PASSING",
     "symbol": "●",
