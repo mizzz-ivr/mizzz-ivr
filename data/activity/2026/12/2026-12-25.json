@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 2,
-    "prs_opened": 3,
+    "commits": 4,
+    "prs_opened": 4,
     "issues_created": 6,
-    "issues_completed": 0
+    "issues_completed": 1
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(api): moderation Admin 連携と Safe Browsing の env 配線を追加する (Epic #1238) (#1268)  * feat(api): m",
+      "url": "https://github.com/ivRooom/Herta/commit/81a9cf0088d1fc9f644b6ed7a5dcc4f446b462d4",
+      "at": "2026-12-25T23:06:33.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(senryu-detection): 短歌 (31音) の実効化と俳句/川柳の推定表示 (S3) を追加する (#1217) (#1266)",
+      "url": "https://github.com/ivRooom/Herta/commit/07286d14e6b297eb7664c143696d86df9a5cf814",
+      "at": "2026-12-25T22:27:26.000+09:00"
+    },
+    {
+      "type": "done",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1217 [senryu-detection S3] 短歌 (31音) 対応＋俳句/川柳の推定表示",
+      "url": "https://github.com/ivRooom/Herta/issues/1217",
+      "at": "2026-12-25T13:29:12Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1268 feat(api): moderation Admin 連携と Safe Browsing の env 配線を追加する (Epic #1238)",
+      "url": "https://github.com/ivRooom/Herta/pull/1268",
+      "at": "2026-12-25T12:05:14Z"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
       "title": "feat(x-embed): YouTube を既定で展開対象から外す (providers.youtube 既定 OFF) (#1259) (#1260)",
       "url": "https://github.com/ivRooom/Herta/commit/88b02515e4b9bfd12a8e7f0e8d49ce1456c9af96",
       "at": "2026-12-25T10:17:34.000+09:00"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1267 feat(ai): Bedrock pilot の先行モデルとして Claude Sonnet 4.6 (JP) を追加 (#320)",
-      "url": "https://github.com/ivRooom/Herta/pull/1267",
-      "at": "2026-12-25T04:57:59Z"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(x-embed): YouTube のネイティブ埋め込み保持で動画再生に対応 (#1257) (#1258)",
-      "url": "https://github.com/ivRooom/Herta/commit/3e93a92f6d3b4dc39b1e62c72368d99aa5ad544f",
-      "at": "2026-12-25T02:09:45.000+09:00"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1266 feat(senryu-detection): 短歌 (31音) の実効化と俳句/川柳の推定表示 (S3) を追加する (#1217)",
-      "url": "https://github.com/ivRooom/Herta/pull/1266",
-      "at": "2026-12-25T00:48:49Z"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1265 共通契約に基づくイベント送出とコマンド実行ログ",
-      "url": "https://github.com/ivRooom/Herta/issues/1265",
-      "at": "2026-12-25T00:24:03Z"
     }
   ],
-  "generated_at": "2026-12-25T17:35:51+09:00"
+  "generated_at": "2026-12-26T00:58:15+09:00"
 }
