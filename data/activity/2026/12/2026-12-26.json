@@ -5,12 +5,26 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
+    "commits": 2,
     "prs_opened": 2,
     "issues_created": 1,
     "issues_completed": 0
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(bot): ログインボーナス画像2テーマ（ヘルタ/キュレネ）と決定的選択 (Epic #1269) (#1271)  * feat(bot): ログインボーナス画像にヘルタ/キュレネ",
+      "url": "https://github.com/ivRooom/Herta/commit/16e48e8cacf38a920ea19075e1385cf31f16b128",
+      "at": "2026-12-26T03:45:34.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(bot): デイリー問題の全文表示を保証する (Epic #1269) (#1270)  * feat(bot): デイリー問題の全文をメッセージ本文/Embedで保証する (Epi",
+      "url": "https://github.com/ivRooom/Herta/commit/a19386d93c884eb7fc73afbe402e1378580fa9e9",
+      "at": "2026-12-26T02:05:57.000+09:00"
+    },
     {
       "type": "pr",
       "repo": "ivRooom/Herta",
@@ -33,5 +47,5 @@
       "at": "2026-12-25T15:41:44Z"
     }
   ],
-  "generated_at": "2026-12-26T00:58:15+09:00"
+  "generated_at": "2026-12-26T03:49:15+09:00"
 }
