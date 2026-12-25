@@ -17,8 +17,8 @@
   "activity_total": 11,
   "current_focus": {
     "repo": "ivRooom/Herta",
-    "score": 38,
-    "events": 21,
+    "score": 39,
+    "events": 22,
     "last_activity_at": "2026-12-25T04:57:59Z",
     "share": 100,
     "stack": [
@@ -82,8 +82,8 @@
   "now_building": [
     {
       "repo": "ivRooom/Herta",
-      "score": 38,
-      "events": 21,
+      "score": 39,
+      "events": 22,
       "last_activity_at": "2026-12-25T04:57:59Z",
       "share": 100,
       "ci": {
@@ -135,7 +135,7 @@
       "at": "2026-12-25T00:24:04Z"
     }
   ],
-  "generated_at": "2026-12-25T17:35:51+09:00",
+  "generated_at": "2026-12-25T19:46:31+09:00",
   "ci_signal": {
     "label": "MIXED",
     "symbol": "◐",
