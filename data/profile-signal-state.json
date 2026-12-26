@@ -7,7 +7,7 @@
   "status": {
     "label": "BUILDING",
     "symbol": "●",
-    "last_activity_at": "2026-12-26T21:29:09Z"
+    "last_activity_at": "2026-12-26T22:21:11Z"
   },
   "code_weather": {
     "label": "HEAVY CODING",
@@ -17,9 +17,9 @@
   "activity_total": 45,
   "current_focus": {
     "repo": "ivRooom/Herta",
-    "score": 146,
-    "events": 73,
-    "last_activity_at": "2026-12-26T21:29:09Z",
+    "score": 149,
+    "events": 75,
+    "last_activity_at": "2026-12-26T22:21:11Z",
     "share": 94,
     "stack": [
       "TypeScript",
@@ -157,9 +157,23 @@
     {
       "label": "ISSUE",
       "repo": "ivRooom/Herta",
+      "title": "Opened issue #1295",
+      "url": "https://github.com/ivRooom/Herta/issues/1295",
+      "at": "2026-12-26T22:21:11Z"
+    },
+    {
+      "label": "ISSUE",
+      "repo": "ivRooom/Herta",
       "title": "Closed issue #1288",
       "url": "https://github.com/ivRooom/Herta/issues/1288",
       "at": "2026-12-26T21:29:09Z"
+    },
+    {
+      "label": "PUSH",
+      "repo": "ivRooom/Herta",
+      "title": "1 commit pushed to main",
+      "url": "https://github.com/ivRooom/Herta/commits",
+      "at": "2026-12-26T21:16:16Z"
     },
     {
       "label": "PR",
@@ -167,23 +181,9 @@
       "title": "PR merged #1289",
       "url": "https://github.com/ivRooom/Herta",
       "at": "2026-12-26T21:16:15Z"
-    },
-    {
-      "label": "PR",
-      "repo": "ivRooom/Herta",
-      "title": "PR merged #1290",
-      "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-26T20:42:00Z"
-    },
-    {
-      "label": "PR",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "PR merged #286",
-      "url": "https://github.com/ivRooom/ivrm-dashboard",
-      "at": "2026-12-26T20:41:47Z"
     }
   ],
-  "generated_at": "2026-12-27T07:01:03+09:00",
+  "generated_at": "2026-12-27T07:44:06+09:00",
   "ci_signal": {
     "label": "PASSING",
     "symbol": "●",
