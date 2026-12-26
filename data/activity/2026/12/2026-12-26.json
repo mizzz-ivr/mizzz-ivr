@@ -5,12 +5,33 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 4,
-    "prs_opened": 4,
-    "issues_created": 5,
-    "issues_completed": 2
+    "commits": 7,
+    "prs_opened": 6,
+    "issues_created": 8,
+    "issues_completed": 3
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(x-embed): X動画の再生リンクを o.fixupx 形式へ切り替え、ボタン配置を整理する (#1279, #1280) (#1281)",
+      "url": "https://github.com/ivRooom/Herta/commit/7226c9593d55f4e3eb7d77391c7dc750a43d2a3f",
+      "at": "2026-12-26T22:10:48.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(onboarding): ウェルカムカードにタグライン行と参加日行を追加する (#1277) (#1278)  * feat(onboarding): ウェルカムカードにタグライン行",
+      "url": "https://github.com/ivRooom/Herta/commit/606774c4955f019e83a0aa03e9df279e1f302972",
+      "at": "2026-12-26T21:41:38.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(ai): Bedrock pilot の先行モデルに Claude Sonnet 4.6 (JP) を追加 (#320) (#1267)",
+      "url": "https://github.com/ivRooom/Herta/commit/d17b81737bbc27e9ea7981dd668bce6dec139cf8",
+      "at": "2026-12-26T19:59:55.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
@@ -24,28 +45,7 @@
       "title": "feat(api,bot): ログインボーナスカードの Admin テスト送信用エンドポイント (#1273) (#1274)  * feat(api,bot): ログインボーナスカードの A",
       "url": "https://github.com/ivRooom/Herta/commit/a4fa02ca111d8489e7af17212bacf925be8588ee",
       "at": "2026-12-26T17:41:16.000+09:00"
-    },
-    {
-      "type": "done",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1275 [senryu-detection S5] 検出返信へのフィードバックボタン（いいね／微妙）",
-      "url": "https://github.com/ivRooom/Herta/issues/1275",
-      "at": "2026-12-26T10:06:56Z"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1276 feat(senryu-detection): 検出返信へフィードバックボタン (いいね/微妙) を追加する (S5) (#1275)",
-      "url": "https://github.com/ivRooom/Herta/pull/1276",
-      "at": "2026-12-26T09:54:00Z"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1275 [senryu-detection S5] 検出返信へのフィードバックボタン（いいね／微妙）",
-      "url": "https://github.com/ivRooom/Herta/issues/1275",
-      "at": "2026-12-26T09:42:47Z"
     }
   ],
-  "generated_at": "2026-12-26T19:16:44+09:00"
+  "generated_at": "2026-12-26T23:24:49+09:00"
 }
