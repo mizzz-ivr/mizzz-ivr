@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 2,
-    "prs_opened": 2,
-    "issues_created": 3,
-    "issues_completed": 0
+    "commits": 4,
+    "prs_opened": 4,
+    "issues_created": 5,
+    "issues_completed": 2
   },
   "activity": [
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "feat(bot): ログインボーナス画像2テーマ（ヘルタ/キュレネ）と決定的選択 (Epic #1269) (#1271)  * feat(bot): ログインボーナス画像にヘルタ/キュレネ",
-      "url": "https://github.com/ivRooom/Herta/commit/16e48e8cacf38a920ea19075e1385cf31f16b128",
-      "at": "2026-12-26T03:45:34.000+09:00"
+      "title": "feat(senryu-detection): 検出返信へフィードバックボタン (いいね/微妙) を追加する (S5) (#1275) (#1276)",
+      "url": "https://github.com/ivRooom/Herta/commit/c1bf1ce9b74f7777009825120b6f4991cfd0f863",
+      "at": "2026-12-26T19:06:54.000+09:00"
     },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "feat(bot): デイリー問題の全文表示を保証する (Epic #1269) (#1270)  * feat(bot): デイリー問題の全文をメッセージ本文/Embedで保証する (Epi",
-      "url": "https://github.com/ivRooom/Herta/commit/a19386d93c884eb7fc73afbe402e1378580fa9e9",
-      "at": "2026-12-26T02:05:57.000+09:00"
+      "title": "feat(api,bot): ログインボーナスカードの Admin テスト送信用エンドポイント (#1273) (#1274)  * feat(api,bot): ログインボーナスカードの A",
+      "url": "https://github.com/ivRooom/Herta/commit/a4fa02ca111d8489e7af17212bacf925be8588ee",
+      "at": "2026-12-26T17:41:16.000+09:00"
     },
     {
-      "type": "issue",
+      "type": "done",
       "repo": "ivRooom/Herta",
-      "title": "Issue #1272 [Security] Studio Next.js 15.5.28 → 15.5.31 ＋ react 19.2.9 / undici 6.29.2 / sharp 0",
-      "url": "https://github.com/ivRooom/Herta/issues/1272",
-      "at": "2026-12-25T20:59:55Z"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "Issue #285 [Security] Next.js 16.4.5 → 16.5.2 ＋ CI Node 24.22.2 → 24.24.0",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/285",
-      "at": "2026-12-25T20:59:50Z"
+      "title": "Issue #1275 [senryu-detection S5] 検出返信へのフィードバックボタン（いいね／微妙）",
+      "url": "https://github.com/ivRooom/Herta/issues/1275",
+      "at": "2026-12-26T10:06:56Z"
     },
     {
       "type": "pr",
       "repo": "ivRooom/Herta",
-      "title": "PR #1271 feat(bot): ログインボーナス画像2テーマ（ヘルタ/キュレネ）と決定的選択 (Epic #1269)",
-      "url": "https://github.com/ivRooom/Herta/pull/1271",
-      "at": "2026-12-25T15:44:14Z"
+      "title": "PR #1276 feat(senryu-detection): 検出返信へフィードバックボタン (いいね/微妙) を追加する (S5) (#1275)",
+      "url": "https://github.com/ivRooom/Herta/pull/1276",
+      "at": "2026-12-26T09:54:00Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1275 [senryu-detection S5] 検出返信へのフィードバックボタン（いいね／微妙）",
+      "url": "https://github.com/ivRooom/Herta/issues/1275",
+      "at": "2026-12-26T09:42:47Z"
     }
   ],
-  "generated_at": "2026-12-26T10:18:23+09:00"
+  "generated_at": "2026-12-26T19:16:44+09:00"
 }
