@@ -5,22 +5,22 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "status": {
-    "label": "BUILDING",
-    "symbol": "●",
+    "label": "RECENTLY ACTIVE",
+    "symbol": "◐",
     "last_activity_at": "2026-12-25T20:59:56Z"
   },
   "code_weather": {
-    "label": "LIGHT CODING",
-    "icon": "☁️"
+    "label": "ACTIVE",
+    "icon": "🌤️"
   },
   "streak": 23,
-  "activity_total": 5,
+  "activity_total": 7,
   "current_focus": {
     "repo": "ivRooom/Herta",
-    "score": 34,
-    "events": 26,
+    "score": 37,
+    "events": 29,
     "last_activity_at": "2026-12-25T20:59:56Z",
-    "share": 94,
+    "share": 95,
     "stack": [
       "TypeScript",
       "JavaScript",
@@ -73,19 +73,19 @@
     },
     {
       "date": "2026-12-26",
-      "total": 5,
+      "total": 7,
       "commits": 2,
       "prs": 2,
-      "issues": 1
+      "issues": 3
     }
   ],
   "now_building": [
     {
       "repo": "ivRooom/Herta",
-      "score": 30,
-      "events": 23,
-      "last_activity_at": "2026-12-25T18:46:18Z",
-      "share": 100,
+      "score": 37,
+      "events": 29,
+      "last_activity_at": "2026-12-25T20:59:56Z",
+      "share": 95,
       "ci": {
         "label": "PASSING",
         "symbol": "●",
@@ -96,6 +96,30 @@
         "failed": 0,
         "ignored": 1,
         "pass_rate": 100,
+        "latest_conclusion": "success"
+      },
+      "health": {
+        "label": "HEALTHY",
+        "symbol": "●",
+        "reason": "active with passing recent CI"
+      }
+    },
+    {
+      "repo": "ivRooom/ivrm-dashboard",
+      "score": 2,
+      "events": 1,
+      "last_activity_at": "2026-12-25T20:59:51Z",
+      "share": 5,
+      "ci": {
+        "label": "STABLE",
+        "symbol": "●",
+        "window_days": 7,
+        "total_runs": 10,
+        "evaluated": 10,
+        "passed": 9,
+        "failed": 1,
+        "ignored": 0,
+        "pass_rate": 90,
         "latest_conclusion": "success"
       },
       "health": {
@@ -121,31 +145,31 @@
       "at": "2026-12-25T20:59:51Z"
     },
     {
+      "label": "PUSH",
+      "repo": "ivRooom/Herta",
+      "title": "1 commit pushed to main",
+      "url": "https://github.com/ivRooom/Herta/commits",
+      "at": "2026-12-25T18:45:36Z"
+    },
+    {
       "label": "PR",
       "repo": "ivRooom/Herta",
       "title": "PR merged #1271",
       "url": "https://github.com/ivRooom/Herta",
       "at": "2026-12-25T18:45:35Z"
-    },
-    {
-      "label": "PUSH",
-      "repo": "ivRooom/Herta",
-      "title": "1 commit pushed to main",
-      "url": "https://github.com/ivRooom/Herta/commits",
-      "at": "2026-12-25T17:05:58Z"
     }
   ],
-  "generated_at": "2026-12-26T06:15:04+09:00",
+  "generated_at": "2026-12-26T10:18:23+09:00",
   "ci_signal": {
-    "label": "PASSING",
+    "label": "STABLE",
     "symbol": "●",
     "window_days": 7,
-    "evaluated": 9,
-    "passed": 9,
-    "failed": 0,
+    "evaluated": 19,
+    "passed": 18,
+    "failed": 1,
     "ignored": 1,
-    "pass_rate": 100,
-    "repos_with_signal": 1
+    "pass_rate": 95,
+    "repos_with_signal": 2
   },
   "dev_recap": {
     "tracked_from": "2026-08-25",
@@ -167,11 +191,11 @@
       "metrics": {
         "commits": 47,
         "prs_opened": 44,
-        "issues_created": 68,
+        "issues_created": 70,
         "issues_completed": 23,
-        "activity_total": 182
+        "activity_total": 184
       },
-      "generated_at": "2026-12-26T03:49:15+09:00"
+      "generated_at": "2026-12-26T10:18:23+09:00"
     },
     "monthly": {
       "schema_version": 1,
@@ -188,11 +212,11 @@
       "metrics": {
         "commits": 151,
         "prs_opened": 142,
-        "issues_created": 141,
+        "issues_created": 143,
         "issues_completed": 68,
-        "activity_total": 502
+        "activity_total": 504
       },
-      "generated_at": "2026-12-26T03:49:15+09:00"
+      "generated_at": "2026-12-26T10:18:23+09:00"
     },
     "achievements": [
       {
@@ -246,9 +270,9 @@
       "metrics": {
         "commits": 2543,
         "prs_opened": 1079,
-        "issues_created": 737,
+        "issues_created": 739,
         "issues_completed": 379,
-        "activity_total": 4738
+        "activity_total": 4740
       }
     },
     "lifetime": {
@@ -259,9 +283,9 @@
       "metrics": {
         "commits": 2543,
         "prs_opened": 1079,
-        "issues_created": 737,
+        "issues_created": 739,
         "issues_completed": 379,
-        "activity_total": 4738
+        "activity_total": 4740
       }
     }
   }

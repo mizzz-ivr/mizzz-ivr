@@ -7,7 +7,7 @@
   "metrics": {
     "commits": 2,
     "prs_opened": 2,
-    "issues_created": 1,
+    "issues_created": 3,
     "issues_completed": 0
   },
   "activity": [
@@ -26,26 +26,26 @@
       "at": "2026-12-26T02:05:57.000+09:00"
     },
     {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1272 [Security] Studio Next.js 15.5.28 → 15.5.31 ＋ react 19.2.9 / undici 6.29.2 / sharp 0",
+      "url": "https://github.com/ivRooom/Herta/issues/1272",
+      "at": "2026-12-25T20:59:55Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "Issue #285 [Security] Next.js 16.4.5 → 16.5.2 ＋ CI Node 24.22.2 → 24.24.0",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/285",
+      "at": "2026-12-25T20:59:50Z"
+    },
+    {
       "type": "pr",
       "repo": "ivRooom/Herta",
       "title": "PR #1271 feat(bot): ログインボーナス画像2テーマ（ヘルタ/キュレネ）と決定的選択 (Epic #1269)",
       "url": "https://github.com/ivRooom/Herta/pull/1271",
       "at": "2026-12-25T15:44:14Z"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1270 feat(bot): デイリー問題の全文表示を保証する (Epic #1269)",
-      "url": "https://github.com/ivRooom/Herta/pull/1270",
-      "at": "2026-12-25T15:43:17Z"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1269 Epic: デイリー問題の全文表示とログインボーナス画像テーマ（ヘルタ/キュレネ）",
-      "url": "https://github.com/ivRooom/Herta/issues/1269",
-      "at": "2026-12-25T15:41:44Z"
     }
   ],
-  "generated_at": "2026-12-26T03:49:15+09:00"
+  "generated_at": "2026-12-26T10:18:23+09:00"
 }
