@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "timezone": "Asia/Tokyo",
+  "scope": "public",
+  "github_login": "mizzz-ivr",
+  "metrics": {
+    "commits": 0,
+    "prs_opened": 0,
+    "issues_created": 5,
+    "issues_completed": 0
+  },
+  "activity": [
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1286 [senryu-detection S7a2] Bot の季語・除外語 DB 読み替え（フォールバック付き）",
+      "url": "https://github.com/ivRooom/Herta/issues/1286",
+      "at": "2026-12-26T17:33:44Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1285 [senryu-detection S7b] Admin 連携 API（admin-senryu: 読み取り投影と季語・除外語の書き込み）",
+      "url": "https://github.com/ivRooom/Herta/issues/1285",
+      "at": "2026-12-26T17:33:36Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1284 [senryu-detection S7a] イベント記録基盤と削除観測（migration＋記録配線＋messageDelete）",
+      "url": "https://github.com/ivRooom/Herta/issues/1284",
+      "at": "2026-12-26T17:33:23Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1283 [senryu-detection S7] 検出履歴の閲覧と否定フィードバックの品質改善ループ",
+      "url": "https://github.com/ivRooom/Herta/issues/1283",
+      "at": "2026-12-26T16:32:27Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1282 [senryu-detection S6] いいね集計ランキングの公開（月間・年間）",
+      "url": "https://github.com/ivRooom/Herta/issues/1282",
+      "at": "2026-12-26T16:32:17Z"
+    }
+  ],
+  "generated_at": "2026-12-27T02:43:54+09:00"
+}
