@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
-    "prs_opened": 0,
-    "issues_created": 5,
-    "issues_completed": 0
+    "commits": 4,
+    "prs_opened": 6,
+    "issues_created": 9,
+    "issues_completed": 26
   },
   "activity": [
     {
-      "type": "issue",
+      "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "Issue #1286 [senryu-detection S7a2] Bot の季語・除外語 DB 読み替え（フォールバック付き）",
-      "url": "https://github.com/ivRooom/Herta/issues/1286",
-      "at": "2026-12-26T17:33:44Z"
+      "title": "docs: AGENTS.md を正本化し CLAUDE.md を新設する (#1288) (#1289)  * docs: AGENTS.md を正本化し CLAUDE.md を新設する (",
+      "url": "https://github.com/ivRooom/Herta/commit/965e21363204f5c30343132d07293bfb66d49e0b",
+      "at": "2026-12-27T06:16:14.000+09:00"
     },
     {
-      "type": "issue",
+      "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "Issue #1285 [senryu-detection S7b] Admin 連携 API（admin-senryu: 読み取り投影と季語・除外語の書き込み）",
-      "url": "https://github.com/ivRooom/Herta/issues/1285",
-      "at": "2026-12-26T17:33:36Z"
+      "title": "feat(game-accounts): /game score にビルドスコア表示と目標プロファイルを追加する (#3385 S6) (#1290)  * feat(game-account",
+      "url": "https://github.com/ivRooom/Herta/commit/74dc12091d22e4d12f4251bbcb5cd4e68313c063",
+      "at": "2026-12-27T05:42:00.000+09:00"
     },
     {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1284 [senryu-detection S7a] イベント記録基盤と削除観測（migration＋記録配線＋messageDelete）",
-      "url": "https://github.com/ivRooom/Herta/issues/1284",
-      "at": "2026-12-26T17:33:23Z"
+      "type": "commit",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "security: Next.js 16.4.5 → 16.5.2、Node CI ピン 24.24.0 へ更新 (#285) (#286)  * security: Next.js 16.4",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/f1864b6513553769fb54aae122e04f6022ef744e",
+      "at": "2026-12-27T05:41:46.000+09:00"
     },
     {
-      "type": "issue",
+      "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "Issue #1283 [senryu-detection S7] 検出履歴の閲覧と否定フィードバックの品質改善ループ",
-      "url": "https://github.com/ivRooom/Herta/issues/1283",
-      "at": "2026-12-26T16:32:27Z"
+      "title": "feat(senryu-detection): イベント記録基盤と削除観測を追加する (S7a) (#1284) (#1287)  * feat(senryu-detection): イベント",
+      "url": "https://github.com/ivRooom/Herta/commit/1a65617cb144eb9384e8a50556b93fcf5c1c57ce",
+      "at": "2026-12-27T03:52:46.000+09:00"
     },
     {
-      "type": "issue",
+      "type": "done",
       "repo": "ivRooom/Herta",
-      "title": "Issue #1282 [senryu-detection S6] いいね集計ランキングの公開（月間・年間）",
-      "url": "https://github.com/ivRooom/Herta/issues/1282",
-      "at": "2026-12-26T16:32:17Z"
+      "title": "Issue #1288 docs: AGENTS.md を正本化し CLAUDE.md を新設する（開発知識ベース整備 第1段 P1）",
+      "url": "https://github.com/ivRooom/Herta/issues/1288",
+      "at": "2026-12-26T21:29:01Z"
     }
   ],
-  "generated_at": "2026-12-27T02:43:54+09:00"
+  "generated_at": "2026-12-27T07:01:03+09:00"
 }
