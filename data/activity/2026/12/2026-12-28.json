@@ -6,10 +6,25 @@
   "github_login": "mizzz-ivr",
   "metrics": {
     "commits": 0,
-    "prs_opened": 0,
-    "issues_created": 0,
+    "prs_opened": 1,
+    "issues_created": 1,
     "issues_completed": 0
   },
-  "activity": [],
-  "generated_at": "2026-12-28T00:39:42+09:00"
+  "activity": [
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1310 feat(bot): /game score のカードを計算基準に統一する (#1309)",
+      "url": "https://github.com/ivRooom/Herta/pull/1310",
+      "at": "2026-12-27T18:23:38Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1309 /game score の計算方法セレクトを計算基準に一本化し、カード PNG を計算基準で描画する",
+      "url": "https://github.com/ivRooom/Herta/issues/1309",
+      "at": "2026-12-27T17:55:55Z"
+    }
+  ],
+  "generated_at": "2026-12-28T04:51:47+09:00"
 }
