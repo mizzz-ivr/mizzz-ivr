@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 4,
-    "prs_opened": 7,
-    "issues_created": 12,
-    "issues_completed": 26
+    "commits": 10,
+    "prs_opened": 16,
+    "issues_created": 17,
+    "issues_completed": 29
   },
   "activity": [
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "docs: AGENTS.md を正本化し CLAUDE.md を新設する (#1288) (#1289)  * docs: AGENTS.md を正本化し CLAUDE.md を新設する (",
-      "url": "https://github.com/ivRooom/Herta/commit/965e21363204f5c30343132d07293bfb66d49e0b",
-      "at": "2026-12-27T06:16:14.000+09:00"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "PR #288 docs: AGENTS.md を拡張し CLAUDE.md を新設する (#287)",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/pull/288",
-      "at": "2026-12-27T05:53:01Z"
-    },
-    {
-      "type": "issue",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "Issue #287 docs: AGENTS.md を拡張し CLAUDE.md を新設する（開発知識ベース整備 第1段 P5）",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/287",
-      "at": "2026-12-27T05:51:26Z"
+      "title": "feat(game-accounts): Discord のプロファイル識別に武器条件を含め conditionNote を表示する (#1302) (#1303)",
+      "url": "https://github.com/ivRooom/Herta/commit/8d270c93fdce5c6126dd7acc79ca1b518084070e",
+      "at": "2026-12-27T19:49:23.000+09:00"
     },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "feat(game-accounts): /game score にビルドスコア表示と目標プロファイルを追加する (#3385 S6) (#1290)  * feat(game-account",
-      "url": "https://github.com/ivRooom/Herta/commit/74dc12091d22e4d12f4251bbcb5cd4e68313c063",
-      "at": "2026-12-27T05:42:00.000+09:00"
+      "title": "docs: AGENTS.md へエージェント非依存の原則を追記する (#1300) (#1301)",
+      "url": "https://github.com/ivRooom/Herta/commit/f5c111dc27bb0eab6b74db82fb8ddd3a2a74df69",
+      "at": "2026-12-27T16:41:52.000+09:00"
     },
     {
       "type": "commit",
       "repo": "ivRooom/ivrm-dashboard",
-      "title": "security: Next.js 16.4.5 → 16.5.2、Node CI ピン 24.24.0 へ更新 (#285) (#286)  * security: Next.js 16.4",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/f1864b6513553769fb54aae122e04f6022ef744e",
-      "at": "2026-12-27T05:41:46.000+09:00"
+      "title": "docs: AGENTS.md へエージェント非依存の原則を追記する (#289) (#290)",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/commit/350c1a8fe3c88043bc096875e217ccd6a188fca4",
+      "at": "2026-12-27T16:23:38.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "fix(game-accounts): カード取得失敗の無言 degrade 改善 — 可視化・ログ・添付保持 (#1296) (#1299)  * fix(game-accounts): カ",
+      "url": "https://github.com/ivRooom/Herta/commit/26a987c6c67ca5ad35eedbd04673251751a3ef50",
+      "at": "2026-12-27T16:21:03.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(game-accounts): /game score 表示を再編する (#1295) (#1297)",
+      "url": "https://github.com/ivRooom/Herta/commit/d7c201233903ca34b6a07bc0f59fee5f4eead1d2",
+      "at": "2026-12-27T15:55:12.000+09:00"
     }
   ],
-  "generated_at": "2026-12-27T14:58:39+09:00"
+  "generated_at": "2026-12-27T22:36:16+09:00"
 }

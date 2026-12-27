@@ -7,19 +7,19 @@
   "status": {
     "label": "BUILDING",
     "symbol": "●",
-    "last_activity_at": "2026-12-27T08:24:50Z"
+    "last_activity_at": "2026-12-27T12:37:54Z"
   },
   "code_weather": {
-    "label": "HEAVY CODING",
-    "icon": "⚡"
+    "label": "STORM",
+    "icon": "🌩️"
   },
   "streak": 24,
-  "activity_total": 49,
+  "activity_total": 72,
   "current_focus": {
     "repo": "ivRooom/Herta",
-    "score": 292,
-    "events": 146,
-    "last_activity_at": "2026-12-27T08:24:50Z",
+    "score": 314,
+    "events": 159,
+    "last_activity_at": "2026-12-27T12:37:54Z",
     "share": 90,
     "stack": [
       "TypeScript",
@@ -73,43 +73,67 @@
     },
     {
       "date": "2026-12-27",
-      "total": 49,
-      "commits": 4,
-      "prs": 7,
-      "issues": 38
+      "total": 72,
+      "commits": 10,
+      "prs": 16,
+      "issues": 46
     }
   ],
   "now_building": [
     {
-      "repo": "ivRooom/ivrm-dashboard",
-      "score": 7,
-      "events": 3,
-      "last_activity_at": "2026-12-27T05:53:01Z",
-      "share": 78,
+      "repo": "ivRooom/Herta",
+      "score": 314,
+      "events": 159,
+      "last_activity_at": "2026-12-27T12:37:54Z",
+      "share": 90,
       "ci": {
-        "label": "NO SIGNAL",
-        "symbol": "○",
+        "label": "PASSING",
+        "symbol": "●",
         "window_days": 7,
-        "total_runs": 0,
-        "evaluated": 0,
-        "passed": 0,
+        "total_runs": 10,
+        "evaluated": 9,
+        "passed": 9,
         "failed": 0,
-        "ignored": 0,
-        "pass_rate": null,
-        "latest_conclusion": null
+        "ignored": 1,
+        "pass_rate": 100,
+        "latest_conclusion": "success"
       },
       "health": {
-        "label": "ACTIVE",
+        "label": "HEALTHY",
         "symbol": "●",
-        "reason": "active; no evaluated CI signal"
+        "reason": "active with passing recent CI"
       }
     },
     {
-      "repo": "ivRooom/Herta",
-      "score": 2,
-      "events": 2,
-      "last_activity_at": "2026-12-27T06:16:14.000+09:00",
-      "share": 22,
+      "repo": "ivRooom/ivrm-dashboard",
+      "score": 29,
+      "events": 14,
+      "last_activity_at": "2026-12-27T07:24:19Z",
+      "share": 8,
+      "ci": {
+        "label": "PASSING",
+        "symbol": "●",
+        "window_days": 7,
+        "total_runs": 10,
+        "evaluated": 10,
+        "passed": 10,
+        "failed": 0,
+        "ignored": 0,
+        "pass_rate": 100,
+        "latest_conclusion": "success"
+      },
+      "health": {
+        "label": "HEALTHY",
+        "symbol": "●",
+        "reason": "active with passing recent CI"
+      }
+    },
+    {
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "score": 4,
+      "events": 1,
+      "last_activity_at": "2026-12-26T18:22:43Z",
+      "share": 1,
       "ci": {
         "label": "NO SIGNAL",
         "symbol": "○",
@@ -131,45 +155,45 @@
   ],
   "activity_stream": [
     {
-      "label": "ISSUE",
+      "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "Opened issue #1305",
-      "url": "https://github.com/ivRooom/Herta/issues/1305",
-      "at": "2026-12-27T08:24:50Z"
+      "title": "Opened PR #1308",
+      "url": "https://github.com/ivRooom/Herta",
+      "at": "2026-12-27T12:37:54Z"
     },
     {
       "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "Opened PR #1304",
+      "title": "Closed PR #1304",
       "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-27T08:08:59Z"
+      "at": "2026-12-27T10:50:13Z"
     },
     {
-      "label": "ISSUE",
+      "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "Closed issue #831",
-      "url": "https://github.com/ivRooom/Herta/issues/831",
-      "at": "2026-12-27T08:05:15Z"
+      "title": "PR merged #1303",
+      "url": "https://github.com/ivRooom/Herta",
+      "at": "2026-12-27T10:49:24Z"
     },
     {
-      "label": "ISSUE",
+      "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "Closed issue #826",
-      "url": "https://github.com/ivRooom/Herta/issues/826",
-      "at": "2026-12-27T08:03:31Z"
+      "title": "Opened PR #1307",
+      "url": "https://github.com/ivRooom/Herta",
+      "at": "2026-12-27T10:17:17Z"
     }
   ],
-  "generated_at": "2026-12-27T17:38:04+09:00",
+  "generated_at": "2026-12-27T22:36:16+09:00",
   "ci_signal": {
-    "label": "NO SIGNAL",
-    "symbol": "○",
+    "label": "PASSING",
+    "symbol": "●",
     "window_days": 7,
-    "evaluated": 0,
-    "passed": 0,
+    "evaluated": 19,
+    "passed": 19,
     "failed": 0,
-    "ignored": 0,
-    "pass_rate": null,
-    "repos_with_signal": 0
+    "ignored": 1,
+    "pass_rate": 100,
+    "repos_with_signal": 2
   },
   "dev_recap": {
     "tracked_from": "2026-08-25",
@@ -189,13 +213,13 @@
         "active_days": 7
       },
       "metrics": {
-        "commits": 56,
-        "prs_opened": 55,
-        "issues_created": 87,
-        "issues_completed": 52,
-        "activity_total": 250
+        "commits": 62,
+        "prs_opened": 64,
+        "issues_created": 92,
+        "issues_completed": 55,
+        "activity_total": 273
       },
-      "generated_at": "2026-12-27T14:58:39+09:00"
+      "generated_at": "2026-12-27T22:36:16+09:00"
     },
     "monthly": {
       "schema_version": 1,
@@ -210,13 +234,13 @@
         "active_days": 26
       },
       "metrics": {
-        "commits": 160,
-        "prs_opened": 153,
-        "issues_created": 160,
-        "issues_completed": 97,
-        "activity_total": 570
+        "commits": 166,
+        "prs_opened": 162,
+        "issues_created": 165,
+        "issues_completed": 100,
+        "activity_total": 593
       },
-      "generated_at": "2026-12-27T14:58:39+09:00"
+      "generated_at": "2026-12-27T22:36:16+09:00"
     },
     "achievements": [
       {
@@ -268,11 +292,11 @@
       "first_date": "2026-08-25",
       "last_date": "2026-12-27",
       "metrics": {
-        "commits": 2552,
-        "prs_opened": 1090,
-        "issues_created": 756,
-        "issues_completed": 408,
-        "activity_total": 4806
+        "commits": 2558,
+        "prs_opened": 1099,
+        "issues_created": 761,
+        "issues_completed": 411,
+        "activity_total": 4829
       }
     },
     "lifetime": {
@@ -281,11 +305,11 @@
       "first_date": "2026-08-25",
       "last_date": "2026-12-27",
       "metrics": {
-        "commits": 2552,
-        "prs_opened": 1090,
-        "issues_created": 756,
-        "issues_completed": 408,
-        "activity_total": 4806
+        "commits": 2558,
+        "prs_opened": 1099,
+        "issues_created": 761,
+        "issues_completed": 411,
+        "activity_total": 4829
       }
     }
   }
