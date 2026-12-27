@@ -7,7 +7,7 @@
   "status": {
     "label": "BUILDING",
     "symbol": "●",
-    "last_activity_at": "2026-12-27T05:53:01Z"
+    "last_activity_at": "2026-12-27T08:24:50Z"
   },
   "code_weather": {
     "label": "HEAVY CODING",
@@ -16,12 +16,17 @@
   "streak": 24,
   "activity_total": 49,
   "current_focus": {
-    "repo": "ivRooom/ivrm-dashboard",
-    "score": 7,
-    "events": 3,
-    "last_activity_at": "2026-12-27T05:53:01Z",
-    "share": 78,
-    "stack": []
+    "repo": "ivRooom/Herta",
+    "score": 292,
+    "events": 146,
+    "last_activity_at": "2026-12-27T08:24:50Z",
+    "share": 90,
+    "stack": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Shell"
+    ]
   },
   "dev_pulse": [
     {
@@ -126,35 +131,35 @@
   ],
   "activity_stream": [
     {
-      "label": "PUSH",
+      "label": "ISSUE",
       "repo": "ivRooom/Herta",
-      "title": "1 commit pushed",
-      "url": "https://github.com/ivRooom/Herta/commits",
-      "at": "2026-12-27T06:16:14.000+09:00"
+      "title": "Opened issue #1305",
+      "url": "https://github.com/ivRooom/Herta/issues/1305",
+      "at": "2026-12-27T08:24:50Z"
     },
     {
       "label": "PR",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "Opened PR",
-      "url": "https://github.com/ivRooom/ivrm-dashboard",
-      "at": "2026-12-27T05:53:01Z"
+      "repo": "ivRooom/Herta",
+      "title": "Opened PR #1304",
+      "url": "https://github.com/ivRooom/Herta",
+      "at": "2026-12-27T08:08:59Z"
     },
     {
       "label": "ISSUE",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "Opened issue",
-      "url": "https://github.com/ivRooom/ivrm-dashboard",
-      "at": "2026-12-27T05:51:26Z"
+      "repo": "ivRooom/Herta",
+      "title": "Closed issue #831",
+      "url": "https://github.com/ivRooom/Herta/issues/831",
+      "at": "2026-12-27T08:05:15Z"
     },
     {
-      "label": "PUSH",
+      "label": "ISSUE",
       "repo": "ivRooom/Herta",
-      "title": "1 commit pushed",
-      "url": "https://github.com/ivRooom/Herta/commits",
-      "at": "2026-12-27T05:42:00.000+09:00"
+      "title": "Closed issue #826",
+      "url": "https://github.com/ivRooom/Herta/issues/826",
+      "at": "2026-12-27T08:03:31Z"
     }
   ],
-  "generated_at": "2026-12-27T14:58:39+09:00",
+  "generated_at": "2026-12-27T17:38:04+09:00",
   "ci_signal": {
     "label": "NO SIGNAL",
     "symbol": "○",
