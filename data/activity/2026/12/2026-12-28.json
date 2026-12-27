@@ -5,12 +5,33 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
-    "prs_opened": 1,
+    "commits": 1,
+    "prs_opened": 3,
     "issues_created": 1,
     "issues_completed": 0
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(bot): unify /game score card rendering to the build-score criteria (#1309) (#1310)",
+      "url": "https://github.com/ivRooom/Herta/commit/ef25f3e4abed08719a249cd07a6e18254414631f",
+      "at": "2026-12-28T05:17:21.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1312 test(game-accounts): S9-QA 5面一貫性テスト（Discord Embed 面） (ivrm-web #3392) [v2]",
+      "url": "https://github.com/ivRooom/Herta/pull/1312",
+      "at": "2026-12-27T23:00:25Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1311 feat(game-accounts): S8-HERTA 表記統一・autocomplete・詳細ページ送り・出典表示 (#1305) [v2]",
+      "url": "https://github.com/ivRooom/Herta/pull/1311",
+      "at": "2026-12-27T22:07:47Z"
+    },
     {
       "type": "pr",
       "repo": "ivRooom/Herta",
@@ -26,5 +47,5 @@
       "at": "2026-12-27T17:55:55Z"
     }
   ],
-  "generated_at": "2026-12-28T04:51:47+09:00"
+  "generated_at": "2026-12-28T08:46:17+09:00"
 }
