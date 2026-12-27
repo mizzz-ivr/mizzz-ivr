@@ -28,8 +28,8 @@
 
 <table width="100%">
   <tr>
-    <td width="33%" align="center"><strong>● BUILDING</strong><br/><sub>last public activity · 07:21 JST</sub></td>
-    <td width="34%" align="center"><strong>⚡ HEAVY CODING</strong><br/><sub>45 public actions today</sub></td>
+    <td width="33%" align="center"><strong>◐ RECENTLY ACTIVE</strong><br/><sub>last public activity · 07:21 JST</sub></td>
+    <td width="34%" align="center"><strong>⚡ HEAVY CODING</strong><br/><sub>46 public actions today</sub></td>
     <td width="33%" align="center"><strong>🔥 24 DAY STREAK</strong><br/><sub>public GitHub activity</sub></td>
   </tr>
 </table>
@@ -44,7 +44,7 @@
   <tr>
     <td width="25%" align="center"><strong>4</strong><br/><sub>COMMITS</sub></td>
     <td width="25%" align="center"><strong>6</strong><br/><sub>PRS OPENED</sub></td>
-    <td width="25%" align="center"><strong>9</strong><br/><sub>ISSUES CREATED</sub></td>
+    <td width="25%" align="center"><strong>10</strong><br/><sub>ISSUES CREATED</sub></td>
     <td width="25%" align="center"><strong>26</strong><br/><sub>ISSUES DONE</sub></td>
   </tr>
 </table>
@@ -83,7 +83,7 @@
 <!-- PROFILE-SIGNAL:NOW-BUILDING:START -->
 ## NOW BUILDING // Active repositories
 
-<table width="100%"><tr><td width="33%" valign="top"><strong>01 · <a href="https://github.com/ivRooom/Herta">ivRooom/Herta</a></strong><br/><sub>94% weighted · HEALTHY · CI pass rate 100%<br/>last activity · 06:29 JST</sub></td><td width="33%" valign="top"><strong>02 · <a href="https://github.com/ivRooom/ivrm-dashboard">ivRooom/ivrm-dashboard</a></strong><br/><sub>4% weighted · HEALTHY · CI pass rate 100%<br/>last activity · 05:42 JST</sub></td><td width="33%" valign="top"><strong>03 · <a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong><br/><sub>3% weighted · ACTIVE · CI N/A<br/>last activity · 03:22 JST</sub></td></tr></table>
+<table width="100%"><tr><td width="33%" valign="top"><strong>01 · <a href="https://github.com/ivRooom/Herta">ivRooom/Herta</a></strong><br/><sub>94% weighted · HEALTHY · CI pass rate 100%<br/>last activity · 07:21 JST</sub></td><td width="33%" valign="top"><strong>02 · <a href="https://github.com/ivRooom/ivrm-dashboard">ivRooom/ivrm-dashboard</a></strong><br/><sub>4% weighted · HEALTHY · CI pass rate 100%<br/>last activity · 05:42 JST</sub></td><td width="33%" valign="top"><strong>03 · <a href="https://github.com/ivRooom/ivrm-hoyolab-extension">ivRooom/ivrm-hoyolab-extension</a></strong><br/><sub>3% weighted · ACTIVE · CI N/A<br/>last activity · 03:22 JST</sub></td></tr></table>
 <!-- PROFILE-SIGNAL:NOW-BUILDING:END -->
 
 <!-- PROFILE-SIGNAL:ACTIVITY-STREAM:START -->
@@ -206,13 +206,13 @@
 <details>
 <summary><strong>MONTHLY SUMMARY</strong></summary>
 <br/>
-<table width="100%"><tr><td width="25%" align="center"><strong>160</strong><br/><sub>COMMITS</sub></td><td width="25%" align="center"><strong>152</strong><br/><sub>PRS</sub></td><td width="25%" align="center"><strong>97</strong><br/><sub>ISSUES DONE</sub></td><td width="25%" align="center"><strong>566</strong><br/><sub>ACTIVITY</sub></td></tr></table>
+<table width="100%"><tr><td width="25%" align="center"><strong>160</strong><br/><sub>COMMITS</sub></td><td width="25%" align="center"><strong>152</strong><br/><sub>PRS</sub></td><td width="25%" align="center"><strong>97</strong><br/><sub>ISSUES DONE</sub></td><td width="25%" align="center"><strong>567</strong><br/><sub>ACTIVITY</sub></td></tr></table>
 </details>
 
 <details>
 <summary><strong>YEARLY SUMMARY // 2026</strong></summary>
 <br/>
-<table width="100%"><tr><td width="20%" align="center"><strong>113</strong><br/><sub>ACTIVE DAYS</sub></td><td width="20%" align="center"><strong>2552</strong><br/><sub>COMMITS</sub></td><td width="20%" align="center"><strong>1089</strong><br/><sub>PRS</sub></td><td width="20%" align="center"><strong>408</strong><br/><sub>ISSUES DONE</sub></td><td width="20%" align="center"><strong>4802</strong><br/><sub>ACTIVITY</sub></td></tr></table>
+<table width="100%"><tr><td width="20%" align="center"><strong>113</strong><br/><sub>ACTIVE DAYS</sub></td><td width="20%" align="center"><strong>2552</strong><br/><sub>COMMITS</sub></td><td width="20%" align="center"><strong>1089</strong><br/><sub>PRS</sub></td><td width="20%" align="center"><strong>408</strong><br/><sub>ISSUES DONE</sub></td><td width="20%" align="center"><strong>4803</strong><br/><sub>ACTIVITY</sub></td></tr></table>
 <p><sub>125 tracked days in 2026 · tracked since 2026-08-25.</sub></p>
 </details>
 <!-- PROFILE-SIGNAL:RECAP:END -->

@@ -7,7 +7,7 @@
   "metrics": {
     "commits": 4,
     "prs_opened": 6,
-    "issues_created": 9,
+    "issues_created": 10,
     "issues_completed": 26
   },
   "activity": [
@@ -40,12 +40,12 @@
       "at": "2026-12-27T03:52:46.000+09:00"
     },
     {
-      "type": "done",
+      "type": "issue",
       "repo": "ivRooom/Herta",
-      "title": "Issue #1288 docs: AGENTS.md を正本化し CLAUDE.md を新設する（開発知識ベース整備 第1段 P1）",
-      "url": "https://github.com/ivRooom/Herta/issues/1288",
-      "at": "2026-12-26T21:29:01Z"
+      "title": "Issue #1295 /game score 表示再編: ビルドカード主表示＋計算基準セレクト常時表示（#3385 S6 canary 後続）",
+      "url": "https://github.com/ivRooom/Herta/issues/1295",
+      "at": "2026-12-26T22:21:10Z"
     }
   ],
-  "generated_at": "2026-12-27T07:01:03+09:00"
+  "generated_at": "2026-12-27T10:58:13+09:00"
 }

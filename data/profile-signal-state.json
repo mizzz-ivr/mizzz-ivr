@@ -5,8 +5,8 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "status": {
-    "label": "BUILDING",
-    "symbol": "●",
+    "label": "RECENTLY ACTIVE",
+    "symbol": "◐",
     "last_activity_at": "2026-12-26T22:21:11Z"
   },
   "code_weather": {
@@ -14,7 +14,7 @@
     "icon": "⚡"
   },
   "streak": 24,
-  "activity_total": 45,
+  "activity_total": 46,
   "current_focus": {
     "repo": "ivRooom/Herta",
     "score": 149,
@@ -73,18 +73,18 @@
     },
     {
       "date": "2026-12-27",
-      "total": 45,
+      "total": 46,
       "commits": 4,
       "prs": 6,
-      "issues": 35
+      "issues": 36
     }
   ],
   "now_building": [
     {
       "repo": "ivRooom/Herta",
-      "score": 146,
-      "events": 73,
-      "last_activity_at": "2026-12-26T21:29:09Z",
+      "score": 149,
+      "events": 75,
+      "last_activity_at": "2026-12-26T22:21:11Z",
       "share": 94,
       "ci": {
         "label": "PASSING",
@@ -183,7 +183,7 @@
       "at": "2026-12-26T21:16:15Z"
     }
   ],
-  "generated_at": "2026-12-27T07:44:06+09:00",
+  "generated_at": "2026-12-27T10:58:13+09:00",
   "ci_signal": {
     "label": "PASSING",
     "symbol": "●",
@@ -215,11 +215,11 @@
       "metrics": {
         "commits": 56,
         "prs_opened": 54,
-        "issues_created": 84,
+        "issues_created": 85,
         "issues_completed": 52,
-        "activity_total": 246
+        "activity_total": 247
       },
-      "generated_at": "2026-12-27T07:01:03+09:00"
+      "generated_at": "2026-12-27T10:58:13+09:00"
     },
     "monthly": {
       "schema_version": 1,
@@ -236,11 +236,11 @@
       "metrics": {
         "commits": 160,
         "prs_opened": 152,
-        "issues_created": 157,
+        "issues_created": 158,
         "issues_completed": 97,
-        "activity_total": 566
+        "activity_total": 567
       },
-      "generated_at": "2026-12-27T07:01:03+09:00"
+      "generated_at": "2026-12-27T10:58:13+09:00"
     },
     "achievements": [
       {
@@ -294,9 +294,9 @@
       "metrics": {
         "commits": 2552,
         "prs_opened": 1089,
-        "issues_created": 753,
+        "issues_created": 754,
         "issues_completed": 408,
-        "activity_total": 4802
+        "activity_total": 4803
       }
     },
     "lifetime": {
@@ -307,9 +307,9 @@
       "metrics": {
         "commits": 2552,
         "prs_opened": 1089,
-        "issues_created": 753,
+        "issues_created": 754,
         "issues_completed": 408,
-        "activity_total": 4802
+        "activity_total": 4803
       }
     }
   }
