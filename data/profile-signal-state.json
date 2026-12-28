@@ -87,15 +87,15 @@
       "last_activity_at": "2026-12-27T23:08:10Z",
       "share": 100,
       "ci": {
-        "label": "PASSING",
+        "label": "STABLE",
         "symbol": "●",
         "window_days": 7,
         "total_runs": 10,
         "evaluated": 10,
-        "passed": 10,
-        "failed": 0,
+        "passed": 9,
+        "failed": 1,
         "ignored": 0,
-        "pass_rate": 100,
+        "pass_rate": 90,
         "latest_conclusion": "success"
       },
       "health": {
@@ -135,16 +135,16 @@
       "at": "2026-12-27T22:07:47Z"
     }
   ],
-  "generated_at": "2026-12-28T10:20:34+09:00",
+  "generated_at": "2026-12-28T12:27:19+09:00",
   "ci_signal": {
-    "label": "PASSING",
+    "label": "STABLE",
     "symbol": "●",
     "window_days": 7,
     "evaluated": 10,
-    "passed": 10,
-    "failed": 0,
+    "passed": 9,
+    "failed": 1,
     "ignored": 0,
-    "pass_rate": 100,
+    "pass_rate": 90,
     "repos_with_signal": 1
   },
   "dev_recap": {
