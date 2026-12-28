@@ -5,9 +5,9 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "status": {
-    "label": "BUILDING",
-    "symbol": "●",
-    "last_activity_at": "2026-12-27T23:00:25Z"
+    "label": "RECENTLY ACTIVE",
+    "symbol": "◐",
+    "last_activity_at": "2026-12-27T23:08:10Z"
   },
   "code_weather": {
     "label": "LIGHT CODING",
@@ -17,11 +17,16 @@
   "activity_total": 5,
   "current_focus": {
     "repo": "ivRooom/Herta",
-    "score": 15,
-    "events": 5,
-    "last_activity_at": "2026-12-28T05:17:21.000+09:00",
+    "score": 23,
+    "events": 13,
+    "last_activity_at": "2026-12-27T23:08:10Z",
     "share": 100,
-    "stack": []
+    "stack": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Shell"
+    ]
   },
   "dev_pulse": [
     {
@@ -77,70 +82,70 @@
   "now_building": [
     {
       "repo": "ivRooom/Herta",
-      "score": 15,
-      "events": 5,
-      "last_activity_at": "2026-12-28T05:17:21.000+09:00",
+      "score": 23,
+      "events": 13,
+      "last_activity_at": "2026-12-27T23:08:10Z",
       "share": 100,
       "ci": {
-        "label": "NO SIGNAL",
-        "symbol": "○",
+        "label": "PASSING",
+        "symbol": "●",
         "window_days": 7,
-        "total_runs": 0,
-        "evaluated": 0,
-        "passed": 0,
+        "total_runs": 10,
+        "evaluated": 10,
+        "passed": 10,
         "failed": 0,
         "ignored": 0,
-        "pass_rate": null,
-        "latest_conclusion": null
+        "pass_rate": 100,
+        "latest_conclusion": "success"
       },
       "health": {
-        "label": "ACTIVE",
+        "label": "HEALTHY",
         "symbol": "●",
-        "reason": "active; no evaluated CI signal"
+        "reason": "active with passing recent CI"
       }
     }
   ],
   "activity_stream": [
     {
-      "label": "PUSH",
+      "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "1 commit pushed",
-      "url": "https://github.com/ivRooom/Herta/commits",
-      "at": "2026-12-28T05:17:21.000+09:00"
+      "title": "Closed PR #1307",
+      "url": "https://github.com/ivRooom/Herta",
+      "at": "2026-12-27T23:08:10Z"
     },
     {
       "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "Opened PR",
+      "title": "Opened PR #1312",
       "url": "https://github.com/ivRooom/Herta",
       "at": "2026-12-27T23:00:25Z"
     },
     {
       "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "Opened PR",
+      "title": "Closed PR #1306",
       "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-27T22:07:47Z"
+      "at": "2026-12-27T22:29:33Z"
     },
     {
       "label": "PR",
       "repo": "ivRooom/Herta",
-      "title": "Opened PR",
+      "title": "Opened PR #1311",
       "url": "https://github.com/ivRooom/Herta",
-      "at": "2026-12-27T18:23:38Z"
+      "at": "2026-12-27T22:07:47Z"
     }
   ],
-  "generated_at": "2026-12-28T08:46:17+09:00",
+  "generated_at": "2026-12-28T10:20:34+09:00",
   "ci_signal": {
-    "label": "NO SIGNAL",
-    "symbol": "○",
+    "label": "PASSING",
+    "symbol": "●",
     "window_days": 7,
-    "evaluated": 0,
-    "passed": 0,
+    "evaluated": 10,
+    "passed": 10,
     "failed": 0,
     "ignored": 0,
-    "pass_rate": null,
-    "repos_with_signal": 0
+    "pass_rate": 100,
+    "repos_with_signal": 1
   },
   "dev_recap": {
     "tracked_from": "2026-08-25",
