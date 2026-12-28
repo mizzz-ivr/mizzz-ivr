@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "timezone": "Asia/Tokyo",
+  "scope": "public",
+  "github_login": "mizzz-ivr",
+  "metrics": {
+    "commits": 1,
+    "prs_opened": 0,
+    "issues_created": 0,
+    "issues_completed": 0
+  },
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(senryu-detection): S7a2 Bot の季語・除外語 DB 読み替え (#1286) (#1317)  * feat(senryu-detection): S7a2",
+      "url": "https://github.com/ivRooom/Herta/commit/ec1bdc825ff19ab0a320b216e4dc2f56c7e08b7b",
+      "at": "2026-12-29T02:37:08.000+09:00"
+    }
+  ],
+  "generated_at": "2026-12-29T07:41:04+09:00"
+}

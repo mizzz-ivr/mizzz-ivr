@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 5,
-    "prs_opened": 5,
-    "issues_created": 2,
-    "issues_completed": 1
+    "commits": 9,
+    "prs_opened": 7,
+    "issues_created": 3,
+    "issues_completed": 3
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(senryu-detection): S7b Admin 連携 API (admin-senryu) (#1285) (#1316)  * feat(senryu-detection",
+      "url": "https://github.com/ivRooom/Herta/commit/828d8e4dd6f3e634cc94e3d4f72e23f042315ccf",
+      "at": "2026-12-28T23:28:49.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(senryu-detection): S6 いいね集計ランキングのスナップショット生成と投影API (#1282) (#1314)  * feat(senryu-detection)",
+      "url": "https://github.com/ivRooom/Herta/commit/ff2e13753bc6a4f6f166bccf73a94f75b3a00239",
+      "at": "2026-12-28T22:11:28.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "security: Studio の Next.js を 15.5.31 に更新し react 19.2.9 / undici 6.29.2 / sharp 0.35.6 へ追随する (#12",
+      "url": "https://github.com/ivRooom/Herta/commit/5f4f38f96d94f71adf731bacdf27cc4a7b5b6522",
+      "at": "2026-12-28T21:54:28.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "feat(ai): 知識ゲートウェイクライアントとGuild opt-inフラグを追加 (#1298 S1) (#1308)",
+      "url": "https://github.com/ivRooom/Herta/commit/ef02bb65d02a1b71e67104f3cc9841b6611155f1",
+      "at": "2026-12-28T21:06:28.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/ivrm-hoyolab-extension",
       "title": "feat: 受け取り履歴のポータル同期クライアントを追加する (#46) (#67)",
       "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/4c90bbb3250df92ecaa652d5ed34e1e1fc15b4f6",
       "at": "2026-12-28T20:49:39.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(api): スマホチャット中継 API phone-chat-relay を追加 (#1291) (#1313)  * feat(api,bot): スマホチャット中継 API ph",
-      "url": "https://github.com/ivRooom/Herta/commit/d34614df57bc4946b58856228d1ea9194cdbd5fc",
-      "at": "2026-12-28T20:13:44.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "test(game-accounts): S9-QA 5面一貫性テスト（Discord Embed 面） (ivrm-web #3392) [v2] (#1312)  * feat(game-",
-      "url": "https://github.com/ivRooom/Herta/commit/b82bc944ed3c7fb4845a4ef48ead2ecda2352e08",
-      "at": "2026-12-28T16:20:15.000+09:00"
-    },
-    {
-      "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(game-accounts): S8-HERTA 表記統一・autocomplete・詳細ページ送り・出典表示 (#1305) [v2] (#1311)  * feat(game-a",
-      "url": "https://github.com/ivRooom/Herta/commit/92ba959df2295fcaed9c00e2270e61f88b1c7cf7",
-      "at": "2026-12-28T15:47:42.000+09:00"
-    },
-    {
-      "type": "done",
-      "repo": "ivRooom/ivrm-dashboard",
-      "title": "Issue #281 [コスト] heartbeat_gap_detected 洪水の生成側修正（検出トリガー閾値45秒 vs 送信間隔60秒）",
-      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/281",
-      "at": "2026-12-28T11:49:42Z"
     }
   ],
-  "generated_at": "2026-12-28T20:50:40+09:00"
+  "generated_at": "2026-12-29T07:41:04+09:00"
 }
