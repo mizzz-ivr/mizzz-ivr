@@ -5,47 +5,47 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 1,
-    "prs_opened": 3,
-    "issues_created": 1,
-    "issues_completed": 0
+    "commits": 5,
+    "prs_opened": 5,
+    "issues_created": 2,
+    "issues_completed": 1
   },
   "activity": [
     {
       "type": "commit",
-      "repo": "ivRooom/Herta",
-      "title": "feat(bot): unify /game score card rendering to the build-score criteria (#1309) (#1310)",
-      "url": "https://github.com/ivRooom/Herta/commit/ef25f3e4abed08719a249cd07a6e18254414631f",
-      "at": "2026-12-28T05:17:21.000+09:00"
+      "repo": "ivRooom/ivrm-hoyolab-extension",
+      "title": "feat: 受け取り履歴のポータル同期クライアントを追加する (#46) (#67)",
+      "url": "https://github.com/ivRooom/ivrm-hoyolab-extension/commit/4c90bbb3250df92ecaa652d5ed34e1e1fc15b4f6",
+      "at": "2026-12-28T20:49:39.000+09:00"
     },
     {
-      "type": "pr",
+      "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "PR #1312 test(game-accounts): S9-QA 5面一貫性テスト（Discord Embed 面） (ivrm-web #3392) [v2]",
-      "url": "https://github.com/ivRooom/Herta/pull/1312",
-      "at": "2026-12-27T23:00:25Z"
+      "title": "feat(api): スマホチャット中継 API phone-chat-relay を追加 (#1291) (#1313)  * feat(api,bot): スマホチャット中継 API ph",
+      "url": "https://github.com/ivRooom/Herta/commit/d34614df57bc4946b58856228d1ea9194cdbd5fc",
+      "at": "2026-12-28T20:13:44.000+09:00"
     },
     {
-      "type": "pr",
+      "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "PR #1311 feat(game-accounts): S8-HERTA 表記統一・autocomplete・詳細ページ送り・出典表示 (#1305) [v2]",
-      "url": "https://github.com/ivRooom/Herta/pull/1311",
-      "at": "2026-12-27T22:07:47Z"
+      "title": "test(game-accounts): S9-QA 5面一貫性テスト（Discord Embed 面） (ivrm-web #3392) [v2] (#1312)  * feat(game-",
+      "url": "https://github.com/ivRooom/Herta/commit/b82bc944ed3c7fb4845a4ef48ead2ecda2352e08",
+      "at": "2026-12-28T16:20:15.000+09:00"
     },
     {
-      "type": "pr",
+      "type": "commit",
       "repo": "ivRooom/Herta",
-      "title": "PR #1310 feat(bot): /game score のカードを計算基準に統一する (#1309)",
-      "url": "https://github.com/ivRooom/Herta/pull/1310",
-      "at": "2026-12-27T18:23:38Z"
+      "title": "feat(game-accounts): S8-HERTA 表記統一・autocomplete・詳細ページ送り・出典表示 (#1305) [v2] (#1311)  * feat(game-a",
+      "url": "https://github.com/ivRooom/Herta/commit/92ba959df2295fcaed9c00e2270e61f88b1c7cf7",
+      "at": "2026-12-28T15:47:42.000+09:00"
     },
     {
-      "type": "issue",
-      "repo": "ivRooom/Herta",
-      "title": "Issue #1309 /game score の計算方法セレクトを計算基準に一本化し、カード PNG を計算基準で描画する",
-      "url": "https://github.com/ivRooom/Herta/issues/1309",
-      "at": "2026-12-27T17:55:55Z"
+      "type": "done",
+      "repo": "ivRooom/ivrm-dashboard",
+      "title": "Issue #281 [コスト] heartbeat_gap_detected 洪水の生成側修正（検出トリガー閾値45秒 vs 送信間隔60秒）",
+      "url": "https://github.com/ivRooom/ivrm-dashboard/issues/281",
+      "at": "2026-12-28T11:49:42Z"
     }
   ],
-  "generated_at": "2026-12-28T08:46:17+09:00"
+  "generated_at": "2026-12-28T20:50:40+09:00"
 }
