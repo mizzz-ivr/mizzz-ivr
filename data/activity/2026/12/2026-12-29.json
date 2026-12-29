@@ -6,7 +6,7 @@
   "github_login": "mizzz-ivr",
   "metrics": {
     "commits": 2,
-    "prs_opened": 2,
+    "prs_opened": 4,
     "issues_created": 4,
     "issues_completed": 0
   },
@@ -17,6 +17,20 @@
       "title": "feat(valorant): S10-5 H1 night market start announcement post and button (#1315) (#1320)",
       "url": "https://github.com/ivRooom/Herta/commit/61ddebd7aaf7af177a56276433e14c840ff26f44",
       "at": "2026-12-29T13:28:17.000+09:00"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1325 feat(ai): Web検索ツールを追加し、最新情報の質問に自動で検索して出典付きで答える (#1322)",
+      "url": "https://github.com/ivRooom/Herta/pull/1325",
+      "at": "2026-12-29T08:16:00Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1324 feat(ai): Bot 会話モデルを GPT-5.6 系から GPT-6 系へ切り替える (#1323)",
+      "url": "https://github.com/ivRooom/Herta/pull/1324",
+      "at": "2026-12-29T08:15:48Z"
     },
     {
       "type": "issue",
@@ -31,21 +45,7 @@
       "title": "Issue #1322 feat(ai): Web検索ツールを追加し、最新情報の質問に自動で検索して出典付きで答える",
       "url": "https://github.com/ivRooom/Herta/issues/1322",
       "at": "2026-12-29T04:35:56Z"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1321 fix(ai): Discord mention を表示名へ解決してモデルへ渡す (#1318)",
-      "url": "https://github.com/ivRooom/Herta/pull/1321",
-      "at": "2026-12-29T03:04:27Z"
-    },
-    {
-      "type": "pr",
-      "repo": "ivRooom/Herta",
-      "title": "PR #1320 feat(valorant): S10-5 H1 night market start announcement post and button (#1315)",
-      "url": "https://github.com/ivRooom/Herta/pull/1320",
-      "at": "2026-12-29T02:40:48Z"
     }
   ],
-  "generated_at": "2026-12-29T16:22:23+09:00"
+  "generated_at": "2026-12-29T21:57:57+09:00"
 }
