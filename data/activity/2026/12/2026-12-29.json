@@ -6,18 +6,46 @@
   "github_login": "mizzz-ivr",
   "metrics": {
     "commits": 1,
-    "prs_opened": 0,
-    "issues_created": 0,
+    "prs_opened": 2,
+    "issues_created": 2,
     "issues_completed": 0
   },
   "activity": [
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1321 fix(ai): Discord mention を表示名へ解決してモデルへ渡す (#1318)",
+      "url": "https://github.com/ivRooom/Herta/pull/1321",
+      "at": "2026-12-29T03:04:27Z"
+    },
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1320 feat(valorant): S10-5 H1 night market start announcement post and button (#1315)",
+      "url": "https://github.com/ivRooom/Herta/pull/1320",
+      "at": "2026-12-29T02:40:48Z"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
       "title": "feat(senryu-detection): S7a2 Bot の季語・除外語 DB 読み替え (#1286) (#1317)  * feat(senryu-detection): S7a2",
       "url": "https://github.com/ivRooom/Herta/commit/ec1bdc825ff19ab0a320b216e4dc2f56c7e08b7b",
       "at": "2026-12-29T02:37:08.000+09:00"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1319 天気の回答に出典が付かず、follow-up で出典を確認できない（JMA grounding の provenance 欠落）",
+      "url": "https://github.com/ivRooom/Herta/issues/1319",
+      "at": "2026-12-29T01:41:07Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1318 @Herta への質問文中の他ユーザーへのメンションが解決されず、IDのままモデルへ渡される",
+      "url": "https://github.com/ivRooom/Herta/issues/1318",
+      "at": "2026-12-29T01:41:01Z"
     }
   ],
-  "generated_at": "2026-12-29T07:41:04+09:00"
+  "generated_at": "2026-12-29T13:26:39+09:00"
 }
