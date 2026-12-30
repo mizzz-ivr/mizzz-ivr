@@ -6,8 +6,8 @@
   "github_login": "mizzz-ivr",
   "coverage": {
     "start_date": "2026-12-01",
-    "end_date": "2026-12-30",
-    "tracked_days": 30,
+    "end_date": "2026-12-31",
+    "tracked_days": 31,
     "active_days": 28
   },
   "metrics": {
@@ -17,5 +17,5 @@
     "issues_completed": 103,
     "activity_total": 625
   },
-  "generated_at": "2026-12-30T02:23:27+09:00"
+  "generated_at": "2026-12-31T01:36:04+09:00"
 }
