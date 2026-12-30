@@ -5,8 +5,8 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "status": {
-    "label": "BUILDING",
-    "symbol": "●",
+    "label": "RECENTLY ACTIVE",
+    "symbol": "◐",
     "last_activity_at": "2026-12-30T22:19:55Z"
   },
   "code_weather": {
@@ -87,15 +87,15 @@
       "last_activity_at": "2026-12-30T22:19:55Z",
       "share": 100,
       "ci": {
-        "label": "PASSING",
+        "label": "STABLE",
         "symbol": "●",
         "window_days": 7,
         "total_runs": 10,
         "evaluated": 10,
-        "passed": 10,
-        "failed": 0,
+        "passed": 9,
+        "failed": 1,
         "ignored": 0,
-        "pass_rate": 100,
+        "pass_rate": 90,
         "latest_conclusion": "success"
       },
       "health": {
@@ -121,16 +121,16 @@
       "at": "2026-12-30T22:03:50Z"
     }
   ],
-  "generated_at": "2026-12-31T07:28:39+09:00",
+  "generated_at": "2026-12-31T08:44:59+09:00",
   "ci_signal": {
-    "label": "PASSING",
+    "label": "STABLE",
     "symbol": "●",
     "window_days": 7,
     "evaluated": 10,
-    "passed": 10,
-    "failed": 0,
+    "passed": 9,
+    "failed": 1,
     "ignored": 0,
-    "pass_rate": 100,
+    "pass_rate": 90,
     "repos_with_signal": 1
   },
   "dev_recap": {
