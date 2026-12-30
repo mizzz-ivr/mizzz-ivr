@@ -6,10 +6,25 @@
   "github_login": "mizzz-ivr",
   "metrics": {
     "commits": 0,
-    "prs_opened": 0,
-    "issues_created": 0,
+    "prs_opened": 1,
+    "issues_created": 1,
     "issues_completed": 0
   },
-  "activity": [],
-  "generated_at": "2026-12-31T01:36:04+09:00"
+  "activity": [
+    {
+      "type": "pr",
+      "repo": "ivRooom/Herta",
+      "title": "PR #1327 [S10] 新春ストーリー開幕告知の平文送信エンドポイント",
+      "url": "https://github.com/ivRooom/Herta/pull/1327",
+      "at": "2026-12-30T22:19:55Z"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1326 [S10] 新春ストーリー開幕告知の平文送信エンドポイント",
+      "url": "https://github.com/ivRooom/Herta/issues/1326",
+      "at": "2026-12-30T22:03:49Z"
+    }
+  ],
+  "generated_at": "2026-12-31T07:28:39+09:00"
 }
