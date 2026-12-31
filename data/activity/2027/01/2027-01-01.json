@@ -5,11 +5,33 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
+    "commits": 2,
     "prs_opened": 0,
-    "issues_created": 0,
+    "issues_created": 1,
     "issues_completed": 0
   },
-  "activity": [],
-  "generated_at": "2027-01-01T02:19:38+09:00"
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/cuedeck",
+      "title": "Add CueDeck local recording timeline and Stream Deck plugin",
+      "url": "https://github.com/mizzz-ivr/cuedeck/commit/5f824ce816a243332c56023bf7fd8371c6af7cbe",
+      "at": "2027-01-01T05:59:49.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/cuedeck",
+      "title": "Initial commit",
+      "url": "https://github.com/mizzz-ivr/cuedeck/commit/05862b7c8f8e526f08e3c52695405754015fb9b0",
+      "at": "2027-01-01T05:56:06.000+09:00"
+    },
+    {
+      "type": "issue",
+      "repo": "ivRooom/Herta",
+      "title": "Issue #1328 [Grype allowlist] CVE-2026-157324 (busybox) — no fixed release yet",
+      "url": "https://github.com/ivRooom/Herta/issues/1328",
+      "at": "2026-12-31T23:31:53Z"
+    }
+  ],
+  "generated_at": "2027-01-01T08:33:58+09:00"
 }

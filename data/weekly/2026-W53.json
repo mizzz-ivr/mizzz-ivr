@@ -8,14 +8,14 @@
     "start_date": "2026-12-28",
     "end_date": "2027-01-01",
     "tracked_days": 5,
-    "active_days": 3
+    "active_days": 4
   },
   "metrics": {
-    "commits": 11,
+    "commits": 13,
     "prs_opened": 12,
-    "issues_created": 8,
+    "issues_created": 9,
     "issues_completed": 3,
-    "activity_total": 34
+    "activity_total": 37
   },
-  "generated_at": "2027-01-01T02:19:38+09:00"
+  "generated_at": "2027-01-01T08:33:58+09:00"
 }
