@@ -87,8 +87,8 @@
       "last_activity_at": "2026-12-30T22:19:55Z",
       "share": 100,
       "ci": {
-        "label": "STABLE",
-        "symbol": "●",
+        "label": "ATTENTION",
+        "symbol": "!",
         "window_days": 7,
         "total_runs": 10,
         "evaluated": 10,
@@ -96,12 +96,12 @@
         "failed": 1,
         "ignored": 0,
         "pass_rate": 90,
-        "latest_conclusion": "success"
+        "latest_conclusion": "failure"
       },
       "health": {
-        "label": "HEALTHY",
-        "symbol": "●",
-        "reason": "active with passing recent CI"
+        "label": "ATTENTION",
+        "symbol": "!",
+        "reason": "recent CI needs attention"
       }
     }
   ],
@@ -121,10 +121,10 @@
       "at": "2026-12-30T22:03:50Z"
     }
   ],
-  "generated_at": "2026-12-31T15:47:09+09:00",
+  "generated_at": "2026-12-31T19:33:50+09:00",
   "ci_signal": {
-    "label": "STABLE",
-    "symbol": "●",
+    "label": "ATTENTION",
+    "symbol": "!",
     "window_days": 7,
     "evaluated": 10,
     "passed": 9,
