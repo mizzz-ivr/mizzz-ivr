@@ -5,12 +5,19 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 2,
+    "commits": 3,
     "prs_opened": 0,
     "issues_created": 1,
     "issues_completed": 0
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "ivRooom/Herta",
+      "title": "[S10] 新春ストーリー開幕告知の平文送信エンドポイント (#1327)  * [S10] 新春ストーリー開幕告知の平文送信エンドポイント (#1326)  * [新春ストーリー] 開幕告知",
+      "url": "https://github.com/ivRooom/Herta/commit/9e25e7898e263f316e040b777bdae61f0aa60ff8",
+      "at": "2027-01-01T15:57:20.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "mizzz-ivr/cuedeck",
@@ -33,5 +40,5 @@
       "at": "2026-12-31T23:31:53Z"
     }
   ],
-  "generated_at": "2027-01-01T08:33:58+09:00"
+  "generated_at": "2027-01-01T16:12:43+09:00"
 }
