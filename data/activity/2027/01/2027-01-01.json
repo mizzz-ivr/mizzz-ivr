@@ -5,12 +5,19 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 3,
+    "commits": 4,
     "prs_opened": 0,
     "issues_created": 1,
     "issues_completed": 0
   },
   "activity": [
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/cuedeck",
+      "title": "Release CueDeck 0.2 with local clip editor, game library and Streamlabs controls",
+      "url": "https://github.com/mizzz-ivr/cuedeck/commit/b239dff20011af02d54924e78f73ef3aaeb78f5d",
+      "at": "2027-01-01T22:21:06.000+09:00"
+    },
     {
       "type": "commit",
       "repo": "ivRooom/Herta",
@@ -40,5 +47,5 @@
       "at": "2026-12-31T23:31:53Z"
     }
   ],
-  "generated_at": "2027-01-01T16:12:43+09:00"
+  "generated_at": "2027-01-02T02:34:56+09:00"
 }
