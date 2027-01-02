@@ -28,9 +28,9 @@
 
 <table width="100%">
   <tr>
-    <td width="33%" align="center"><strong>○ OFFLINE</strong><br/><sub>last public activity · 01/01 22:21 JST</sub></td>
-    <td width="34%" align="center"><strong>🌙 REST DAY</strong><br/><sub>0 public actions today</sub></td>
-    <td width="33%" align="center"><strong>🔥 0 DAY STREAK</strong><br/><sub>public GitHub activity</sub></td>
+    <td width="33%" align="center"><strong>● BUILDING</strong><br/><sub>last public activity · 17:24 JST</sub></td>
+    <td width="34%" align="center"><strong>☁️ LIGHT CODING</strong><br/><sub>4 public actions today</sub></td>
+    <td width="33%" align="center"><strong>🔥 3 DAY STREAK</strong><br/><sub>public GitHub activity</sub></td>
   </tr>
 </table>
 <!-- PROFILE-SIGNAL:LIVE-SIGNAL:END -->
@@ -42,7 +42,7 @@
 
 <table width="100%">
   <tr>
-    <td width="25%" align="center"><strong>0</strong><br/><sub>COMMITS</sub></td>
+    <td width="25%" align="center"><strong>4</strong><br/><sub>COMMITS</sub></td>
     <td width="25%" align="center"><strong>0</strong><br/><sub>PRS OPENED</sub></td>
     <td width="25%" align="center"><strong>0</strong><br/><sub>ISSUES CREATED</sub></td>
     <td width="25%" align="center"><strong>0</strong><br/><sub>ISSUES DONE</sub></td>
@@ -53,7 +53,12 @@
 <!-- PROFILE-SIGNAL:FOCUS:START -->
 ## CURRENT FOCUS // What is moving now
 
-<p align="center"><sub>現在フォーカス中の公開Repositoryはありません。</sub></p>
+<table width="100%">
+  <tr>
+    <td width="62%" valign="top"><strong><a href="https://github.com/mizzz-ivr/cuedeck">mizzz-ivr/cuedeck</a></strong><br/><sub>weighted activity 100% · score 40 · 4 events</sub></td>
+    <td width="38%" valign="top"><strong>CURRENT STACK</strong><br/><code>Rust</code> <code>JavaScript</code> <code>HTML</code> <code>PowerShell</code></td>
+  </tr>
+</table>
 <!-- PROFILE-SIGNAL:FOCUS:END -->
 
 <!-- PROFILE-SIGNAL:PULSE:START -->
@@ -78,7 +83,7 @@
 <!-- PROFILE-SIGNAL:NOW-BUILDING:START -->
 ## NOW BUILDING // Active repositories
 
-<p align="center"><sub>現在アクティブな公開Repositoryはありません。</sub></p>
+<table width="100%"><tr><td width="33%" valign="top"><strong>01 · <a href="https://github.com/mizzz-ivr/cuedeck">mizzz-ivr/cuedeck</a></strong><br/><sub>100% weighted · ACTIVE · CI N/A<br/>last activity · 17:24 JST</sub></td><td width="33%" valign="top"><sub>—</sub></td><td width="33%" valign="top"><sub>—</sub></td></tr></table>
 <!-- PROFILE-SIGNAL:NOW-BUILDING:END -->
 
 <!-- PROFILE-SIGNAL:ACTIVITY-STREAM:START -->
@@ -86,7 +91,10 @@
 
 <table width="100%">
   <tbody>
-    <tr><td colspan="3" align="center"><sub>最近の公開アクティビティはありません。</sub></td></tr>
+    <tr><td width="10%"><code>17:24</code></td><td width="14%"><code>RELEASE</code></td><td><strong><a href="https://github.com/mizzz-ivr/cuedeck">mizzz-ivr/cuedeck</a></strong> — <a href="https://github.com/mizzz-ivr/cuedeck/releases/tag/v0.4.0">Published CueDeck 0.4.0 • ゲーム検出と自動録画</a></td></tr>
+    <tr><td width="10%"><code>17:07</code></td><td width="14%"><code>RELEASE</code></td><td><strong><a href="https://github.com/mizzz-ivr/cuedeck">mizzz-ivr/cuedeck</a></strong> — <a href="https://github.com/mizzz-ivr/cuedeck/releases/tag/v0.3.1">Published CueDeck 0.3.1 • 音声トラックを選んで書き出し</a></td></tr>
+    <tr><td width="10%"><code>17:03</code></td><td width="14%"><code>RELEASE</code></td><td><strong><a href="https://github.com/mizzz-ivr/cuedeck">mizzz-ivr/cuedeck</a></strong> — <a href="https://github.com/mizzz-ivr/cuedeck/releases/tag/v0.3.0">Published CueDeck 0.3.0 • かんたんセットアップ</a></td></tr>
+    <tr><td width="10%"><code>16:56</code></td><td width="14%"><code>RELEASE</code></td><td><strong><a href="https://github.com/mizzz-ivr/cuedeck">mizzz-ivr/cuedeck</a></strong> — <a href="https://github.com/mizzz-ivr/cuedeck/releases/tag/v0.2.1">Published CueDeck 0.2.1 • 音声ハイライト</a></td></tr>
   </tbody>
 </table>
 <!-- PROFILE-SIGNAL:ACTIVITY-STREAM:END -->
@@ -188,8 +196,8 @@
 
 <table width="100%">
   <tr>
-    <td width="25%" align="center"><strong>🔥 0</strong><br/><sub>DAY STREAK</sub></td>
-    <td width="25%" align="center"><strong>15</strong><br/><sub>COMMITS · THIS WEEK</sub></td>
+    <td width="25%" align="center"><strong>🔥 3</strong><br/><sub>DAY STREAK</sub></td>
+    <td width="25%" align="center"><strong>19</strong><br/><sub>COMMITS · THIS WEEK</sub></td>
     <td width="25%" align="center"><strong>12</strong><br/><sub>PRS · THIS WEEK</sub></td>
     <td width="25%" align="center"><strong>3</strong><br/><sub>ISSUES DONE · THIS WEEK</sub></td>
   </tr>
@@ -198,20 +206,20 @@
 <details>
 <summary><strong>MONTHLY SUMMARY</strong></summary>
 <br/>
-<table width="100%"><tr><td width="25%" align="center"><strong>4</strong><br/><sub>COMMITS</sub></td><td width="25%" align="center"><strong>0</strong><br/><sub>PRS</sub></td><td width="25%" align="center"><strong>0</strong><br/><sub>ISSUES DONE</sub></td><td width="25%" align="center"><strong>5</strong><br/><sub>ACTIVITY</sub></td></tr></table>
+<table width="100%"><tr><td width="25%" align="center"><strong>8</strong><br/><sub>COMMITS</sub></td><td width="25%" align="center"><strong>0</strong><br/><sub>PRS</sub></td><td width="25%" align="center"><strong>0</strong><br/><sub>ISSUES DONE</sub></td><td width="25%" align="center"><strong>9</strong><br/><sub>ACTIVITY</sub></td></tr></table>
 </details>
 
 <details>
 <summary><strong>YEARLY SUMMARY // 2027</strong></summary>
 <br/>
-<table width="100%"><tr><td width="20%" align="center"><strong>1</strong><br/><sub>ACTIVE DAYS</sub></td><td width="20%" align="center"><strong>4</strong><br/><sub>COMMITS</sub></td><td width="20%" align="center"><strong>0</strong><br/><sub>PRS</sub></td><td width="20%" align="center"><strong>0</strong><br/><sub>ISSUES DONE</sub></td><td width="20%" align="center"><strong>5</strong><br/><sub>ACTIVITY</sub></td></tr></table>
+<table width="100%"><tr><td width="20%" align="center"><strong>2</strong><br/><sub>ACTIVE DAYS</sub></td><td width="20%" align="center"><strong>8</strong><br/><sub>COMMITS</sub></td><td width="20%" align="center"><strong>0</strong><br/><sub>PRS</sub></td><td width="20%" align="center"><strong>0</strong><br/><sub>ISSUES DONE</sub></td><td width="20%" align="center"><strong>9</strong><br/><sub>ACTIVITY</sub></td></tr></table>
 <p><sub>2 tracked days in 2027.</sub></p>
 </details>
 
 <details>
 <summary><strong>LIFETIME SUMMARY // Tracked history</strong></summary>
 <br/>
-<table width="100%"><tr><td width="20%" align="center"><strong>117</strong><br/><sub>ACTIVE DAYS</sub></td><td width="20%" align="center"><strong>2573</strong><br/><sub>COMMITS</sub></td><td width="20%" align="center"><strong>1111</strong><br/><sub>PRS</sub></td><td width="20%" align="center"><strong>414</strong><br/><sub>ISSUES DONE</sub></td><td width="20%" align="center"><strong>4868</strong><br/><sub>ACTIVITY</sub></td></tr></table>
+<table width="100%"><tr><td width="20%" align="center"><strong>118</strong><br/><sub>ACTIVE DAYS</sub></td><td width="20%" align="center"><strong>2577</strong><br/><sub>COMMITS</sub></td><td width="20%" align="center"><strong>1111</strong><br/><sub>PRS</sub></td><td width="20%" align="center"><strong>414</strong><br/><sub>ISSUES DONE</sub></td><td width="20%" align="center"><strong>4872</strong><br/><sub>ACTIVITY</sub></td></tr></table>
 <p><sub>Profile Signal tracked lifetime · tracked since 2026-08-25 · 131 tracked days. GitHub account lifetime totalsではありません。</sub></p>
 </details>
 <!-- PROFILE-SIGNAL:RECAP:END -->

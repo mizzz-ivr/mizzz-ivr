@@ -5,11 +5,40 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "metrics": {
-    "commits": 0,
+    "commits": 4,
     "prs_opened": 0,
     "issues_created": 0,
     "issues_completed": 0
   },
-  "activity": [],
-  "generated_at": "2027-01-02T02:34:56+09:00"
+  "activity": [
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/cuedeck",
+      "title": "Configure game detection, per-game capture rules and Streamlabs monitoring",
+      "url": "https://github.com/mizzz-ivr/cuedeck/commit/ad6e9231066b011662768f21201f87c0562c6c53",
+      "at": "2027-01-02T17:24:30.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/cuedeck",
+      "title": "Select, omit or mix individual clip audio tracks in CueDeck",
+      "url": "https://github.com/mizzz-ivr/cuedeck/commit/fa09f4c55a959fcbdcf40a958d1167b6f9ae0abe",
+      "at": "2027-01-02T17:07:14.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/cuedeck",
+      "title": "Simplify first-run setup and preserve existing CueDeck libraries on upgrade",
+      "url": "https://github.com/mizzz-ivr/cuedeck/commit/706edfc82256196e844803e4ad23c7b1765ec970",
+      "at": "2027-01-02T17:03:49.000+09:00"
+    },
+    {
+      "type": "commit",
+      "repo": "mizzz-ivr/cuedeck",
+      "title": "Detect local audio highlights with adjustable sensitivity and track selection",
+      "url": "https://github.com/mizzz-ivr/cuedeck/commit/6bf0fafcc760db0a56ec4c3c10238fb47585f46c",
+      "at": "2027-01-02T16:56:07.000+09:00"
+    }
+  ],
+  "generated_at": "2027-01-02T17:27:43+09:00"
 }

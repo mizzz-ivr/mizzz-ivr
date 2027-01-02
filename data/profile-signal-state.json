@@ -5,17 +5,29 @@
   "scope": "public",
   "github_login": "mizzz-ivr",
   "status": {
-    "label": "OFFLINE",
-    "symbol": "○",
-    "last_activity_at": "2027-01-01T13:21:56Z"
+    "label": "BUILDING",
+    "symbol": "●",
+    "last_activity_at": "2027-01-02T08:24:46Z"
   },
   "code_weather": {
-    "label": "REST DAY",
-    "icon": "🌙"
+    "label": "LIGHT CODING",
+    "icon": "☁️"
   },
-  "streak": 0,
-  "activity_total": 0,
-  "current_focus": null,
+  "streak": 3,
+  "activity_total": 4,
+  "current_focus": {
+    "repo": "mizzz-ivr/cuedeck",
+    "score": 40,
+    "events": 4,
+    "last_activity_at": "2027-01-02T08:24:46Z",
+    "share": 100,
+    "stack": [
+      "Rust",
+      "JavaScript",
+      "HTML",
+      "PowerShell"
+    ]
+  },
   "dev_pulse": [
     {
       "date": "2026-12-27",
@@ -61,15 +73,69 @@
     },
     {
       "date": "2027-01-02",
-      "total": 0,
-      "commits": 0,
+      "total": 4,
+      "commits": 4,
       "prs": 0,
       "issues": 0
     }
   ],
-  "now_building": [],
-  "activity_stream": [],
-  "generated_at": "2027-01-02T15:43:51+09:00",
+  "now_building": [
+    {
+      "repo": "mizzz-ivr/cuedeck",
+      "score": 40,
+      "events": 4,
+      "last_activity_at": "2027-01-02T08:24:46Z",
+      "share": 100,
+      "ci": {
+        "label": "NO SIGNAL",
+        "symbol": "○",
+        "window_days": 7,
+        "total_runs": 0,
+        "evaluated": 0,
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0,
+        "pass_rate": null,
+        "latest_conclusion": null
+      },
+      "health": {
+        "label": "ACTIVE",
+        "symbol": "●",
+        "reason": "active; no evaluated CI signal"
+      }
+    }
+  ],
+  "activity_stream": [
+    {
+      "label": "RELEASE",
+      "repo": "mizzz-ivr/cuedeck",
+      "title": "Published CueDeck 0.4.0 • ゲーム検出と自動録画",
+      "url": "https://github.com/mizzz-ivr/cuedeck/releases/tag/v0.4.0",
+      "at": "2027-01-02T08:24:46Z"
+    },
+    {
+      "label": "RELEASE",
+      "repo": "mizzz-ivr/cuedeck",
+      "title": "Published CueDeck 0.3.1 • 音声トラックを選んで書き出し",
+      "url": "https://github.com/mizzz-ivr/cuedeck/releases/tag/v0.3.1",
+      "at": "2027-01-02T08:07:24Z"
+    },
+    {
+      "label": "RELEASE",
+      "repo": "mizzz-ivr/cuedeck",
+      "title": "Published CueDeck 0.3.0 • かんたんセットアップ",
+      "url": "https://github.com/mizzz-ivr/cuedeck/releases/tag/v0.3.0",
+      "at": "2027-01-02T08:03:59Z"
+    },
+    {
+      "label": "RELEASE",
+      "repo": "mizzz-ivr/cuedeck",
+      "title": "Published CueDeck 0.2.1 • 音声ハイライト",
+      "url": "https://github.com/mizzz-ivr/cuedeck/releases/tag/v0.2.1",
+      "at": "2027-01-02T07:56:26Z"
+    }
+  ],
+  "generated_at": "2027-01-02T17:27:43+09:00",
   "ci_signal": {
     "label": "NO SIGNAL",
     "symbol": "○",
@@ -84,7 +150,7 @@
   "dev_recap": {
     "tracked_from": "2026-08-25",
     "tracked_days": 131,
-    "active_days": 117,
+    "active_days": 118,
     "longest_streak": 27,
     "weekly": {
       "schema_version": 1,
@@ -96,16 +162,16 @@
         "start_date": "2026-12-28",
         "end_date": "2027-01-02",
         "tracked_days": 6,
-        "active_days": 4
+        "active_days": 5
       },
       "metrics": {
-        "commits": 15,
+        "commits": 19,
         "prs_opened": 12,
         "issues_created": 9,
         "issues_completed": 3,
-        "activity_total": 39
+        "activity_total": 43
       },
-      "generated_at": "2027-01-02T02:34:56+09:00"
+      "generated_at": "2027-01-02T17:27:43+09:00"
     },
     "monthly": {
       "schema_version": 1,
@@ -117,16 +183,16 @@
         "start_date": "2027-01-01",
         "end_date": "2027-01-02",
         "tracked_days": 2,
-        "active_days": 1
+        "active_days": 2
       },
       "metrics": {
-        "commits": 4,
+        "commits": 8,
         "prs_opened": 0,
         "issues_created": 1,
         "issues_completed": 0,
-        "activity_total": 5
+        "activity_total": 9
       },
-      "generated_at": "2027-01-02T02:34:56+09:00"
+      "generated_at": "2027-01-02T17:27:43+09:00"
     },
     "achievements": [
       {
@@ -174,28 +240,28 @@
     "year": 2027,
     "yearly": {
       "tracked_days": 2,
-      "active_days": 1,
+      "active_days": 2,
       "first_date": "2027-01-01",
       "last_date": "2027-01-02",
       "metrics": {
-        "commits": 4,
+        "commits": 8,
         "prs_opened": 0,
         "issues_created": 1,
         "issues_completed": 0,
-        "activity_total": 5
+        "activity_total": 9
       }
     },
     "lifetime": {
       "tracked_days": 131,
-      "active_days": 117,
+      "active_days": 118,
       "first_date": "2026-08-25",
       "last_date": "2027-01-02",
       "metrics": {
-        "commits": 2573,
+        "commits": 2577,
         "prs_opened": 1111,
         "issues_created": 770,
         "issues_completed": 414,
-        "activity_total": 4868
+        "activity_total": 4872
       }
     }
   }
